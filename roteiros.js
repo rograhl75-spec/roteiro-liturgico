@@ -755,7 +755,7 @@ window.roteirosData = {
     "tipo": "roteiro",
     "titulo": "Adoração Eucarística Solene — 4/12/2026 — 19h30",
     "fonte": "semanas/2026-11-30/ADORAÇÃO EUCARÍSTICA SOLENE - 4 DEZEMBRO 2026.docx",
-    "botao": "🕯️ Adoração Solene (19h30)",
+    "botao": "Adoração Solene (19h30)",
     "cabecalho": "● ADORAÇÃO EUCARÍSTICA SOLENE – 4 DE DEZEMBRO DE 2026 – 19h30 – IGREJA MATRIZ – COR BRANCA",
     "secoes": [
       {
@@ -766,7 +766,8 @@ window.roteirosData = {
       }
     ],
     "pdf": "semanas/2026-11-30/pdf/ADORAÇÃO EUCARÍSTICA SOLENE - 4 DEZEMBRO 2026.pdf",
-    "pdfHash": "7919ef253f9097e7"
+    "pdfHash": "7919ef253f9097e7",
+    "icone": "ostensorio"
   },
   "roteiro_13_imaculada": {
     "tipo": "roteiro",

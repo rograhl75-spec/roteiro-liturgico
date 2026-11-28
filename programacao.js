@@ -119,6 +119,14 @@
 
   const MISSAL_PADRAO = { ritos: '430', rito_comunhao: '569' };
 
+  /* Ícones litúrgicos sem emoji equivalente (desenhados em SVG). Uso: "icone": "ostensorio"
+     no botão do dia e no documento (roteiros). */
+  const ICONES = {
+    ostensorio: '<svg class="icone-liturgico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.4 9.0L20.7 9.0M17.0 11.1L20.0 12.3M15.8 12.8L18.2 15.2M8.2 12.8L5.8 15.2M7.0 11.1L4.0 12.3M6.6 9.0L3.3 9.0M7.0 6.9L4.0 5.7M8.2 5.2L5.8 2.8M9.9 4.0L8.7 1.0M12.0 3.6L12.0 0.3M14.1 4.0L15.3 1.0M15.8 5.2L18.2 2.8M17.0 6.9L20.0 5.7" stroke="#f2c94c" stroke-width="1.3" stroke-linecap="round"/><circle cx="12" cy="9" r="4.4" fill="#f2c94c"/><circle cx="12" cy="9" r="2.7" fill="#fffdf2"/><path d="M11.1 13.2h1.8l.5 5.3h-2.8z" fill="#f2c94c"/><circle cx="12" cy="15.4" r="1.1" fill="#f2c94c"/><path d="M7.6 22.6h8.8l-1.7-3.6h-5.4z" fill="#f2c94c"/></svg>'
+  };
+  window.IconesLiturgicos = ICONES;
+  const icone = (nome) => (nome && ICONES[nome]) || '';
+
   const escapar = (texto) => String(texto)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -166,9 +174,9 @@
 
   function cartaoDia(dia) {
     const dias = dia.dias || [dia];
-    const botoes = (dia.botoes || []).map(({ tipo, chave, rotulo, arquivo }) => tipo === 'link'
-      ? `<a class="action-btn" href="${enderecoArquivo(arquivo)}" target="_blank" rel="noopener noreferrer">${rotulo}</a>`
-      : `<button type="button" class="action-btn" data-action="open-active-${tipo}" data-${tipo}-key="${chave}">${rotulo}</button>`).join('');
+    const botoes = (dia.botoes || []).map(({ tipo, chave, rotulo, arquivo, icone: nomeIcone }) => tipo === 'link'
+      ? `<a class="action-btn" href="${enderecoArquivo(arquivo)}" target="_blank" rel="noopener noreferrer">${icone(nomeIcone)}${rotulo}</a>`
+      : `<button type="button" class="action-btn" data-action="open-active-${tipo}" data-${tipo}-key="${chave}">${icone(nomeIcone)}${rotulo}</button>`).join('');
     return `<div class="card" id="dia-${dia.data}" data-date="${dia.data}">
               <div class="card-header"><h2>${dia.titulo}</h2>
                 <span class="color-badge badge-${dia.cor}">${CORES[dia.cor]}${dia.grau ? ` (${dia.grau})` : ''}</span></div>

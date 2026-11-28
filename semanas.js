@@ -788,7 +788,8 @@ window.semanasData = [
      {
       "tipo": "roteiro",
       "chave": "adoracao",
-      "rotulo": "🕯️ Adoração Solene (19h30)"
+      "rotulo": "Adoração Solene (19h30)",
+      "icone": "ostensorio"
      }
     ],
     "nota": "1ª sexta-feira: Missa do dia (Féria do Advento), sem Missa votiva. Ladainha do Sagrado Coração de Jesus antes das Missas. Adoração Solene ao Santíssimo Sacramento às 19h30."
