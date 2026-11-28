@@ -393,11 +393,11 @@ window.semanasData = [
       {
        "hora": "09h00",
        "local": "Igreja Matriz",
-       "comentarista": "Caroline",
+       "comentarista": "Danielle",
        "leitor": "Luana Held Salinet",
        "leitor2": "Almir Rogerio Lopes Franciscao",
-       "preces": "Reni",
-       "liturgia": "Carla"
+       "preces": "Mariana",
+       "liturgia": "Selma e Maycon"
       },
       {
        "hora": "11h00",
@@ -1778,13 +1778,6 @@ window.semanasData = [
       "19h00",
       "Igreja Matriz",
       "Pe. Laurindo"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "Pe. Laurindo",
-      "confissao",
-      "Confissões e Direção Espiritual"
      ]
     ],
     "leituras": [
@@ -1834,13 +1827,6 @@ window.semanasData = [
       "19h00",
       "Igreja Matriz",
       "Pe. Manuel José"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "Pe. Manuel José",
-      "confissao",
-      "Direção Espiritual — Padre de Schoenstatt"
      ]
     ],
     "leituras": [
@@ -2439,6 +2425,11 @@ window.semanasData = [
       "19h00",
       "Igreja Matriz",
       "Pe. Heriberto"
+     ],
+     [
+      "19h00",
+      "Capela São Domingos Sávio",
+      "A definir"
      ]
     ],
     "leituras": [
@@ -2514,7 +2505,7 @@ window.semanasData = [
       [
        "18h30",
        "Igreja Matriz",
-       "A definir"
+       "Pe. Heriberto"
       ],
       [
        "19h00",
@@ -2530,7 +2521,7 @@ window.semanasData = [
       [
        "09h00",
        "Igreja Matriz",
-       "A definir"
+       "Pe. Heriberto"
       ],
       [
        "11h00",
@@ -2540,7 +2531,7 @@ window.semanasData = [
       [
        "18h30",
        "Igreja Matriz",
-       "A definir"
+       "Pe. Heriberto"
       ]
      ]
     }
