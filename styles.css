@@ -89,6 +89,7 @@
         .presidency-casamento { border-top-color: #b45309; }
         .presidency-casamento .p-hora { background: #fef3c7; color: #92400e; }
         .presidency-equipe { border-top-color: #7c3aed; }
+        .icone-liturgico { width: 1.25em; height: 1.25em; vertical-align: -0.28em; margin-right: 0.3em; flex: none; }
         .missa-roteiro { display: inline-block; margin: 6px 0 0; font: inherit; font-size: 0.8rem; font-weight: 600; color: #1e40af; background: #eff6ff; border: 1px solid #93c5fd; border-radius: 4px; padding: 3px 8px; cursor: pointer; }
         .missa-roteiro:hover, .missa-roteiro:focus-visible { background: #dbeafe; }
         .missa-roteiro-proprio { font-weight: 700; color: #92400e; background: #fef3c7; border: 2px solid #f59e0b; }

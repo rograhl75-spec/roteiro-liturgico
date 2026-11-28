@@ -449,7 +449,9 @@ function updateRoteiroButtons(week) {
         button.className = 'action-btn';
         button.dataset.action = `open-active-${type}`;
         button.dataset[`${type}Key`] = key;
-        button.textContent = doc.botao || doc.titulo;
+        const svg = doc.icone && window.IconesLiturgicos && window.IconesLiturgicos[doc.icone];
+        if (svg) button.insertAdjacentHTML('afterbegin', svg); // ícone fixo do próprio site (programacao.js)
+        button.appendChild(document.createTextNode(doc.botao || doc.titulo));
         container.appendChild(button);
       });
     });

@@ -808,8 +808,12 @@
       const chave = slug(extra.chave || extra.rotulo || extra.nome);
       const data = extra.data || segunda;
       const alvo = data >= sabado ? sabado : data;
+      // Adoração ao Santíssimo: ícone do ostensório (SVG do site) em vez de emoji.
+      const adoracao = /adora[çc][ãa]o/i.test(`${extra.rotulo} ${extra.nome}`);
       if (extra.tipo === 'documento') {
-        (botoesPorDia[alvo] = botoesPorDia[alvo] || []).push({ tipo: 'link', arquivo: caminho(extra.nome), rotulo: `📄 ${extra.rotulo}` });
+        (botoesPorDia[alvo] = botoesPorDia[alvo] || []).push(adoracao
+          ? { tipo: 'link', arquivo: caminho(extra.nome), rotulo: extra.rotulo, icone: 'ostensorio' }
+          : { tipo: 'link', arquivo: caminho(extra.nome), rotulo: `📄 ${extra.rotulo}` });
         continue;
       }
       let unico = chave;
@@ -824,9 +828,11 @@
       const rotulo = [quando, extra.rotulo].filter(Boolean).join(' · ');
       roteiros[`${extra.tipo}_${legado}_${unico}`] = {
         tipo: extra.tipo, titulo: `${nomeTipo} — ${rotulo} — ${dataCurta(data)}/${data.slice(0, 4)}`,
-        botao: `${icone} ${nomeTipo} — ${rotulo}`, fonte: caminho(extra.nome), ...(missas.length ? { missas } : {}), ...dados
+        botao: adoracao ? rotulo : `${icone} ${nomeTipo} — ${rotulo}`, fonte: caminho(extra.nome),
+        ...(adoracao ? { icone: 'ostensorio' } : {}), ...(missas.length ? { missas } : {}), ...dados
       };
-      (botoesPorDia[alvo] = botoesPorDia[alvo] || []).push({ tipo: extra.tipo, chave: unico, rotulo: `${nomeTipo} — ${rotulo}` });
+      (botoesPorDia[alvo] = botoesPorDia[alvo] || []).push({ tipo: extra.tipo, chave: unico,
+        rotulo: adoracao ? rotulo : `${nomeTipo} — ${rotulo}`, ...(adoracao ? { icone: 'ostensorio' } : {}) });
       if (extra.tipo === 'roteiro') {
         const doRoteiro = missalDoRoteiro(dados);
         const atual = missalRoteiroPorDia[data] || { missal: {}, cor: null };
