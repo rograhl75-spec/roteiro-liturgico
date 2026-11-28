@@ -13,12 +13,12 @@ Guia simples, sem programação. Leva cerca de 10 minutos por semana.
 | Preces do domingo (.docx) | Sim | começar com **PRECES** e ter **DOMINGO** |
 | Roteiros e preces de outras celebrações (Finados, missa votiva…) | Quando houver | ter a data, ex.: `02_11_2026` ou `06 NOVEMBRO 2026` |
 | PDFs (ex.: Adoração) | Quando houver | — |
-| Planilha **Escala e Espórtulas** (.xlsx) atualizada | Sim | — |
 
-**Não são mais necessários:** a escala dos padres em Word, a planilha do Missal e a planilha de lecionários.
+**Não são mais necessários:** a escala dos padres (nem em Word nem em planilha), a planilha do Missal e a planilha de lecionários.
+A **escala vem sozinha do app Escala e Espórtulas**: o app publica no site a escala das próximas 13 semanas (só data, horário, local, celebração, celebrante e nome dos noivos), e a ferramenta lê essa escala ao montar a semana.
 As páginas do Missal saem dos roteiros e do índice do Missal. As páginas do lecionário ficam guardadas: você só digita as que faltarem.
 
-> 🔒 **A planilha Escala e Espórtulas é lida só no seu computador.** Telefones e espórtulas nunca são lidos nem publicados. **Nunca envie essa planilha ao GitHub.**
+> 🔒 **Telefones, vínculos e espórtulas nunca saem do app.** Se algum dia precisar usar a planilha antiga de escala (.xlsx) porque o app falhou, ela continua sendo lida só no seu computador. **Nunca envie planilha de escala ao GitHub.**
 
 ---
 
@@ -33,6 +33,7 @@ Dica: salve esse endereço nos favoritos.
 ## Passo 2 — Escolher a semana
 
 Em **“Segunda-feira da semana”**, escolha a segunda-feira (já vem marcada a próxima).
+Logo abaixo aparece **🗓️ Escala desta semana: vem pronta do app**. Se aparecer em vermelho que a escala não chega até essa semana, lance a semana no app (ou aguarde até 10 minutos depois de lançar) e recarregue a página.
 
 ## Passo 3 — Colocar os arquivos
 
@@ -50,7 +51,7 @@ Clique em **Montar a semana**.
 2. Abra cada dia (clique na faixa azul) e confira:
    - **Missal Romano:** páginas já preenchidas. Corrija se precisar; deixe vazio o que não se aplica.
    - **Leituras:** se a página do lecionário estiver vazia, digite assim: `II / 1172` (volume / página).
-   - **Escala:** vem da planilha. Se estiver errada, corrija **na planilha** e clique de novo em **Montar a semana**.
+   - **Escala:** vem do app Escala e Espórtulas. Se estiver errada, corrija **no app**. Pode publicar a semana assim mesmo: depois de publicada, ela recebe as correções do app sozinha, em até 10 minutos.
    - **🙋 Escala da liturgia (opcional):** digite o **Comentarista**, o **Leitor(a)** e quem opera a **Projeção (multimídia)** de cada dia. No fim de semana há um grupo de campos **para cada missa** (horário e local da escala), com **1ª Leitura**, **2ª Leitura**, **Preces** e **Liturgia**. O salmista é do ministério de música e não aparece na página. Campo vazio não é publicado.
    - **Antífonas e citações para a transmissão:** confira o texto; as citações podem ser digitadas ou corrigidas.
 

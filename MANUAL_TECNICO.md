@@ -63,11 +63,11 @@ Abra `http://localhost:4173`. Os scripts de validação e publicação não prec
 
 Não é preciso editar código. O passo a passo para o usuário está em `GUIA_NOVA_SEMANA.md`. Resumo técnico:
 
-1. Abrir `…/ferramentas/montar-semana.html` no site, escolher a segunda-feira e soltar os arquivos: Leituras (.docx), Roteiro e Preces do domingo, roteiros/preces de outras celebrações (com o dia), PDFs e a planilha “Escala e Espórtulas”.
+1. Abrir `…/ferramentas/montar-semana.html` no site, escolher a segunda-feira e soltar os arquivos: Leituras (.docx), Roteiro e Preces do domingo, roteiros/preces de outras celebrações (com o dia), PDFs. A escala vem de `dados/escala.json`, publicado pelo app privado “Escala e Espórtulas” (a planilha .xlsx antiga só é usada se esse arquivo não cobrir a semana).
 2. A ferramenta (`semana-lib.js`):
    - **Leituras:** texto integral do DOCX semanal; referências do cabeçalho “Leituras:”; forma “mais breve” separada automaticamente; frases-título (linhas antes de “Leitura…/Proclamação…”) e refrão do salmo vão só para as **Citações para a transmissão**; a frase-título é retirada do texto da leitura.
    - **Missal:** páginas escritas nos roteiros (“Oração da Coleta (pág. 415)”, “Prefácio … (pág. 479)”, “ORAÇÃO EUCARÍSTICA II – pág. 537”, “Bênção Solene … (pág. 588)”) têm prioridade; nos demais dias usa `dados/missal.json` com as regras: féria verde → coleta do domingo da semana, prefácio 564 e OE V (565); memória/festa/solenidade → páginas do santoral (ou do Comum indicado), prefácio próprio ou do Comum, OE II (537); fim de semana → Glória/Creio/prefácio conforme o roteiro.
-   - **Escala:** abas Missas, Confissões e Casamentos, só colunas públicas; telefones, vínculos e valores nunca são lidos. Missa votiva na coluna “Celebração” muda o grau e a cor do dia.
+   - **Escala:** `dados/escala.json` (formato 1: `inicio`, `fim`, `porDia` com as linhas da escala no mesmo formato de `semana.json`, e `celebracoes` com `[hora, local, celebração]` das Missas e Adorações). O app Apps Script grava o arquivo pela API do GitHub e o mantém atualizado (confere a cada 10 min), junto com o campo `escala` das semanas já publicadas. Só campos públicos; telefones, vínculos e valores nunca saem do app. Missa votiva na celebração muda o grau e a cor do dia. Alternativa: planilha .xlsx com as abas Missas, Confissões e Casamentos (`lerEscala`).
    - **Lecionário:** páginas de `dados/lecionario.json`; as que faltam são digitadas na revisão e voltam no pacote.
    - **Antífonas:** domingo e festas/solenidades/comemorações, a partir do índice do Missal + aclamação do DOCX de leituras.
 3. O pacote `.zip` contém `semanas/<segunda>/semana.json`, os documentos e `dados/lecionario.json`. Enviar as pastas ao GitHub (*Add file → Upload files*).

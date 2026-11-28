@@ -57,21 +57,23 @@
 </header>
 <main>
   <p class="privado">🔒 <strong>Seus arquivos não saem deste computador.</strong> Tudo é lido aqui mesmo, no navegador.
-    Da planilha de escala só são aproveitados data, horário, local, celebração, padre/diácono e nome dos noivos —
-    <strong>telefones e espórtulas nunca são lidos nem publicados</strong>, e a planilha não vai para o site.</p>
+    A escala vem sozinha do app <strong>Escala e Espórtulas</strong> (arquivo público <code>dados/escala.json</code>, só com data, horário, local,
+    celebração, celebrante e nome dos noivos) — <strong>telefones e espórtulas nunca saem do app</strong>.</p>
 
   <section class="passo">
     <h2><span class="num">1</span> Qual semana?</h2>
     <label for="segunda">Segunda-feira da semana:</label>
     <input type="date" id="segunda">
     <span id="periodo" class="pequeno"></span>
+    <p id="estado-escala" class="pequeno"></p>
   </section>
 
   <section class="passo">
     <h2><span class="num">2</span> Escolha os arquivos da semana</h2>
     <div class="zona" id="zona">
       <p><strong>Arraste aqui</strong> os arquivos da semana (ou clique no botão)</p>
-      <p class="pequeno">Leituras (.docx) · Roteiro e Preces do domingo (.docx) · roteiros/preces de outras celebrações · PDFs · planilha “Escala e Espórtulas” (.xlsx)</p>
+      <p class="pequeno">Leituras (.docx) · Roteiro e Preces do domingo (.docx) · roteiros/preces de outras celebrações · PDFs.
+        A escala <strong>não precisa</strong> ser enviada: ela vem do app.</p>
       <input type="file" id="arquivos" multiple accept=".docx,.xlsx,.pdf">
     </div>
     <table class="lista-arquivos" id="tabela-arquivos" hidden>
@@ -85,8 +87,8 @@
   <section class="passo" id="passo-revisar" hidden>
     <h2><span class="num">3</span> Confira e corrija se precisar</h2>
     <div id="avisos"></div>
-    <p class="pequeno">Tudo abaixo já veio preenchido. Corrija apenas o que estiver errado. A escala vem da planilha:
-      se algo estiver errado nela, corrija na planilha e clique em “Montar a semana” de novo.</p>
+    <p class="pequeno">Tudo abaixo já veio preenchido. Corrija apenas o que estiver errado. A escala vem do app Escala e Espórtulas:
+      se algo estiver errado, corrija no app. Depois de publicada, a semana recebe as correções sozinha (em até 10 minutos).</p>
     <div id="revisao"></div>
   </section>
 
@@ -120,10 +122,10 @@ const TIPOS = [
   ['preces-extra', '🙏 Preces de outra celebração'],
   ['documento', '📄 Documento com botão no dia (PDF etc.)'],
   ['publicar', '📎 Só publicar na lista de documentos'],
-  ['escala', '🔒 Planilha de escala (não publica)'],
+  ['escala', '🔒 Planilha de escala antiga (só se o app falhar)'],
   ['ignorar', '✖ Não usar']
 ];
-const estado = { arquivos: [], missal: null, lecionario: null, resultado: null };
+const estado = { arquivos: [], missal: null, lecionario: null, escalaApp: null, resultado: null };
 
 /* ----------------------------- dados do site ----------------------------- */
 async function carregarDados() {
@@ -135,6 +137,27 @@ async function carregarDados() {
   } catch (erro) {
     $('#estado-montar').innerHTML = '<span class="erro">Não consegui carregar o índice do Missal. Abra esta página pelo endereço do site (…/ferramentas/montar-semana.html).</span>';
   }
+  try {
+    const r = await fetch('../dados/escala.json', { cache: 'no-store' });
+    if (r.ok) estado.escalaApp = await r.json();
+  } catch { estado.escalaApp = null; }
+  mostrarEstadoEscala();
+}
+
+/* Diz se a escala do app cobre a semana escolhida. */
+function mostrarEstadoEscala() {
+  const el = $('#estado-escala');
+  if (!el) return;
+  const e = estado.escalaApp;
+  const seg = $('#segunda') && $('#segunda').value;
+  if (!e || !e.porDia) { el.innerHTML = '<span class="erro">🗓️ Escala do app não encontrada. Se precisar, arraste a planilha de escala antiga junto com os arquivos.</span>'; return; }
+  const ate = e.fim ? e.fim.split('-').reverse().join('/') : '';
+  if (seg && /^\d{4}-\d{2}-\d{2}$/.test(seg)) {
+    const dom = SemanaLib.somarDias(seg, 6);
+    if (e.inicio <= seg && e.fim >= dom) { el.innerHTML = `<span class="ok">🗓️ Escala desta semana: vem pronta do app Escala e Espórtulas.</span>`; return; }
+    el.innerHTML = `<span class="erro">🗓️ O app publicou a escala só até ${ate}. Esta semana ficará sem escala (ou arraste a planilha antiga).</span>`; return;
+  }
+  el.innerHTML = `<span class="ok">🗓️ Escala disponível no app até ${ate}.</span>`;
 }
 
 /* ------------------------------- data ------------------------------------ */
@@ -263,6 +286,7 @@ async function montar() {
       extras,
       outros: estado.arquivos.filter((a) => a.tipo === 'publicar').map((a) => a.nome),
       escala: escala ? escala.planilhas : null,
+      escalaApp: estado.escalaApp,
       lecionario: estado.lecionario,
       missal: estado.missal
     });
@@ -409,6 +433,7 @@ function baixar() {
 /* -------------------------------- eventos -------------------------------- */
 $('#segunda').value = proximaSegunda();
 $('#segunda').addEventListener('change', atualizarPeriodo);
+$('#segunda').addEventListener('change', mostrarEstadoEscala);
 $('#arquivos').addEventListener('change', (e) => { adicionarArquivos([...e.target.files]); e.target.value = ''; });
 const zona = $('#zona');
 zona.addEventListener('dragover', (e) => { e.preventDefault(); zona.classList.add('ativa'); });

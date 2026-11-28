@@ -574,6 +574,25 @@
     return { porDia, celebracoes, avisos };
   }
 
+  /* Escala publicada pelo app “Escala e Espórtulas” em dados/escala.json (só campos públicos).
+     Formato: { formato: 1, inicio, fim, porDia: { data: [linhas] }, celebracoes: { data: [[hora, local, celebração]] } } */
+  function escalaDoApp(json, inicio, fim) {
+    const porDia = {};
+    const celebracoes = {};
+    const avisos = [];
+    if (!json || !json.porDia) return null;
+    if (json.inicio > inicio || json.fim < fim) return null; // o arquivo não cobre a semana inteira
+    for (const [data, linhas] of Object.entries(json.porDia)) {
+      if (data < inicio || data > fim) continue;
+      porDia[data] = linhas.map((l) => l.map((c) => semTelefone(c)));
+    }
+    for (const [data, lista] of Object.entries(json.celebracoes || {})) {
+      if (data < inicio || data > fim) continue;
+      celebracoes[data] = lista.map(([hora, local, cel]) => [[hora, local], limpar(cel || '')]);
+    }
+    return { porDia, celebracoes, avisos, origem: 'app' };
+  }
+
   /* --------------------------------- MISSAL ------------------------------- */
   const PALAVRAS_SOLENIDADES = [
     [/rei do universo/, 'CRISTO-REI'], [/santissima trindade/, 'TRINDADE'], [/corpo e sangue/, 'CORPUS-CHRISTI'],
@@ -747,6 +766,7 @@
    *   extras: [{ nome, doc?, tipo: 'roteiro'|'preces'|'documento', data, rotulo }],
    *   outros: [nomes de documentos apenas publicados],
    *   escala: planilhas (Office.readXlsx) | null,
+   *   escalaApp: conteúdo de dados/escala.json (publicado pelo app) | null — tem preferência sobre a planilha,
    *   lecionario: { 'referência normalizada': 'II / 1149' },
    *   missal: índice dados/missal.json
    * }
@@ -778,7 +798,10 @@
     const infoDomingo = dias.find((d) => d.data === domingo);
     if (!infoDomingo) avisos.push('O arquivo de leituras não tem o domingo desta semana.');
 
-    const escala = entrada.escala ? lerEscala(entrada.escala, segunda, domingo) : { porDia: {}, avisos: ['Planilha de escala não enviada: a escala ficará vazia.'] };
+    const doApp = entrada.escalaApp ? escalaDoApp(entrada.escalaApp, segunda, domingo) : null;
+    if (entrada.escalaApp && !doApp && !entrada.escala) avisos.push('A escala publicada pelo app ainda não chega até esta semana: a escala ficará vazia.');
+    const escala = doApp || (entrada.escala ? lerEscala(entrada.escala, segunda, domingo)
+      : { porDia: {}, avisos: entrada.escalaApp ? [] : ['Escala não encontrada (dados/escala.json): a escala ficará vazia.'] });
     avisos.push(...escala.avisos);
 
     const roteiros = {};
@@ -960,7 +983,7 @@
       roteiroLabel: `📖 Roteiro — ${nomeDomingo || 'Domingo'}${roteiros[`roteiro_${legado}`] && roteiros[`roteiro_${legado}`].missas ? ' (demais Missas)' : ''}`,
       roteiroExtras: extras.roteiro,
       precesExtras: extras.preces,
-      nota: `Leituras conforme “${entrada.leituras.nome}”; escala conforme a planilha de escala da paróquia; páginas do Missal conforme os roteiros e o índice do Missal Romano.`,
+      nota: `Leituras conforme “${entrada.leituras.nome}”; escala conforme ${escala.origem === "app" ? "o controle de escala da paróquia" : "a planilha de escala da paróquia"}; páginas do Missal conforme os roteiros e o índice do Missal Romano.`,
       dias: cartoes,
       fimDeSemana,
       documentos: documentos.map(caminho),
@@ -1015,7 +1038,7 @@
   }
 
   return {
-    papelIGMR, lerLeituras, lerRoteiro, lerPreces, lerEscala, missalDoRoteiro, missalDoIndice, montarSemana, finalizarSemana,
+    papelIGMR, lerLeituras, lerRoteiro, lerPreces, lerEscala, escalaDoApp, missalDoRoteiro, missalDoIndice, montarSemana, finalizarSemana,
     atualizarLecionario, chaveLecionario, chaveBase, paginaLecionario, cicloDominical, anoFerial, anoLiturgico, bucketDaPagina, tempoDaData, pascoa, maisProxima, semanaLegada, slug, somarDias, diaDaSemana, dataCurta, tituloData
   };
 }));
