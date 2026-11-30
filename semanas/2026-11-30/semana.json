@@ -36,6 +36,11 @@
      "Confissões e Direção Espiritual"
     ]
    ],
+   "equipe": {
+    "comentarista": "Mali",
+    "leitor": "Gislaine Azevedo",
+    "projecao": "Alessandro"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -95,6 +100,11 @@
      "Não haverá confissões nem direção espiritual — secretaria fechada"
     ]
    ],
+   "equipe": {
+    "comentarista": "Fabio",
+    "leitor": "Carlos Alberto Braile",
+    "projecao": "Isabela"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -144,6 +154,11 @@
      "Pe. Heriberto"
     ]
    ],
+   "equipe": {
+    "comentarista": "Carla",
+    "leitor": "Sidney Paschoal Scarchetti",
+    "projecao": "Alessandro"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -207,6 +222,11 @@
      "Confissões — Padre de Schoenstatt"
     ]
    ],
+   "equipe": {
+    "comentarista": "Flavia",
+    "leitor": "Miguel José Soares",
+    "projecao": "Reni"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -272,6 +292,28 @@
      "confissao",
      "Confissões (durante a Missa)"
     ]
+   ],
+   "equipes": [
+    {
+     "hora": "05h30",
+     "local": "Igreja Matriz",
+     "comentarista": "Selma",
+     "leitor": "Laise Santos Scarchetti",
+     "projecao": "Datashow"
+    },
+    {
+     "hora": "12h00",
+     "local": "Igreja Matriz",
+     "comentarista": "Lu",
+     "leitor": "Rita de Cássia Vezozzo Brail",
+     "projecao": "Lisandro"
+    },
+    {
+     "hora": "19h30",
+     "local": "Igreja Matriz",
+     "leitor": "Jorge Luis Tomedi e Neide Aparecida Pereira",
+     "projecao": "Datashow"
+    }
    ],
    "leituras": [
     [
