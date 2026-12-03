@@ -39,7 +39,13 @@ def processar(arq):
         for i, tr in enumerate(trs):
             trPr = tr.find(qn('w:trPr'))
             if trPr is None: trPr = OxmlElement('w:trPr'); tr.insert(0 if tr.find(qn('w:tblPrEx')) is None else 1, trPr)
-            if trPr.find(qn('w:cantSplit')) is None: trPr.append(OxmlElement('w:cantSplit'))
+            # linha longa demais para uma página (ex.: ladainha): pode quebrar entre as invocações,
+            # mas cada invocação fica inteira; as demais linhas nunca se partem
+            longa = max((len(tc.findall(qn('w:p'))) for tc in tr.findall(qn('w:tc'))), default=0) > 25
+            if longa:
+                for cs in trPr.findall(qn('w:cantSplit')): trPr.remove(cs)
+                for p in tr.iter(qn('w:p')): flag(p, 'w:keepLines')
+            elif trPr.find(qn('w:cantSplit')) is None: trPr.append(OxmlElement('w:cantSplit'))
             tcs = tr.findall(qn('w:tc'))
             unica = len(tcs) == 1
             # orientação (linha única) ou papel «Sacerdote | Oremos.» → manter com a próxima

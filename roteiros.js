@@ -491,6 +491,178 @@ window.roteirosData = {
     "pdfHash": "7919ef253f9097e7",
     "icone": "ostensorio"
   },
+  "roteiro_12_sexta": {
+    "tipo": "roteiro",
+    "titulo": "Roteiro — 1ª sexta-feira — Missas das 5h30 e 12h00 — 04/12/2026",
+    "botao": "📖 Roteiro — 1ª sexta-feira (5h30 e 12h00)",
+    "fonte": "semanas/2026-11-30/1ª SEXTA-FEIRA - MISSAS 05H30 E 12H00 - 4 DEZEMBRO 2026.docx",
+    "missas": [
+      {
+        "data": "2026-12-04",
+        "hora": "05h30",
+        "local": "Igreja Matriz"
+      },
+      {
+        "data": "2026-12-04",
+        "hora": "12h00",
+        "local": "Igreja Matriz"
+      }
+    ],
+    "cabecalho": "● 1ª SEXTA-FEIRA DO MÊS – SEXTA-FEIRA, 4 DE DEZEMBRO DE 2026 – 05h30 E 12h00 – IGREJA MATRIZ – FÉRIA DO ADVENTO – COR ROXA",
+    "secoes": [
+      {
+        "titulo": "Orientações",
+        "linhas": [
+          ["Orientação", "1ª sexta-feira do mês, no Tempo do Advento: não se celebra a Missa votiva do Sagrado Coração de Jesus; celebra-se a Missa da sexta-feira da 1ª Semana do Advento (féria, cor roxa), com as leituras, as orações, o Prefácio do Advento I e a Oração Eucarística II, próprios do Tempo. Mesmo assim, o presbitério é ornamentado com a imagem do Sagrado Coração de Jesus. O altar é ornado com flores de modo moderado, e os instrumentos musicais acompanham o canto com moderação (IGMR 305 e 313). Não se diz o Glória."],
+          ["Orientação", "10 minutos antes de iniciar a Missa (5h30 e 12h00), um integrante do Apostolado da Oração inicia a recitação da Ladainha do Sagrado Coração de Jesus (texto no início dos Ritos Iniciais). Iniciada a Ladainha, o datashow coloca nos dois telões a orientação: “SILÊNCIO”."],
+          ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
+          ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
+        ]
+      },
+      {
+        "titulo": "RITOS INICIAIS",
+        "linhas": [
+          ["Orientação", "Antes da Missa, 10 minutos antes do início: Ladainha do Sagrado Coração de Jesus, conduzida por um integrante do Apostolado da Oração; todos respondem."],
+          ["Apostolado da Oração", "Senhor, tende piedade de nós.\nJesus Cristo, tende piedade de nós.\nSenhor, tende piedade de nós.\nJesus Cristo, ouvi-nos.\nJesus Cristo, atendei-nos.\nPai celeste, que sois Deus, tende piedade de nós.\nFilho, Redentor do mundo, que sois Deus, tende piedade de nós.\nEspírito Santo, que sois Deus, tende piedade de nós.\nSantíssima Trindade, que sois um só Deus, tende piedade de nós.\nCoração de Jesus, Filho do Pai eterno, tende piedade de nós.\nCoração de Jesus, formado pelo Espírito Santo no seio da Virgem Mãe, tende piedade de nós.\nCoração de Jesus, unido substancialmente ao Verbo de Deus, tende piedade de nós.\nCoração de Jesus, de majestade infinita, tende piedade de nós.\nCoração de Jesus, templo santo de Deus, tende piedade de nós.\nCoração de Jesus, tabernáculo do Altíssimo, tende piedade de nós.\nCoração de Jesus, casa de Deus e porta do Céu, tende piedade de nós.\nCoração de Jesus, fornalha ardente de caridade, tende piedade de nós.\nCoração de Jesus, receptáculo de justiça e de amor, tende piedade de nós.\nCoração de Jesus, cheio de bondade e de amor, tende piedade de nós.\nCoração de Jesus, abismo de todas as virtudes, tende piedade de nós.\nCoração de Jesus, digníssimo de todo o louvor, tende piedade de nós.\nCoração de Jesus, Rei e centro de todos os corações, tende piedade de nós.\nCoração de Jesus, no qual estão todos os tesouros da sabedoria e ciência, tende piedade de nós.\nCoração de Jesus, no qual habita toda a plenitude da divindade, tende piedade de nós.\nCoração de Jesus, no qual o Pai põe todas as suas complacências, tende piedade de nós.\nCoração de Jesus, de cuja plenitude todos nós participamos, tende piedade de nós.\nCoração de Jesus, desejado das colinas eternas, tende piedade de nós.\nCoração de Jesus, paciente e de muita misericórdia, tende piedade de nós.\nCoração de Jesus, rico para todos que vos invocam, tende piedade de nós.\nCoração de Jesus, fonte de vida e santidade, tende piedade de nós.\nCoração de Jesus, propiciação por nossos pecados, tende piedade de nós.\nCoração de Jesus, saturado de opróbrios, tende piedade de nós.\nCoração de Jesus, esmagado de dor por causa dos nossos pecados, tende piedade de nós.\nCoração de Jesus, feito obediente até a morte, tende piedade de nós.\nCoração de Jesus, transpassado pela lança, tende piedade de nós.\nCoração de Jesus, fonte de toda consolação, tende piedade de nós.\nCoração de Jesus, nossa vida e ressurreição, tende piedade de nós.\nCoração de Jesus, nossa paz e reconciliação, tende piedade de nós.\nCoração de Jesus, vítima dos pecadores, tende piedade de nós.\nCoração de Jesus, salvação dos que em vós esperam, tende piedade de nós.\nCoração de Jesus, esperança dos que morrem em vós, tende piedade de nós.\nCoração de Jesus, delícias de todos os santos, tende piedade de nós.\nCordeiro de Deus, que tirais os pecados do mundo, perdoai-nos, Senhor.\nCordeiro de Deus, que tirais os pecados do mundo, ouvi-nos, Senhor.\nCordeiro de Deus, que tirais os pecados do mundo, tende piedade de nós, Senhor.\nV. Jesus, manso e humilde de coração,\nR. Fazei o nosso coração semelhante ao vosso.\nOremos:\nDeus eterno e todo-poderoso, olhai para o Coração do vosso diletíssimo Filho e para os louvores e satisfações que Ele, em nome dos pecadores, vos tem tributado; e, deixando-vos aplacar, perdoai aos que imploram a vossa misericórdia, em nome de vosso mesmo Filho, Jesus Cristo, que convosco vive e reina na unidade do Espírito Santo. Amém."],
+          ["Orientação", "Antes do canto de entrada, o comentarista saúda a assembleia:"],
+          ["Comentarista", "Louvado seja Nosso Senhor Jesus Cristo!"],
+          ["Todos", "Para sempre seja louvado."],
+          ["Orientação", "O comentarista apresenta as intenções da Missa."],
+          ["Orientação", "Missa sem transmissão:"],
+          ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
+          ["Orientação", "Monição inicial:"],
+          ["Comentarista", "Irmãos e irmãs, sejam todos muito bem-vindos a esta Santa Missa da primeira sexta-feira do mês! Diante da imagem do Sagrado Coração de Jesus, confiamos ao seu amor a nossa vida, as nossas famílias e a nossa comunidade. Neste mês de dezembro, unidos ao Santo Padre, o Papa Leão, rezamos pelas famílias monoparentais, que vivem a ausência de um pai ou de uma mãe, para que encontrem na Igreja apoio e acompanhamento e, na fé, ajuda e força nos momentos difíceis. Com alegria, acompanhemos a procissão de entrada, cantando."],
+          ["Cantores", "Canto de Entrada"],
+          ["Sacerdote", "Em nome do Pai ✠ e do Filho e do Espírito Santo."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."],
+          ["Todos", "Bendito seja Deus que nos reuniu no amor de Cristo."],
+          ["Sacerdote", "Irmãos e irmãs, reconheçamos os nossos pecados, para celebrarmos dignamente os santos mistérios."],
+          ["Cantores", "Ato Penitencial"],
+          ["Sacerdote", "(segue-se a absolvição sacerdotal)\nDeus todo-poderoso tenha compaixão de nós, perdoe os nossos pecados e nos conduza à vida eterna."],
+          ["Todos", "Amém."],
+          ["Orientação", "Seguem-se as invocações Senhor, tende piedade de nós (Kýrie, eléison), caso já não tenham ocorrido no ato penitencial:"],
+          ["Sacerdote", "Senhor, tende piedade de nós."],
+          ["Todos", "Senhor, tende piedade de nós."],
+          ["Sacerdote", "Cristo, tende piedade de nós."],
+          ["Todos", "Cristo, tende piedade de nós."],
+          ["Sacerdote", "Senhor, tende piedade de nós."],
+          ["Todos", "Senhor, tende piedade de nós."],
+          ["Orientação", "Não se diz o Glória (Tempo do Advento)."],
+          ["Sacerdote", "Oremos."],
+          ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
+          ["Sacerdote", "Oração da Coleta (pág. 101)"],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "LITURGIA DA PALAVRA",
+        "linhas": [
+          ["Leitor", "Is 29,17-24"],
+          ["Leitor", "Palavra do Senhor."],
+          ["Todos", "Graças a Deus."],
+          ["Orientação", "Breve silêncio para meditar a Palavra (IGMR 56)."],
+          ["Salmista", "Salmo Responsorial Sl 26(27),1.4.13-14 (R. 1a)"],
+          ["Cantores e Todos", "Aclamação ao Evangelho: Eis que virá o nosso Deus com poder e majestade, e ele há de iluminar os olhos dos seus servos!"],
+          ["Diácono / Sacerdote", "O Senhor esteja convosco."],
+          ["Todos", "Ele está no meio de nós."],
+          ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Mateus."],
+          ["Todos", "Glória a vós, Senhor."],
+          ["Diácono / Sacerdote", "Mt 9,27-31"],
+          ["Diácono / Sacerdote", "Palavra da Salvação."],
+          ["Todos", "Glória a vós, Senhor."],
+          ["Sacerdote / Diácono", "Homilia."],
+          ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
+          ["Todos", "Para sempre seja louvado."],
+          ["Orientação", "Breve silêncio depois da homilia (IGMR 66)."],
+          ["Sacerdote", "Faz a introdução às preces."],
+          ["Diácono / Leitor", "Conforme formulário de preces para cada horário."],
+          ["Sacerdote", "Finaliza as preces."],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "LITURGIA EUCARÍSTICA",
+        "linhas": [
+          ["Comentarista", "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."],
+          ["Cantores", "Canto das Oferendas"],
+          ["Sacerdote", "Preparação das oferendas."],
+          ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
+          ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
+          ["Sacerdote", "Oração sobre as Oferendas (pág. 101)"],
+          ["Todos", "Amém."],
+          ["Sacerdote", "O Senhor esteja convosco."],
+          ["Todos", "Ele está no meio de nós."],
+          ["Sacerdote", "Corações ao alto."],
+          ["Todos", "O nosso coração está em Deus."],
+          ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
+          ["Todos", "É nosso dever e nossa salvação."],
+          ["Orientação", "Prefácio do Advento I (pág. 451) e Oração Eucarística II (pág. 537)."],
+          ["Sacerdote", "(Prefácio do Advento I – pág. 451) Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso, por Cristo, Senhor nosso. Revestido da nossa fragilidade, ele veio a primeira vez para realizar seu eterno plano de amor e abrir-nos o caminho da salvação. Revestido de sua glória, ele virá uma segunda vez, para conceder-nos em plenitude os dons prometidos que hoje vigilantes esperamos. Por isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes entoamos o hino da vossa glória, cantando (dizendo) a uma só voz:"],
+          ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
+          ["Sacerdote", "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."],
+          ["Todos", "Enviai o vosso Espírito Santo!"],
+          ["Sacerdote", "Estando para ser entregue e abraçando livremente a paixão, Jesus tomou o pão, pronunciou a bênção de ação de graças, partiu e o deu a seus discípulos, dizendo:\nTOMAI, TODOS E COMEI: ISTO É O MEU CORPO, QUE SERÁ ENTREGUE POR VÓS.\nDo mesmo modo, no fim da Ceia, ele tomou o cálice em suas mãos e, dando graças novamente, o entregou a seus discípulos, dizendo:\nTOMAI, TODOS E BEBEI: ESTE É O CÁLICE DO MEU SANGUE, O SANGUE DA NOVA E ETERNA ALIANÇA, QUE SERÁ DERRAMADO POR VÓS E POR TODOS PARA REMISSÃO DOS PECADOS. FAZEI ISTO EM MEMÓRIA DE MIM.\nMistério da fé e do amor!"],
+          ["Todos", "Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!"],
+          ["Sacerdote", "Celebrando, pois, o memorial da morte e ressurreição do vosso Filho, nós vos oferecemos, ó Pai, o Pão da vida e o Cálice da salvação; e vos agradecemos porque nos tornastes dignos de estar aqui na vossa presença e vos servir."],
+          ["Todos", "Aceitai, ó Senhor, a nossa oferta!"],
+          ["Sacerdote", "Suplicantes, vos pedimos que, participando do Corpo e Sangue de Cristo, sejamos reunidos pelo Espírito Santo num só corpo."],
+          ["Todos", "O Espírito nos una num só corpo!"],
+          ["Sacerdote", "Lembrai-vos, ó Pai, da vossa Igreja que se faz presente pelo mundo inteiro; que ela cresça na caridade, em comunhão com o Papa Leão, com o nosso Bispo Geremias, os bispos do mundo inteiro, os presbíteros, os diáconos e todos os ministros do vosso povo."],
+          ["Todos", "Lembrai-vos, ó Pai, da vossa Igreja!"],
+          ["Sacerdote", "Lembrai-vos também, na vossa misericórdia, dos nossos irmãos e irmãs que adormeceram na esperança da ressurreição e de todos os que partiram desta vida; acolhei-os junto a vós na luz da vossa face."],
+          ["Todos", "Concedei-lhes, ó Senhor, a luz eterna!"],
+          ["Sacerdote", "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."],
+          ["Sacerdote", "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "RITO DA COMUNHÃO",
+        "linhas": [
+          ["Sacerdote", "Obedientes à palavra do Salvador e formados por seu divino ensinamento, ousamos dizer:"],
+          ["Todos", "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal."],
+          ["Sacerdote", "Livrai-nos de todos os males, ó Pai, e dai-nos hoje a vossa paz. Ajudados pela vossa misericórdia, sejamos sempre livres do pecado e protegidos de todos os perigos, enquanto aguardamos a feliz esperança e a vinda do nosso Salvador, Jesus Cristo."],
+          ["Todos", "Vosso é o Reino, o poder e a glória para sempre."],
+          ["Sacerdote", "Senhor Jesus Cristo, dissestes aos vossos Apóstolos: Eu vos deixo a paz, eu vos dou a minha paz. Não olheis os nossos pecados, mas a fé que anima vossa Igreja; dai-lhe, segundo o vosso desejo, a paz e a unidade. Vós que sois Deus com o Pai e o Espírito Santo."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "A paz do Senhor esteja sempre convosco."],
+          ["Todos", "O amor de Cristo nos uniu."],
+          ["Diácono / Sacerdote", "(Opcional – abraço da paz) Irmãos e irmãs, saudai-vos em Cristo Jesus."],
+          ["Orientação", "Se houver o abraço da paz, cada um saúda sobriamente apenas quem está mais próximo (IGMR 82)."],
+          ["Orientação", "Fração do pão: enquanto o sacerdote parte o pão, canta-se ou diz-se o Cordeiro de Deus, repetindo-o enquanto durar a fração (IGMR 83)."],
+          ["Todos", "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus que tirais o pecado do mundo, dai-nos a paz."],
+          ["Sacerdote", "Felizes os convidados para a Ceia do Senhor. Eis o Cordeiro de Deus, que tira o pecado do mundo."],
+          ["Todos", "Senhor, eu não sou digno/a de que entreis em minha morada, mas dizei uma palavra e serei salvo/a."],
+          ["Orientação", "Comunhão do sacerdote (em silêncio)."],
+          ["Comentarista", "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."],
+          ["Cantores", "Canto da Comunhão ."],
+          ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
+          ["Sacerdote", "Oremos."],
+          ["Sacerdote", "Oração depois da Comunhão (pág. 101)"],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "RITOS DE ENCERRAMENTO",
+        "linhas": [
+          ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
+          ["Sacerdote", "Bênção dos pães (quando houver)."],
+          ["Sacerdote", "Nossa Senhora Auxiliadora!"],
+          ["Todos", "Rogai por nós."],
+          ["Sacerdote", "O Senhor esteja convosco!"],
+          ["Todos", "Ele está no meio de nós."],
+          ["Sacerdote", "Abençoe-vos Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo."],
+          ["Todos", "Amém."],
+          ["Diácono / Sacerdote", "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"],
+          ["Todos", "Graças a Deus."],
+          ["Cantores", "Canto Final."]
+        ]
+      }
+    ],
+    "pdf": "semanas/2026-11-30/pdf/1ª SEXTA-FEIRA - MISSAS 05H30 E 12H00 - 4 DEZEMBRO 2026.pdf",
+    "pdfHash": "030e792c9abee701"
+  },
   "roteiro_13_imaculada": {
     "tipo": "roteiro",
     "titulo": "Roteiro — Imaculada Conceição — 08/12/2026",
