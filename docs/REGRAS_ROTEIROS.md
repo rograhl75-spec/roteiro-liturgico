@@ -69,3 +69,11 @@
     - **solenidade em dia de semana** (ex.: Imaculada Conceição, Natal, Santa Maria Mãe de Deus) e **roteiro próprio** de sábado ou domingo 18h30 (regra 14): somente «Missa com transmissão»;
     - **dia de semana sem solenidade** (féria, memória, festa, missa votiva — ex.: Sagrado Coração de Jesus na 1ª sexta-feira —, 7º dia da Oitava do Natal com o Te Deum em 31/12): somente «Missa sem transmissão»;
     - **roteiro do fim de semana usado em várias Missas**: as duas versões, com o horário no rótulo — «Missas com transmissão (sábado e domingo, 18h30 – Igreja Matriz):» e «Demais Missas (sem transmissão):». Se o roteiro valer só para um dos horários transmitidos (ex.: quando o outro tem roteiro próprio), o rótulo indica só esse horário.
+
+16. **1ª sexta-feira do mês — Missas das 5h30 e 12h00 (Igreja Matriz)**: sempre têm **roteiro próprio** (um só para os dois horários, com `"missas"` das 5h30 e 12h00 — regra 14), mesmo quando não há Missa votiva:
+    - **Missa votiva do Sagrado Coração de Jesus** quando as rubricas permitem (férias do Tempo Comum). No **Advento**, na **Quaresma**, nas oitavas e nos dias com memória obrigatória, festa ou solenidade, **não** se celebra a votiva: celebra-se a **Missa do dia**, com as leituras, as orações, o prefácio e a Oração Eucarística próprios do Tempo;
+    - **sempre**: o presbitério é ornamentado com a **imagem do Sagrado Coração de Jesus**, e, **10 minutos antes** de cada Missa, um integrante do **Apostolado da Oração** conduz a **Ladainha do Sagrado Coração de Jesus** (texto completo no início dos Ritos Iniciais, sem marca-texto); nesse dia ela substitui o convite ao Terço Mariano;
+    - a **monição inicial** traz a **intenção de oração do Papa** daquele mês (ex.: dezembro de 2026: famílias monoparentais), sem antecipar as leituras;
+    - não há transmissão (regra 15): só «Missa sem transmissão»;
+    - a Adoração Solene das 19h30 tem documento próprio, com o ícone do ostensório na página.
+

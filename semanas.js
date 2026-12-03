@@ -11,6 +11,7 @@ window.semanasData = [
   "roteiroExtras": [
    "rito",
    "ecc",
+   "sexta",
    "adoracao"
   ],
   "precesExtras": [],
@@ -353,6 +354,11 @@ window.semanasData = [
     "botoes": [
      {
       "tipo": "roteiro",
+      "chave": "sexta",
+      "rotulo": "📖 Roteiro — Missas das 5h30 e 12h00"
+     },
+     {
+      "tipo": "roteiro",
       "chave": "adoracao",
       "rotulo": "Adoração Solene (19h30)",
       "icone": "ostensorio"
@@ -481,6 +487,7 @@ window.semanasData = [
    "semanas/2026-11-30/2º DOMINGO DO ADVENTO - 5 E 6 DEZEMBRO 2026 - ANO B.docx",
    "semanas/2026-11-30/2º DOMINGO DO ADVENTO - SÁBADO 18H30 - 5 DEZEMBRO 2026.docx",
    "semanas/2026-11-30/PRECES - 2º DOMINGO DO ADVENTO - 5 E 6 DEZEMBRO 2026.docx",
+   "semanas/2026-11-30/1ª SEXTA-FEIRA - MISSAS 05H30 E 12H00 - 4 DEZEMBRO 2026.docx",
    "semanas/2026-11-30/ADORAÇÃO EUCARÍSTICA SOLENE - 4 DEZEMBRO 2026.docx",
    "semanas/2026-11-30/RITO - 2ª VELA DO ADVENTO - 5 E 6 DEZEMBRO 2026.docx"
   ]
