@@ -33,3 +33,5 @@ A página mostra, imprime e envia (WhatsApp) o **PDF gerado do próprio .docx** 
     node ferramentas/montar-site.js && node validate-data.js
 
 Requer LibreOffice (soffice) e a fonte EB Garamond instalada (alias Garamond → EB Garamond no fontconfig). As leituras continuam no formato Lecionário.
+
+**Qual EB Garamond**: o padrão de todos os documentos é a **EB Garamond** atual (Octavio Pardo, arquivos `EBGaramond-Regular.ttf`, `-Italic`, `-Bold`…). Confira no PDF com `pdffonts`: aparece `EBGaramond-Regular`. **Exceção: Adoração Eucarística Solene** — foi paginada com a variante antiga **EB Garamond 12** (pacote `fonts-ebgaramond`; no PDF aparece `EBGaramond12-Regular`), mais estreita. Para regenerar a Adoração sem mudar as quebras de página, gere-a com essa variante (deixe só ela instalada nesse momento): com a EB Garamond atual o PDF passa de 9 para 12 páginas.
