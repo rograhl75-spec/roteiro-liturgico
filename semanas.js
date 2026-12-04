@@ -387,7 +387,7 @@ window.semanasData = [
       [
        "19h00",
        "Capela São Domingos Sávio",
-       "Pe. Laurindo"
+       "Pe. Lairton"
       ],
       [
        "11h00",
@@ -403,6 +403,14 @@ window.semanasData = [
        "casamento",
        "Matrimônio — Victor e Lorrayne"
       ]
+     ],
+     "equipes": [
+      {
+       "hora": "18h30",
+       "local": "Igreja Matriz",
+       "leitor": "José Roberto Facco",
+       "leitor2": "Patrícia Marques de Matos Okura"
+      }
      ]
     },
     {
@@ -424,6 +432,26 @@ window.semanasData = [
        "Igreja Matriz",
        "Pe. Heriberto"
       ]
+     ],
+     "equipes": [
+      {
+       "hora": "09h00",
+       "local": "Igreja Matriz",
+       "leitor": "Maria A Coelho",
+       "leitor2": "Lavínia Xavier Villela"
+      },
+      {
+       "hora": "11h00",
+       "local": "Igreja Matriz",
+       "leitor": "Sergio Santiene Oliveira Vidal",
+       "leitor2": "Danielle de Marchi Tosatti"
+      },
+      {
+       "hora": "18h30",
+       "local": "Igreja Matriz",
+       "leitor": "Vanderlei Splicido",
+       "leitor2": "Nárria Chokr Rodrigues"
+      }
      ]
     }
    ],
@@ -704,20 +732,6 @@ window.semanasData = [
       "19h00",
       "Igreja Matriz",
       "Pe. Laurindo"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "Pe. Laurindo",
-      "confissao",
-      "Confissões"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "Pe. Rafael",
-      "confissao",
-      "Confissões — Padre de Schoenstatt"
      ]
     ],
     "leituras": [
@@ -1117,20 +1131,6 @@ window.semanasData = [
       "19h00",
       "Igreja Matriz",
       "Pe. Laurindo"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "Pe. Laurindo",
-      "confissao",
-      "Confissões"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "Pe. Rafael",
-      "confissao",
-      "Confissões — Padre de Schoenstatt"
      ]
     ],
     "leituras": [

@@ -401,6 +401,14 @@
       "casamento",
       "Matrimônio — Victor e Lorrayne"
      ]
+    ],
+    "equipes": [
+     {
+      "hora": "18h30",
+      "local": "Igreja Matriz",
+      "leitor": "José Roberto Facco",
+      "leitor2": "Patrícia Marques de Matos Okura"
+     }
     ]
    },
    {
@@ -422,6 +430,26 @@
       "Igreja Matriz",
       "Pe. Heriberto"
      ]
+    ],
+    "equipes": [
+     {
+      "hora": "09h00",
+      "local": "Igreja Matriz",
+      "leitor": "Maria A Coelho",
+      "leitor2": "Lavínia Xavier Villela"
+     },
+     {
+      "hora": "11h00",
+      "local": "Igreja Matriz",
+      "leitor": "Sergio Santiene Oliveira Vidal",
+      "leitor2": "Danielle de Marchi Tosatti"
+     },
+     {
+      "hora": "18h30",
+      "local": "Igreja Matriz",
+      "leitor": "Vanderlei Splicido",
+      "leitor2": "Nárria Chokr Rodrigues"
+     }
     ]
    }
   ],
@@ -2202,21 +2230,178 @@
    "titulo": "Adoração Eucarística Solene — 4/12/2026 — 19h30",
    "fonte": "semanas/2026-11-30/ADORAÇÃO EUCARÍSTICA SOLENE - 4 DEZEMBRO 2026.docx",
    "botao": "Adoração Solene (19h30)",
-   "cabecalho": "● ADORAÇÃO EUCARÍSTICA SOLENE – 4 DE DEZEMBRO DE 2026 – 19h30 – IGREJA MATRIZ – COR BRANCA",
+   "pdf": "semanas/2026-11-30/pdf/ADORAÇÃO EUCARÍSTICA SOLENE - 4 DEZEMBRO 2026.pdf",
+   "pdfHash": "025a8d0abead8d38",
+   "icone": "ostensorio",
+   "cabecalho": "Página2Página2ADORAÇÃO EUCARÍSTICA SOLENE – 4 DE DEZEMBRO DE 2026 – 19h30 – COR BRANCA Página2 Página2",
    "secoes": [
     {
-     "titulo": "ADORAÇÃO EUCARÍSTICA SOLENE",
+     "titulo": "ADORAÇÃO EUCARÍSTICA",
      "linhas": [
       [
-       "Orientação",
-       "Abra o documento original para ver o roteiro completo."
+       "Liturgia",
+       "Iluminação na penumbra para a Igreja (momentos antes de iniciar a celebração)"
+      ],
+      [
+       "Comentarista",
+       "Queridos irmãos e irmãs, o Senhor vos dê a paz!\n“Preparai o caminho do Senhor, endireitai as suas veredas.”"
+      ],
+      [
+       "Acólito",
+       "Toca-se o sino por 3 vezes e abre-se a porta central da Igreja. Ao iniciar o canto, entram em procissão na seguinte ordem: Turiferário, naveteiro, ceroferários, diácono com o Evangeliário elevado e demais celebrantes."
+      ],
+      [
+       "Cantores",
+       "VERBUM PANIS Procissão de entrada"
+      ],
+      [
+       "Diácono",
+       "O diácono chegando ao presbitério, apresenta o Evangeliário e o coloca na credência ao lado do sacrário.\nBusca a Hóstia Consagrada no Sacrário, coloca no Ostensório, aguarda finalizar o canto e leva ao altar para ser exposto."
+      ],
+      [
+       "Cantores",
+       "Canto de Exposição Inicia assim que finalizar o canto anterior e termina assim que o padre ajoelhar, após a incensação."
+      ],
+      [
+       "Coroinhas",
+       "Apresentam o turíbulo e a naveta para a incensação."
+      ],
+      [
+       "Sacerdote",
+       "O padre incensa o sacramento."
+      ],
+      [
+       "Sacerdote",
+       "Em nome do Pai ✠ e do Filho e do Espírito Santo."
+      ],
+      [
+       "Comentarista",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "O Senhor esteja convosco."
+      ],
+      [
+       "Comentarista",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Sacerdote",
+       "Nós vos adoramos e vos louvamos Senhor Jesus Cristo porque pela Vossa admirável Cruz redimistes o mundo inteiro."
+      ],
+      [
+       "Cantores",
+       "Fundo musical em preparação para a próxima música"
+      ],
+      [
+       "Sacerdote",
+       "Senhor Jesus Cristo, nós Te adoramos aqui, na Eucaristia, sob as espécies do pão, nas quais quiseste esconder a Tua glória e permanecer entre nós. Nós Te adoramos diante do altar que nos recorda o mistério da Tua encarnação no seio da Virgem Maria. Nós Te adoramos neste tempo do Advento, em que desejamos abrir novamente e inteiramente o nosso coração à Tua vinda."
+      ],
+      [
+       "Cantores",
+       "MÚSICA DE ADORAÇÃO – VEM SENHOR JESUS\nCantar a música inteira e, finalizando, manter somente o FUNDO MUSICAL.\n+ SILÊNCIO COM FUNDO MUSICAL\n(Depois de um tempo ajoelhados pode-se sentar e o fundo musical continua)\nSe ministério achar oportuno, poderá repetir o refrão da canção – DEPOIS DISSO, JÁ MUDAR PARA O SALMO, SEM PARAR A MÚSICA"
+      ],
+      [
+       "Salmista",
+       "Salmo 71 (Padre vai acenar com a cabeça para iniciar o salmo)\nO cantor principal canta o refrão no início. Depois, as estrofes são cantadas intercaladas: o cantor principal canta as estrofes em letra normal e o povo canta as estrofes em negrito, uma estrofe de cada vez. O salmo inteiro deve estar no datashow."
+      ],
+      [
+       "Cantores",
+       "FUNDO MUSICAL\nManter o fundo musical do salmo até o Diácono chegar no ambão para a proclamação do Evangelho"
+      ],
+      [
+       "Diácono",
+       "SEM FUNDO MUSICAL + LEITURA DO EVANGELHO:\n“Do Evangelho segundo Mateus (Mt 3,1-12)” usar o Evangeliário antigo\nEste texto é o Evangelho do 2º Domingo do Advento (Ano A): procurá-lo nessa data no Evangeliário."
+      ],
+      [
+       "Cantores",
+       "Finalizado o Evangelho, FUNDO MUSICAL MÉDIO E ENCAMINHAR PARA A PRÓXIMA MÚSICA\nCANTO – DIVINO ESPOSO, manter fundo até ficar de pé.\nPadre vai acenar com a cabeça para iniciar o pedido de perdão"
+      ],
+      [
+       "Sacerdote",
+       "INTRODUZ O PEDIDO DE PERDÃO\nDiante do apelo à conversão, reconheçamos humildemente os nossos pecados."
+      ],
+      [
+       "Música / Leitor",
+       "Quando o ministério de música iniciar o canto da estrofe, o leitor deverá se deslocar até o ambão para iniciar a recitação do texto seguinte, e assim, sucessivamente.\nKyrie eléison 2x"
+      ],
+      [
+       "Sacerdote",
+       "Mergulhados no mistério da presença do Senhor e confiantes em suas Benevolências, expressemos nossa esperança e o desejo que temos de sermos definitivamente incorporados no Cristo Ressuscitado."
+      ],
+      [
+       "Cantores",
+       "Canta-se Alma de Cristo (latim)\nAnima Christi, sanctifica me\nCorpus Christi, salva me\nSanguis Christi, inebria me\nAqua lateris Christi, lava me"
+      ],
+      [
+       "Sacerdote",
+       "SENHOR, A TUA ORAÇÃO NOS COMUNICA A VIDA. HUMILDEMENTE TE PEDIMOS: RECEBA A OUSADIA DO NOSSO CANTO, CUJAS SANTAS PALAVRAS AGORA TOCAMOS COM OS NOSSOS LÁBIOS."
+      ],
+      [
+       "Cantores",
+       "Pater noster, qui es in caelis: sanctificetur nomen tuum; adveniat regnum tuum; fiat voluntas tua, sicut in caelo et in terra.\nPanem nostrum quotidianum da nobis hodie; et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris; et ne nos inducas in tentationem; sed libera nos a malo.\n\nFinalizando Pai Nosso, já cantar o TÃO SUBLIME"
+      ]
+     ]
+    },
+    {
+     "titulo": "BENÇÃO SANTÍSSIMO SACRAMENTO",
+     "linhas": [
+      [
+       "Cantores",
+       "Tão sublime Sacramento adoremos neste altar, pois o Antigo Testamento deu ao Novo o seu lugar. Venha a fé por suplemento os sentidos completar. Ao eterno Pai cantemos a Jesus, o redentor, Ao Espírito exaltemos, na Trindade eterno amor. Ao Deus uno e trino demos a alegria do louvor. Amém!"
+      ],
+      [
+       "Liturgia",
+       "Toda a comunidade de joelhos."
+      ],
+      [
+       "Coroinhas",
+       "Colocar o véu umeral e apresentar o turíbulo fumegante."
+      ],
+      [
+       "Sacerdote",
+       "De pé, incensa o Santíssimo Sacramento."
+      ],
+      [
+       "Sacerdote",
+       "Do céu lhes destes o pão."
+      ],
+      [
+       "Comentarista",
+       "Que contém todo o sabor."
+      ],
+      [
+       "Sacerdote",
+       "Oremos.\nSenhor, que, neste admirável sacramento, nos deixastes o memorial de vossa paixão, concedei-nos a graça de venerar de tal modo os sagrados mistérios de vosso corpo e sangue, que possamos experimentar sempre em nós o fruto de vossa redenção. Vós que viveis e reinais com o Pai e o Espírito Santo."
+      ],
+      [
+       "Comentarista",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "Segue-se a benção do Santíssimo (o sacerdote pega o ostensório e, levantando-o com ambas as mãos envoltas no véu, volta-se para o povo e traça sobre o ele o sinal da cruz, sem dizer nada). Toca-se o sino três vezes, o diácono incensa, também com o canto calado."
+      ],
+      [
+       "Sacerdote",
+       "Ato de Louvor\nBendito seja Deus, Bendito seja seu santo nome.\nBendito seja Jesus Cristo, verdadeiro Deus e verdadeiro homem.\nBendito seja o nome de Jesus.\nBendito seja o seu sacratíssimo Coração."
+      ],
+      [
+       "Cantores",
+       "Canto de reposição do Santíssimo."
+      ],
+      [
+       "Diácono",
+       "Translado com o Ostensório em torno do presbitério acompanhado do coroinha com incenso. Leva o Ostensório até a credência, retira a Hóstia Consagrada e repõem no Sacrário.\nEleva o Evangeliário e se retira em procissão pelo corredor central na seguinte ordem: Turiferário, naveteiro, ceroferários, diácono com o Evangeliário elevado e demais celebrantes."
+      ],
+      [
+       "Liturgia",
+       "Acender todas as luzes assim que a equipe de celebração chegar ao átrio da Igreja."
       ]
      ]
     }
-   ],
-   "pdf": "semanas/2026-11-30/pdf/ADORAÇÃO EUCARÍSTICA SOLENE - 4 DEZEMBRO 2026.pdf",
-   "pdfHash": "7919ef253f9097e7",
-   "icone": "ostensorio"
+   ]
   },
   "roteiro_12_sexta": {
    "tipo": "roteiro",
