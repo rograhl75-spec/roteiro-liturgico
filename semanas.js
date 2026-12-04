@@ -387,7 +387,7 @@ window.semanasData = [
       [
        "19h00",
        "Capela São Domingos Sávio",
-       "Pe. Laurindo"
+       "Pe. Lairton"
       ],
       [
        "11h00",
@@ -704,20 +704,6 @@ window.semanasData = [
       "19h00",
       "Igreja Matriz",
       "Pe. Laurindo"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "Pe. Laurindo",
-      "confissao",
-      "Confissões"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "Pe. Rafael",
-      "confissao",
-      "Confissões — Padre de Schoenstatt"
      ]
     ],
     "leituras": [
@@ -1117,20 +1103,6 @@ window.semanasData = [
       "19h00",
       "Igreja Matriz",
       "Pe. Laurindo"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "Pe. Laurindo",
-      "confissao",
-      "Confissões"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "Pe. Rafael",
-      "confissao",
-      "Confissões — Padre de Schoenstatt"
      ]
     ],
     "leituras": [
