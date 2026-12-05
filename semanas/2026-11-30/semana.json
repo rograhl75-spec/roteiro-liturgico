@@ -406,8 +406,11 @@
      {
       "hora": "18h30",
       "local": "Igreja Matriz",
+      "comentarista": "Ana Paula",
       "leitor": "José Roberto Facco",
-      "leitor2": "Patrícia Marques de Matos Okura"
+      "leitor2": "Patrícia Marques de Matos Okura",
+      "preces": "Lucelena",
+      "liturgia": "Andrea, Simone e Igor"
      }
     ]
    },
@@ -435,20 +438,29 @@
      {
       "hora": "09h00",
       "local": "Igreja Matriz",
+      "comentarista": "Caroline",
       "leitor": "Maria A Coelho",
-      "leitor2": "Lavínia Xavier Villela"
+      "leitor2": "Lavínia Xavier Villela",
+      "preces": "Romualdo",
+      "liturgia": "Carla"
      },
      {
       "hora": "11h00",
       "local": "Igreja Matriz",
+      "comentarista": "Lisandro",
       "leitor": "Sergio Santiene Oliveira Vidal",
-      "leitor2": "Danielle de Marchi Tosatti"
+      "leitor2": "Danielle de Marchi Tosatti",
+      "preces": "Lu",
+      "liturgia": "Augusto, Cristina e Lu"
      },
      {
       "hora": "18h30",
       "local": "Igreja Matriz",
+      "comentarista": "Carla",
       "leitor": "Vanderlei Splicido",
-      "leitor2": "Nárria Chokr Rodrigues"
+      "leitor2": "Nárria Chokr Rodrigues",
+      "preces": "Selma",
+      "liturgia": "Duda, Maycon e Fabio"
      }
     ]
    }
