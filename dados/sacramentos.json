@@ -1,0 +1,13 @@
+{
+ "nota": "Datas dos sacramentos da catequese (informadas pela coordenação da catequese em 08/12/2026). Local: Igreja Matriz. Usado pela página (quadro «Sacramentos») e pela ferramenta Montar a semana (escala do dia e aviso de roteiro próprio — regra 17).",
+ "local": "Igreja Matriz",
+ "itens": [
+  { "data": "2027-04-04", "hora": "16h00", "sacramento": "Crisma (Confirmação)", "presidente": "Bispo", "celebracao": "2º Domingo da Páscoa (da Divina Misericórdia)" },
+  { "data": "2027-04-14", "hora": "19h00", "sacramento": "Crisma (Confirmação)", "obs": "turma adaptada", "celebracao": "Quarta-feira da 3ª Semana da Páscoa" },
+  { "data": "2027-04-25", "hora": "15h00", "sacramento": "Crisma (Confirmação)", "presidente": "Bispo", "celebracao": "5º Domingo da Páscoa" },
+  { "data": "2027-05-02", "hora": "16h00", "sacramento": "Crisma (Confirmação)", "presidente": "Bispo", "celebracao": "6º Domingo da Páscoa" },
+  { "data": "2027-06-20", "hora": "16h00", "sacramento": "Primeira Eucaristia", "celebracao": "12º Domingo do Tempo Comum" },
+  { "data": "2027-06-23", "hora": "19h00", "sacramento": "Primeira Eucaristia", "obs": "turma adaptada", "celebracao": "Quarta-feira da 12ª Semana do Tempo Comum (véspera da Natividade de São João Batista)" },
+  { "data": "2027-06-27", "hora": "16h00", "sacramento": "Primeira Eucaristia", "celebracao": "13º Domingo do Tempo Comum" }
+ ]
+}

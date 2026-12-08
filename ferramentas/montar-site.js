@@ -26,6 +26,15 @@ function hojeEmLondrina() {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date());
 }
 
+/* Datas dos sacramentos (dados/sacramentos.json): só as que ainda não passaram. */
+function sacramentosFuturos() {
+  const arq = path.join(raiz, 'dados', 'sacramentos.json');
+  if (!fs.existsSync(arq)) return [];
+  const { local, itens } = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  const hoje = hojeEmLondrina();
+  return (itens || []).filter((i) => i.data >= hoje).map((i) => ({ local, ...i }));
+}
+
 function lerSemanas() {
   const pasta = path.join(raiz, 'semanas');
   if (!fs.existsSync(pasta)) return [];
@@ -94,6 +103,7 @@ function gerar() {
   fs.writeFileSync(path.join(raiz, 'semanas.js'), `/* GERADO AUTOMATICAMENTE por ferramentas/montar-site.js — não edite.
    Para publicar uma semana, envie a pasta semanas/<segunda-feira>/ montada pela ferramenta. */
 window.semanasData = ${JSON.stringify(dadosSemanas, null, 1)};
+window.sacramentosData = ${JSON.stringify(sacramentosFuturos(), null, 1)};
 `);
 
   const blocos = leituras.map(([semana, itens]) => `    /* SEMANA DE ${semana.periodo.toUpperCase()} */\n` + itens.map(([chave, leitura]) =>

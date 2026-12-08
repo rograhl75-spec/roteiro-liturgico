@@ -77,3 +77,9 @@
     - não há transmissão (regra 15): só «Missa sem transmissão»;
     - a Adoração Solene das 19h30 tem documento próprio, com o ícone do ostensório na página.
 
+17. **Sacramentos da catequese (Crisma e Primeira Eucaristia)**: as datas ficam em `dados/sacramentos.json` (aparecem na página, no quadro «Sacramentos», e entram sozinhas na escala do dia quando a semana é montada). Cada uma dessas Missas tem **roteiro próprio** do horário (regra 14), feito a partir do roteiro do ano anterior e já no formato atual (nomes da IGMR, cores, fonte e paginação). Pontos que mudam de um ano para outro e devem ser conferidos:
+    - **Missa ritual × Missa do dia**: a Missa ritual da Confirmação **não** é permitida nos **domingos da Páscoa**, na **Oitava da Páscoa** e nas solenidades (IGMR 372 e Tabela dos dias litúrgicos): nesses dias rezam-se as orações, as leituras e o **prefácio do dia** (pascal), com o rito da Confirmação depois da homilia. Em dia de semana do Tempo Pascal, pode-se usar a Missa ritual;
+    - **Primeira Eucaristia** não tem Missa ritual: no domingo, Missa do domingo (orações, leituras e prefácio dos domingos do Tempo Comum);
+    - a **Renovação das promessas do Batismo** substitui o Creio; despedida com **duplo aleluia** só na Oitava da Páscoa e em Pentecostes;
+    - ano litúrgico (dominical A/B/C e semanal I/II), páginas do Missal e do Pontifical, quem preside (bispo ou padre) e se a Missa é transmitida (regra 15).
+

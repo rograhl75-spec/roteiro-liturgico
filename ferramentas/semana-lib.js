@@ -767,6 +767,7 @@
    *   outros: [nomes de documentos apenas publicados],
    *   escala: planilhas (Office.readXlsx) | null,
    *   escalaApp: conteúdo de dados/escala.json (publicado pelo app) | null — tem preferência sobre a planilha,
+   *   sacramentos: conteúdo de dados/sacramentos.json | null — Crisma e Primeira Eucaristia (entram na escala),
    *   lecionario: { 'referência normalizada': 'II / 1149' },
    *   missal: índice dados/missal.json
    * }
@@ -802,6 +803,18 @@
     if (entrada.escalaApp && !doApp && !entrada.escala) avisos.push('A escala publicada pelo app ainda não chega até esta semana: a escala ficará vazia.');
     const escala = doApp || (entrada.escala ? lerEscala(entrada.escala, segunda, domingo)
       : { porDia: {}, avisos: entrada.escalaApp ? [] : ['Escala não encontrada (dados/escala.json): a escala ficará vazia.'] });
+    // Sacramentos da catequese (dados/sacramentos.json): entram na escala do dia e pedem roteiro próprio (regra 17).
+    for (const s of ((entrada.sacramentos || {}).itens || [])) {
+      if (s.data < segunda || s.data > domingo) continue;
+      const local = (entrada.sacramentos.local) || 'Igreja Matriz';
+      const descricao = `${s.sacramento}${s.obs ? ` — ${s.obs}` : ''}`;
+      const linhas = (escala.porDia[s.data] = escala.porDia[s.data] || []);
+      const mesma = linhas.find((l) => !l[3] && l[0] === s.hora);
+      if (mesma) { if (!mesma[2].includes(s.sacramento)) mesma[2] = `${mesma[2]} — ${descricao}`; }
+      else linhas.push([s.hora, local, `${s.presidente || 'A definir'} — ${descricao}`]);
+      linhas.sort((a, b) => (a[3] ? 1 : 0) - (b[3] ? 1 : 0) || a[0].localeCompare(b[0]));
+      avisos.push(`${dataCurta(s.data)} ${s.hora}: ${descricao} — prepare o roteiro próprio desta Missa (regra 17) e envie-o como «Roteiro de outra celebração» com o horário.`);
+    }
     avisos.push(...escala.avisos);
 
     const roteiros = {};
