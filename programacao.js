@@ -106,6 +106,21 @@
                 }).join('')}</tbody></table></div>`;
   }
 
+  /* Datas dos sacramentos (dados/sacramentos.json → window.sacramentosData), a partir da semana exibida. */
+  const DIAS_ABREV = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+  function quadroSacramentos(semana) {
+    const inicio = semana.dias[0].data;
+    const itens = (window.sacramentosData || []).filter((i) => i.data >= inicio);
+    if (!itens.length) return '';
+    const anos = [...new Set(itens.map((i) => i.data.slice(0, 4)))].join(' e ');
+    const diaSemana = (iso) => DIAS_ABREV[new Date(`${iso}T12:00:00`).getDay()];
+    return `<div class="card card-sacramentos"><h2>📅 Sacramentos ${anos} — ${escapar(itens[0].local)}</h2>
+            <table class="liturgy-table"><thead><tr><th scope="col">Quando</th><th scope="col">Celebração</th></tr></thead>
+            <tbody>${itens.map((i) => `<tr><td><strong>${dataCurta(i.data)}</strong> (${diaSemana(i.data)})<br>${escapar(i.hora)}</td>`
+              + `<td><strong>${escapar(i.sacramento)}</strong>${i.obs ? ` — ${escapar(i.obs)}` : ''}${i.presidente ? ` · preside: ${escapar(i.presidente)}` : ''}`
+              + `${i.celebracao ? `<br><small>${escapar(i.celebracao)}</small>` : ''}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+
   function resumoAtendimentos(semana) {
     const linhas = semana.dias.concat(semana.fimDeSemana.dias).flatMap((dia) => dia.escala
       .filter((linha) => tipoDaLinha(linha) !== 'missa')
@@ -225,6 +240,7 @@
         (semana.nota ? `<p class="source-note">${semana.nota}</p>` : '') +
         resumoAtendimentos(semana) +
         semana.dias.concat([fimDeSemana]).map(cartaoDia).join('') +
+        quadroSacramentos(semana) +
         documentos
     };
   }

@@ -2,525 +2,6 @@
    Para publicar uma semana, envie a pasta semanas/<segunda-feira>/ montada pela ferramenta. */
 window.semanasData = [
  {
-  "legacyWeek": 12,
-  "id": "2026-11-30",
-  "periodo": "30 de novembro a 6 de dezembro",
-  "shortTitle": "30 de novembro a 6 de dezembro — 2º Domingo do Advento",
-  "fullTitle": "Semana de 30 de novembro a 6 de dezembro de 2026 — Santo André e 2º Domingo do Advento",
-  "roteiroLabel": "📖 Roteiro — 2º Domingo do Advento (demais Missas)",
-  "roteiroExtras": [
-   "rito",
-   "ecc",
-   "sexta",
-   "adoracao"
-  ],
-  "precesExtras": [],
-  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Escala conforme a planilha da paróquia.",
-  "dias": [
-   {
-    "data": "2026-11-30",
-    "titulo": "Segunda-feira, 30 de Novembro de 2026",
-    "dia": "Segunda",
-    "cor": "vermelho",
-    "grau": "Festa",
-    "celebracao": "Santo André, Apóstolo — Festa; 1ª Semana do Advento",
-    "selecaoTitulo": "Segunda-feira — 30/11 — Santo André",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Laurindo"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "Pe. Laurindo",
-      "confissao",
-      "Confissões e Direção Espiritual"
-     ]
-    ],
-    "equipe": {
-     "comentarista": "Mali",
-     "leitor": "Gislaine Azevedo",
-     "projecao": "Alessandro"
-    },
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Rm 10,9-18",
-      "s13_seg_l1",
-      "III / 213"
-     ],
-     [
-      "Salmo",
-      "Sl 18(19A),2-3.4-5 (R. 5a)",
-      "s13_seg_sal",
-      "III / 214"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "Mt 4,19",
-      "s13_seg_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Mt 4,18-22",
-      "s13_seg_ev",
-      "III / 214"
-     ]
-    ],
-    "missal": {
-     "coleta": "865",
-     "oferendas": "865",
-     "comunhao": "866",
-     "prefacio": "498 (Apóstolos)",
-     "eucaristica": "537 (OE II)",
-     "gloria": "442",
-     "bencao": "586"
-    },
-    "antifonas": "antifonas_13_seg"
-   },
-   {
-    "data": "2026-12-01",
-    "titulo": "Terça-feira, 1 de Dezembro de 2026",
-    "dia": "Terça",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "1ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Terça-feira — 01/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Rafael"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "—",
-      "confissao",
-      "Não haverá confissões nem direção espiritual — secretaria fechada"
-     ]
-    ],
-    "equipe": {
-     "comentarista": "Fabio",
-     "leitor": "Carlos Alberto Braile",
-     "projecao": "Isabela"
-    },
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 11,1-10",
-      "s13_ter_l1",
-      "II / 54"
-     ],
-     [
-      "Salmo",
-      "Sl 71(72),1-2.7-8.12-13.17 (R. cf. 7)",
-      "s13_ter_sal",
-      "II / 55"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s13_ter_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Lc 10,21-24",
-      "s13_ter_ev",
-      "II / 55"
-     ]
-    ],
-    "missal": {
-     "coleta": "98",
-     "oferendas": "98",
-     "comunhao": "98",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "451 (Advento I)"
-    }
-   },
-   {
-    "data": "2026-12-02",
-    "titulo": "Quarta-feira, 2 de Dezembro de 2026",
-    "dia": "Quarta",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "1ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Quarta-feira — 02/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ]
-    ],
-    "equipe": {
-     "comentarista": "Carla",
-     "leitor": "Sidney Paschoal Scarchetti",
-     "projecao": "Alessandro"
-    },
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 25,6-10a",
-      "s13_qua_l1",
-      "II / 56"
-     ],
-     [
-      "Salmo",
-      "Sl 22(23),1-3a.3b-4.5.6 (R. 6cd)",
-      "s13_qua_sal",
-      "II / 57"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s13_qua_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Mt 15,29-37",
-      "s13_qua_ev",
-      "II / 57"
-     ]
-    ],
-    "missal": {
-     "coleta": "99",
-     "oferendas": "99",
-     "comunhao": "99",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "451 (Advento I)"
-    }
-   },
-   {
-    "data": "2026-12-03",
-    "titulo": "Quinta-feira, 3 de Dezembro de 2026",
-    "dia": "Quinta",
-    "cor": "branco",
-    "grau": "Memória",
-    "celebracao": "São Francisco Xavier, presbítero — Memória; 1ª Semana do Advento",
-    "selecaoTitulo": "Quinta-feira — 03/12 — São Francisco Xavier",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Laurindo"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "Pe. Laurindo",
-      "confissao",
-      "Confissões"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "Pe. Afonso",
-      "confissao",
-      "Confissões — Padre de Schoenstatt"
-     ]
-    ],
-    "equipe": {
-     "comentarista": "Flavia",
-     "leitor": "Miguel José Soares",
-     "projecao": "Reni"
-    },
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 26,1-6",
-      "s13_qui_l1",
-      "II / 58"
-     ],
-     [
-      "Salmo",
-      "Sl 117(118),1.8-9.19-21.25-27a (R. 26a)",
-      "s13_qui_sal",
-      "II / 59"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "Is 55,6",
-      "s13_qui_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Mt 7,21.24-27",
-      "s13_qui_ev",
-      "II / 60"
-     ]
-    ],
-    "missal": {
-     "coleta": "867",
-     "oferendas": "867",
-     "comunhao": "868",
-     "prefacio": "504 (Santos Pastores I)",
-     "eucaristica": "537 (OE II)"
-    }
-   },
-   {
-    "data": "2026-12-04",
-    "titulo": "Sexta-feira, 4 de Dezembro de 2026",
-    "dia": "Sexta",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "1ª Semana do Advento — Féria do Advento (1ª sexta-feira)",
-    "selecaoTitulo": "Sexta-feira — 04/12",
-    "escala": [
-     [
-      "05h30",
-      "Igreja Matriz",
-      "Pe. Manuel José"
-     ],
-     [
-      "12h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ],
-     [
-      "19h30",
-      "Igreja Matriz",
-      "Pe. Heriberto — Adoração Solene ao Santíssimo Sacramento"
-     ],
-     [
-      "11h30–13h00",
-      "Igreja Matriz",
-      "Pe. Rafael",
-      "confissao",
-      "Confissões (durante a Missa)"
-     ]
-    ],
-    "equipes": [
-     {
-      "hora": "05h30",
-      "local": "Igreja Matriz",
-      "comentarista": "Selma",
-      "leitor": "Laise Santos Scarchetti",
-      "projecao": "Datashow"
-     },
-     {
-      "hora": "12h00",
-      "local": "Igreja Matriz",
-      "comentarista": "Lu",
-      "leitor": "Rita de Cássia Vezozzo Brail",
-      "projecao": "Lisandro"
-     },
-     {
-      "hora": "19h30",
-      "local": "Igreja Matriz",
-      "leitor": "Jorge Luis Tomedi e Neide Aparecida Pereira",
-      "projecao": "Datashow"
-     }
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 29,17-24",
-      "s13_sex_l1",
-      "II / 60"
-     ],
-     [
-      "Salmo",
-      "Sl 26(27),1.4.13-14 (R. 1a)",
-      "s13_sex_sal",
-      "II / 61"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s13_sex_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Mt 9,27-31",
-      "s13_sex_ev",
-      "II / 62"
-     ]
-    ],
-    "missal": {
-     "coleta": "101",
-     "oferendas": "101",
-     "comunhao": "101",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "451 (Advento I)"
-    },
-    "botoes": [
-     {
-      "tipo": "roteiro",
-      "chave": "sexta",
-      "rotulo": "📖 Roteiro — Missas das 5h30 e 12h00"
-     },
-     {
-      "tipo": "roteiro",
-      "chave": "adoracao",
-      "rotulo": "Adoração Solene (19h30)",
-      "icone": "ostensorio"
-     }
-    ],
-    "nota": "1ª sexta-feira: Missa do dia (Féria do Advento), sem Missa votiva. Ladainha do Sagrado Coração de Jesus antes das Missas. Adoração Solene ao Santíssimo Sacramento às 19h30."
-   }
-  ],
-  "fimDeSemana": {
-   "titulo": "Fim de semana: 5 e 6 de Dezembro de 2026",
-   "dia": "Sábado",
-   "cor": "roxo",
-   "grau": "Domingo",
-   "celebracao": "2º Domingo do Advento, Ano B — sábado vespertino e domingo",
-   "selecaoTitulo": "Fim de semana — 05 e 06/12 — 2º Domingo do Advento",
-   "dias": [
-    {
-     "data": "2026-12-05",
-     "dia": "Sábado",
-     "escala": [
-      [
-       "18h30",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ],
-      [
-       "19h00",
-       "Capela São Domingos Sávio",
-       "Pe. Lairton"
-      ],
-      [
-       "11h00",
-       "Capela de Pedra",
-       "Diác. Rogério",
-       "casamento",
-       "Matrimônio — Luiz e Nicole"
-      ],
-      [
-       "16h00",
-       "Igreja Matriz",
-       "Diác. Rogério",
-       "casamento",
-       "Matrimônio — Victor e Lorrayne"
-      ]
-     ],
-     "equipes": [
-      {
-       "hora": "18h30",
-       "local": "Igreja Matriz",
-       "leitor": "José Roberto Facco",
-       "leitor2": "Patrícia Marques de Matos Okura"
-      }
-     ]
-    },
-    {
-     "data": "2026-12-06",
-     "dia": "Domingo",
-     "escala": [
-      [
-       "09h00",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ],
-      [
-       "11h00",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ],
-      [
-       "18h30",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ]
-     ],
-     "equipes": [
-      {
-       "hora": "09h00",
-       "local": "Igreja Matriz",
-       "leitor": "Maria A Coelho",
-       "leitor2": "Lavínia Xavier Villela"
-      },
-      {
-       "hora": "11h00",
-       "local": "Igreja Matriz",
-       "leitor": "Sergio Santiene Oliveira Vidal",
-       "leitor2": "Danielle de Marchi Tosatti"
-      },
-      {
-       "hora": "18h30",
-       "local": "Igreja Matriz",
-       "leitor": "Vanderlei Splicido",
-       "leitor2": "Nárria Chokr Rodrigues"
-      }
-     ]
-    }
-   ],
-   "leituras": [
-    [
-     "1ª Leitura",
-     "Is 40,1-5.9-11",
-     "s13_dom_l1",
-     "I / 372"
-    ],
-    [
-     "Salmo",
-     "Sl 84(85),9ab-10.11-12.13-14 (R. 8)",
-     "s13_dom_sal",
-     "I / 373"
-    ],
-    [
-     "2ª Leitura",
-     "2Pd 3,8-14",
-     "s13_dom_l2",
-     "I / 373"
-    ],
-    [
-     "Aclamação ao Evangelho",
-     "Lc 3,4.6",
-     "s13_dom_acl",
-     ""
-    ],
-    [
-     "Evangelho",
-     "Mc 1,1-8",
-     "s13_dom_ev",
-     "I / 374"
-    ]
-   ],
-   "missal": {
-    "coleta": "103",
-    "oferendas": "103",
-    "comunhao": "103",
-    "bencao": "578 (Tempo do Advento)",
-    "eucaristica": "537 (OE II)",
-    "prefacio": "451 (Advento I)",
-    "creio": "Rezado (página omitida)"
-   },
-   "antifonas": "antifonas_13",
-   "botoes": [
-    {
-     "tipo": "roteiro",
-     "chave": "ecc",
-     "rotulo": "Roteiro — Sábado 18h30 · ECC"
-    },
-    {
-     "tipo": "roteiro",
-     "chave": "rito",
-     "rotulo": "🕯️ 2ª vela do Advento"
-    }
-   ]
-  },
-  "documentos": [
-   "semanas/2026-11-30/Leituras 30 novembro a 6 dezembro 2026.docx",
-   "semanas/2026-11-30/2º DOMINGO DO ADVENTO - 5 E 6 DEZEMBRO 2026 - ANO B.docx",
-   "semanas/2026-11-30/2º DOMINGO DO ADVENTO - SÁBADO 18H30 - 5 DEZEMBRO 2026.docx",
-   "semanas/2026-11-30/PRECES - 2º DOMINGO DO ADVENTO - 5 E 6 DEZEMBRO 2026.docx",
-   "semanas/2026-11-30/1ª SEXTA-FEIRA - MISSAS 05H30 E 12H00 - 4 DEZEMBRO 2026.docx",
-   "semanas/2026-11-30/ADORAÇÃO EUCARÍSTICA SOLENE - 4 DEZEMBRO 2026.docx",
-   "semanas/2026-11-30/RITO - 2ª VELA DO ADVENTO - 5 E 6 DEZEMBRO 2026.docx"
-  ]
- },
- {
   "legacyWeek": 13,
   "id": "2026-12-07",
   "periodo": "7 a 13 de dezembro",
@@ -548,12 +29,12 @@ window.semanasData = [
      [
       "19h00",
       "Igreja Matriz",
-      "Pe. Laurindo"
+      "Pe. Rafael"
      ],
      [
       "14h00–17h30",
       "Secretaria",
-      "Pe. Laurindo",
+      "A definir",
       "confissao",
       "Confissões e Direção Espiritual"
      ]
@@ -2172,5 +1653,72 @@ window.semanasData = [
    "semanas/2026-12-28/PRECES - SANTA MARIA MÃE DE DEUS - 1 JANEIRO 2027.docx",
    "semanas/2026-12-28/RITO - TE DEUM - 31 DEZEMBRO 2026.docx"
   ]
+ }
+];
+window.sacramentosData = [
+ {
+  "local": "Igreja Matriz",
+  "data": "2027-04-04",
+  "hora": "16h00",
+  "sacramento": "Crisma (Confirmação)",
+  "presidente": "Dom Geremias Steinmetz",
+  "celebracao": "2º Domingo da Páscoa (da Divina Misericórdia)",
+  "transmitida": true
+ },
+ {
+  "local": "Igreja Matriz",
+  "data": "2027-04-14",
+  "hora": "19h00",
+  "sacramento": "Crisma (Confirmação)",
+  "obs": "turma adaptada",
+  "celebracao": "Quarta-feira da 3ª Semana da Páscoa",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
+ },
+ {
+  "local": "Igreja Matriz",
+  "data": "2027-04-25",
+  "hora": "15h00",
+  "sacramento": "Crisma (Confirmação)",
+  "presidente": "Dom Geremias Steinmetz",
+  "celebracao": "5º Domingo da Páscoa",
+  "transmitida": true
+ },
+ {
+  "local": "Igreja Matriz",
+  "data": "2027-05-02",
+  "hora": "16h00",
+  "sacramento": "Crisma (Confirmação)",
+  "presidente": "Dom Geremias Steinmetz",
+  "celebracao": "6º Domingo da Páscoa",
+  "transmitida": true
+ },
+ {
+  "local": "Igreja Matriz",
+  "data": "2027-06-20",
+  "hora": "16h00",
+  "sacramento": "Primeira Eucaristia",
+  "celebracao": "12º Domingo do Tempo Comum",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
+ },
+ {
+  "local": "Igreja Matriz",
+  "data": "2027-06-23",
+  "hora": "19h00",
+  "sacramento": "Primeira Eucaristia",
+  "obs": "turma adaptada — Missa a definir (Vigília de São João Batista ou outra)",
+  "celebracao": "Quarta-feira da 12ª Semana do Tempo Comum (véspera da Natividade de São João Batista)",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
+ },
+ {
+  "local": "Igreja Matriz",
+  "data": "2027-06-27",
+  "hora": "16h00",
+  "sacramento": "Primeira Eucaristia",
+  "celebracao": "13º Domingo do Tempo Comum",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
  }
 ];

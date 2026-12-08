@@ -65,7 +65,7 @@
       - no topo do roteiro, uma **faixa amarela** — «Roteiro próprio desta Missa: Sábado, 05/12 — 18h30 (Igreja Matriz)»; o roteiro principal mostra «Este roteiro vale para as demais Missas» com os horários;
       - na barra do topo, o botão com o horário — «📖 Roteiro — Sábado 18h30 · ECC» — e o principal como «… (demais Missas)».
 
-15. **Transmissão (redes sociais)**: são transmitidas **somente** as Missas de **sábado às 18h30** e de **domingo às 18h30** (Igreja Matriz) e, **durante a semana, as solenidades**. Por isso, nas intenções:
+15. **Transmissão (redes sociais)**: são transmitidas **somente** as Missas de **sábado às 18h30** e de **domingo às 18h30** (Igreja Matriz), **durante a semana, as solenidades**, e as **Missas dos sacramentos da catequese** (Crisma e Primeira Eucaristia, em qualquer horário — regra 17). Por isso, nas intenções:
     - **solenidade em dia de semana** (ex.: Imaculada Conceição, Natal, Santa Maria Mãe de Deus) e **roteiro próprio** de sábado ou domingo 18h30 (regra 14): somente «Missa com transmissão»;
     - **dia de semana sem solenidade** (féria, memória, festa, missa votiva — ex.: Sagrado Coração de Jesus na 1ª sexta-feira —, 7º dia da Oitava do Natal com o Te Deum em 31/12): somente «Missa sem transmissão»;
     - **roteiro do fim de semana usado em várias Missas**: as duas versões, com o horário no rótulo — «Missas com transmissão (sábado e domingo, 18h30 – Igreja Matriz):» e «Demais Missas (sem transmissão):». Se o roteiro valer só para um dos horários transmitidos (ex.: quando o outro tem roteiro próprio), o rótulo indica só esse horário.
@@ -76,4 +76,13 @@
     - a **monição inicial** traz a **intenção de oração do Papa** daquele mês (ex.: dezembro de 2026: famílias monoparentais), sem antecipar as leituras;
     - não há transmissão (regra 15): só «Missa sem transmissão»;
     - a Adoração Solene das 19h30 tem documento próprio, com o ícone do ostensório na página.
+
+17. **Sacramentos da catequese (Crisma e Primeira Eucaristia)**: as datas ficam em `dados/sacramentos.json` (aparecem na página, no quadro «Sacramentos», e entram sozinhas na escala do dia quando a semana é montada). Cada uma dessas Missas tem **roteiro próprio** do horário (regra 14), feito a partir do roteiro do ano anterior e já no formato atual (nomes da IGMR, cores, fonte e paginação). Pontos que mudam de um ano para outro e devem ser conferidos:
+    - **Missa ritual × Missa do dia**: a Missa ritual da Confirmação **não** é permitida nos **domingos da Páscoa**, na **Oitava da Páscoa** e nas solenidades (IGMR 372 e Tabela dos dias litúrgicos): nesses dias rezam-se as orações, as leituras e o **prefácio do dia** (pascal), com o rito da Confirmação depois da homilia. Em dia de semana do Tempo Pascal, pode-se usar a Missa ritual;
+    - **Primeira Eucaristia** não tem Missa ritual: no domingo, Missa do domingo (orações, leituras e prefácio dos domingos do Tempo Comum);
+    - a **Renovação das promessas do Batismo** substitui o Creio; despedida com **duplo aleluia** só na Oitava da Páscoa e em Pentecostes;
+    - ano litúrgico (dominical A/B/C e semanal I/II), páginas do Missal e do Pontifical e quem preside; essas Missas **são transmitidas** (intenções «com transmissão» — regra 15);
+    - **Crisma**, em princípio no Tempo Pascal: **leituras do dia** e **Oração Eucarística III**, também na turma adaptada;
+    - **Missa com o Bispo**: nas orientações e nas rubricas, indicar **mitra, báculo e solideu** (quem os leva, entrega e recebe e em que momentos);
+    - **cantos**: os ministérios escolhem; o roteiro só indica o momento e, se houver, o **canto próprio** do rito.
 

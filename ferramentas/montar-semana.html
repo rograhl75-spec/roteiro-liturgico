@@ -138,6 +138,10 @@ async function carregarDados() {
     $('#estado-montar').innerHTML = '<span class="erro">Não consegui carregar o índice do Missal. Abra esta página pelo endereço do site (…/ferramentas/montar-semana.html).</span>';
   }
   try {
+    const r = await fetch('../dados/sacramentos.json', { cache: 'no-store' });
+    if (r.ok) estado.sacramentos = await r.json();
+  } catch { estado.sacramentos = null; }
+  try {
     const r = await fetch('../dados/escala.json', { cache: 'no-store' });
     if (r.ok) estado.escalaApp = await r.json();
   } catch { estado.escalaApp = null; }
@@ -288,6 +292,7 @@ async function montar() {
       escala: escala ? escala.planilhas : null,
       escalaApp: estado.escalaApp,
       lecionario: estado.lecionario,
+      sacramentos: estado.sacramentos,
       missal: estado.missal
     });
     prepararCitacoes(estado.resultado.semana);
