@@ -106,19 +106,35 @@
                 }).join('')}</tbody></table></div>`;
   }
 
-  /* Datas dos sacramentos (dados/sacramentos.json → window.sacramentosData), a partir da semana exibida. */
+  /* Datas dos sacramentos (dados/sacramentos.json → window.sacramentosData).
+     A agenda completa fica numa aba própria; cada semana mostra só os sacramentos que caem nela. */
   const DIAS_ABREV = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
-  function quadroSacramentos(semana) {
-    const inicio = semana.dias[0].data;
-    const itens = (window.sacramentosData || []).filter((i) => i.data >= inicio);
-    if (!itens.length) return '';
-    const anos = [...new Set(itens.map((i) => i.data.slice(0, 4)))].join(' e ');
-    const diaSemana = (iso) => DIAS_ABREV[new Date(`${iso}T12:00:00`).getDay()];
-    return `<div class="card card-sacramentos"><h2>📅 Sacramentos ${anos} — ${escapar(itens[0].local)}</h2>
-            <table class="liturgy-table"><thead><tr><th scope="col">Quando</th><th scope="col">Celebração</th></tr></thead>
+  const diaSemana = (iso) => DIAS_ABREV[new Date(`${iso}T12:00:00`).getDay()];
+  function tabelaSacramentos(itens) {
+    return `<table class="liturgy-table"><thead><tr><th scope="col">Quando</th><th scope="col">Celebração</th></tr></thead>
             <tbody>${itens.map((i) => `<tr><td><strong>${dataCurta(i.data)}</strong> (${diaSemana(i.data)})<br>${escapar(i.hora)}</td>`
               + `<td><strong>${escapar(i.sacramento)}</strong>${i.obs ? ` — ${escapar(i.obs)}` : ''}${i.presidente ? ` · preside: ${escapar(i.presidente)}` : ''}`
-              + `${i.celebracao ? `<br><small>${escapar(i.celebracao)}</small>` : ''}</td></tr>`).join('')}</tbody></table></div>`;
+              + `${i.celebracao ? `<br><small>${escapar(i.celebracao)}</small>` : ''}</td></tr>`).join('')}</tbody></table>`;
+  }
+  function quadroSacramentos(semana) {
+    const inicio = semana.dias[0].data;
+    const fim = semana.fimDeSemana.dias[semana.fimDeSemana.dias.length - 1].data;
+    const itens = (window.sacramentosData || []).filter((i) => i.data >= inicio && i.data <= fim);
+    if (!itens.length) return '';
+    return `<div class="card card-sacramentos"><h2>📅 Sacramentos nesta semana — ${escapar(itens[0].local)}</h2>${tabelaSacramentos(itens)}</div>`;
+  }
+  function abaSacramentos() {
+    const itens = window.sacramentosData || [];
+    if (!itens.length) return [];
+    const anos = [...new Set(itens.map((i) => i.data.slice(0, 4)))].join(' e ');
+    return [{
+      id: 'sacramentos', aba: true,
+      shortTitle: `📅 Sacramentos ${anos}`,
+      fullTitle: `Sacramentos ${anos} — Crisma e Primeira Eucaristia (${itens[0].local})`,
+      programacaoHtml: `<div class="card card-sacramentos"><h2>📅 Sacramentos ${anos} — ${escapar(itens[0].local)}</h2>
+            <p class="source-note">Datas da catequese. Na semana de cada celebração, ela aparece também na escala do dia e na programação da semana.</p>
+            ${tabelaSacramentos(itens)}</div>`
+    }];
   }
 
   function resumoAtendimentos(semana) {
@@ -248,5 +264,5 @@
   /* Os dados das semanas vêm de semanas.js, gerado automaticamente por
      ferramentas/montar-site.js a partir das pastas semanas/<segunda-feira>/semana.json. */
   const semanas = Array.isArray(window.semanasData) ? window.semanasData : [];
-  window.programacaoData = { weeks: semanas.map(montarSemana) };
+  window.programacaoData = { weeks: semanas.map(montarSemana), abas: abaSacramentos() };
 })();

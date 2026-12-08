@@ -36,6 +36,15 @@ function todayIso() {
 }
 
 /* Semana que contém hoje; senão a próxima; senão a mais recente. */
+/* Abas que não são semanas (ex.: agenda dos sacramentos): ficam depois das semanas. */
+function getAbas() {
+  return (window.programacaoData && Array.isArray(window.programacaoData.abas)) ? window.programacaoData.abas : [];
+}
+
+function getTabs() {
+  return getWeeks().concat(getAbas());
+}
+
 function getDefaultWeek(weeks, today = todayIso()) {
   const ordered = [...weeks].sort((a, b) => (a.inicio || a.id).localeCompare(b.inicio || b.id));
   return ordered.find((week) => (week.inicio || week.id) <= today && today <= (week.fim || week.id))
@@ -341,7 +350,7 @@ function renderWeeks() {
   weeksRoot.textContent = '';
   if (tabsRoot) tabsRoot.textContent = '';
 
-  weeks.forEach((week) => {
+  getTabs().forEach((week) => {
     const section = createTrustedSection(week);
     section.hidden = true;
     weeksRoot.appendChild(section);
@@ -366,7 +375,7 @@ function renderWeeks() {
 }
 
 function showWeek(weekId, options = { focusTab: false }) {
-  const weeks = getWeeks();
+  const weeks = getTabs();
   const selectedWeek = weeks.find((week) => week.id === weekId);
   if (!selectedWeek) {
     return;
@@ -399,7 +408,9 @@ function showWeek(weekId, options = { focusTab: false }) {
     activeWeekText.textContent = `EXIBINDO NA TELA: ${selectedWeek.fullTitle}`;
   }
 
-  updateRoteiroButtons(selectedWeek);
+  // Aba que não é semana: sem roteiros, preces e leituras (a barra de botões some).
+  document.body.classList.toggle('aba-extra', Boolean(selectedWeek.aba));
+  if (!selectedWeek.aba) updateRoteiroButtons(selectedWeek);
 
   if (!options.preserveScroll) {
     window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
@@ -1406,7 +1417,7 @@ function init() {
 
   const weeks = getWeeks();
   if (weeks.length > 0) {
-    const selected = weeks.find((week) => week.id === savedUpdateState?.week) || getDefaultWeek(weeks);
+    const selected = getTabs().find((week) => week.id === savedUpdateState?.week) || getDefaultWeek(weeks);
     showWeek(selected.id, { preserveScroll: Boolean(savedUpdateState) });
     const cartaoHoje = marcarHoje();
     if (cartaoHoje && !savedUpdateState && !window.location.hash && !cartaoHoje.closest('[hidden]')) {
@@ -1453,7 +1464,7 @@ function init() {
         return;
       }
 
-      const weeks = getWeeks();
+      const weeks = getTabs();
       const index = weeks.findIndex((week) => week.id === activeElement.dataset.weekId);
       if (index < 0) return;
 
