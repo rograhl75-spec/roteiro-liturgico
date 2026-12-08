@@ -40,6 +40,26 @@ Ano litúrgico 2027: **Ano B** nos domingos, **Ano I** (ímpar) nos dias de sema
 - Cantos: escolhidos pelos ministérios; o roteiro só indica os **cantos próprios** do rito.
 - 23/06: Missa a decidir mais adiante.
 
+## Roteiros de 2027 (rascunhos prontos, 08/12/2026)
+
+Na pasta `sacramentos-2027/` do repositório (fora do site) e no Drive, em **PÁGINA LITÚRGICA – APROVAÇÃO › Sacramentos 2027 – Crisma e Primeira Eucaristia (rascunhos)**:
+
+- `CRISMA - 2º DOMINGO DA PÁSCOA - 4 ABRIL 2027 - 16H00.docx`
+- `CRISMA ADAPTADA - QUARTA-FEIRA DA 3ª SEMANA DA PÁSCOA - 14 ABRIL 2027 - 19H00.docx`
+- `CRISMA - 5º DOMINGO DA PÁSCOA - 25 ABRIL 2027 - 15H00.docx`
+- `CRISMA - 6º DOMINGO DA PÁSCOA - 2 MAIO 2027 - 16H00.docx`
+- `PRIMEIRA EUCARISTIA - 12º DOMINGO DO TEMPO COMUM - 20 JUNHO 2027 - 16H00.docx`
+- `PRIMEIRA EUCARISTIA - 13º DOMINGO DO TEMPO COMUM - 27 JUNHO 2027 - 16H00.docx`
+
+Feitos a partir do modelo atual (formato, cores, ícones de música, paginação) com os textos do rito de 2026. Quando a semana for montada, enviar o roteiro na ferramenta como «Roteiro de outra celebração», com o dia e o horário (regra 14). O de 23/06 será feito quando a Missa for decidida.
+
+**Conferir antes de publicar**
+
+- **Referências das leituras** (Ano B / Ano I): estão do Lecionário de memória; conferir com o arquivo de Leituras da semana. Os refrões dos salmos ainda não estão no roteiro.
+- **Oração Eucarística III com o Arcebispo**: a intercessão foi escrita como «com o vosso servo o Papa Leão, comigo, vosso indigno servo, …»; conferir no Missal a fórmula própria quando o Bispo preside.
+- **Rito da Confirmação**: as orações da imposição das mãos estão resumidas («… (Pontifical Romano)»), como em 2026; o presidente lê no Pontifical.
+- **Primeira Eucaristia**: no domingo, o Creio é obrigatório; o roteiro mantém, como em 2026, a opção da Renovação das promessas do Batismo com velas — confirmar com o pároco qual será usada.
+
 ## Pendências
 
 - Número de crismandos e de comungantes.
