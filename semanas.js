@@ -1661,8 +1661,9 @@ window.sacramentosData = [
   "data": "2027-04-04",
   "hora": "16h00",
   "sacramento": "Crisma (Confirmação)",
-  "presidente": "Bispo",
-  "celebracao": "2º Domingo da Páscoa (da Divina Misericórdia)"
+  "presidente": "Dom Geremias Steinmetz",
+  "celebracao": "2º Domingo da Páscoa (da Divina Misericórdia)",
+  "transmitida": true
  },
  {
   "local": "Igreja Matriz",
@@ -1670,44 +1671,54 @@ window.sacramentosData = [
   "hora": "19h00",
   "sacramento": "Crisma (Confirmação)",
   "obs": "turma adaptada",
-  "celebracao": "Quarta-feira da 3ª Semana da Páscoa"
+  "celebracao": "Quarta-feira da 3ª Semana da Páscoa",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
  },
  {
   "local": "Igreja Matriz",
   "data": "2027-04-25",
   "hora": "15h00",
   "sacramento": "Crisma (Confirmação)",
-  "presidente": "Bispo",
-  "celebracao": "5º Domingo da Páscoa"
+  "presidente": "Dom Geremias Steinmetz",
+  "celebracao": "5º Domingo da Páscoa",
+  "transmitida": true
  },
  {
   "local": "Igreja Matriz",
   "data": "2027-05-02",
   "hora": "16h00",
   "sacramento": "Crisma (Confirmação)",
-  "presidente": "Bispo",
-  "celebracao": "6º Domingo da Páscoa"
+  "presidente": "Dom Geremias Steinmetz",
+  "celebracao": "6º Domingo da Páscoa",
+  "transmitida": true
  },
  {
   "local": "Igreja Matriz",
   "data": "2027-06-20",
   "hora": "16h00",
   "sacramento": "Primeira Eucaristia",
-  "celebracao": "12º Domingo do Tempo Comum"
+  "celebracao": "12º Domingo do Tempo Comum",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
  },
  {
   "local": "Igreja Matriz",
   "data": "2027-06-23",
   "hora": "19h00",
   "sacramento": "Primeira Eucaristia",
-  "obs": "turma adaptada",
-  "celebracao": "Quarta-feira da 12ª Semana do Tempo Comum (véspera da Natividade de São João Batista)"
+  "obs": "turma adaptada — Missa a definir (Vigília de São João Batista ou outra)",
+  "celebracao": "Quarta-feira da 12ª Semana do Tempo Comum (véspera da Natividade de São João Batista)",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
  },
  {
   "local": "Igreja Matriz",
   "data": "2027-06-27",
   "hora": "16h00",
   "sacramento": "Primeira Eucaristia",
-  "celebracao": "13º Domingo do Tempo Comum"
+  "celebracao": "13º Domingo do Tempo Comum",
+  "presidente": "Pe. Heriberto",
+  "transmitida": true
  }
 ];
