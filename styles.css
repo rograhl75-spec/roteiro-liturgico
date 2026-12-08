@@ -347,3 +347,4 @@ input:focus-visible {
   .print-pdf img:last-child { break-after: auto; page-break-after: auto; }
 }
 @media print { .missa-roteiro { display: none !important; } .roteiro-missas { border: 1px solid #000; background: transparent; color: #000; } }
+body.aba-extra .toolbar { display: none; }
