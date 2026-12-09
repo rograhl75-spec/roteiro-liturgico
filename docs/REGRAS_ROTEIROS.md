@@ -86,3 +86,5 @@
     - **Missa com o Bispo**: nas orientações e nas rubricas, indicar **mitra, báculo e solideu** (quem os leva, entrega e recebe e em que momentos);
     - **cantos**: os ministérios escolhem; o roteiro só indica o momento e, se houver, o **canto próprio** do rito.
 
+18. **Aclamação depois da consagração (aclamação memorial) no Advento e no Tempo do Natal**: em **todas** as Missas do **Advento** e do **Tempo do Natal** (até o Batismo do Senhor), **inclusive nas solenidades e festas** (Imaculada Conceição, Natal, Sagrada Família, Santa Maria Mãe de Deus, Epifania, Batismo do Senhor…), o sacerdote diz **«Mistério da fé e do amor!»** e todos respondem: **«Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!»** — a aclamação que fala da vinda do Senhor. Os modelos do Advento já trazem essa forma; ao usar os modelos **Dominical** ou **Solene** nesses tempos, trocar «Mistério da fé!» / «Anunciamos, Senhor…» por ela. No restante do ano, segue a forma de cada modelo.
+
