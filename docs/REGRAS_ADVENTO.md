@@ -25,7 +25,7 @@ Advento de 2026: de 29 de novembro (I Vésperas, sábado 28/11 à noite) até a 
 | Ornamentação | Flores e instrumentos com moderação, sem antecipar a alegria do Natal (IGMR 305 e 313). |
 | Coroa do Advento | Logo após a saudação inicial. A bênção é feita **uma só vez**, no 1º Domingo (ou na primeira Missa do sábado à noite); nos demais domingos só se acende a vela do dia. Sequência na seção 5. |
 | Acolhida (monição inicial) | Sempre uma acolhida da comunidade, sem antecipar as leituras nem o tema da liturgia (vale para todo o ano). |
-| Aclamação depois da consagração | No Advento: «Mistério da fé e do amor!» – «Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!» |
+| Aclamação depois da consagração | Em todo o Advento, **inclusive nas solenidades e festas (Imaculada Conceição)** — regra 18 de REGRAS_ROTEIROS.md: «Mistério da fé e do amor!» – «Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!» |
 | Imaculada Conceição | Nos horários normais das Missas do dia. |
 | Fins de semana | OE II; preces da Liturgia das Horas (sábado à noite: I Vésperas; domingo 9h e 11h: Laudes; domingo 18h30: II Vésperas), duas por Missa, seguidas da Oração do Jubileu. |
 | Solenidade no fim de semana | Incenso, «Por Cristo» e Amém cantados somente na Missa de domingo às 18h30. |
