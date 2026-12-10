@@ -142,6 +142,10 @@ async function carregarDados() {
     if (r.ok) estado.sacramentos = await r.json();
   } catch { estado.sacramentos = null; }
   try {
+    const r = await fetch('../dados/termos-posse.json', { cache: 'no-store' });
+    if (r.ok) estado.termosPosse = await r.json();
+  } catch { estado.termosPosse = null; }
+  try {
     const r = await fetch('../dados/escala.json', { cache: 'no-store' });
     if (r.ok) estado.escalaApp = await r.json();
   } catch { estado.escalaApp = null; }
@@ -293,6 +297,7 @@ async function montar() {
       escalaApp: estado.escalaApp,
       lecionario: estado.lecionario,
       sacramentos: estado.sacramentos,
+      termosPosse: estado.termosPosse,
       missal: estado.missal
     });
     prepararCitacoes(estado.resultado.semana);

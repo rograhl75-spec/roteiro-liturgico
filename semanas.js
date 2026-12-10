@@ -1749,3 +1749,4 @@ window.sacramentosData = [
   "transmitida": true
  }
 ];
+window.termosPosseData = [];
