@@ -1464,7 +1464,7 @@ window.roteirosData = {
     "botao": "📖 Roteiro — 31/12 – Te Deum",
     "fonte": "semanas/2026-12-28/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.docx",
     "pdf": "semanas/2026-12-28/pdf/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.pdf",
-    "pdfHash": "31bcc254578224fe",
+    "pdfHash": "e96ee60385472d8b",
     "cabecalho": "● MISSA – QUINTA-FEIRA, 31 DE DEZEMBRO DE 2026 – 7º DIA NA OITAVA DO NATAL – COR BRANCA",
     "secoes": [
       {
