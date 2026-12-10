@@ -819,7 +819,7 @@
     // Termos de posse (dados/termos-posse.json — regra 19): a assinatura entra no roteiro da Missa da posse.
     for (const t of ((entrada.termosPosse || {}).itens || [])) {
       if (t.data < segunda || t.data > domingo) continue;
-      avisos.push(`${dataCurta(t.data)} ${t.hora}: Termo de posse — ${t.coordenacao}. Inclua no roteiro desta Missa, depois da Oração depois da Comunhão, a rubrica da assinatura diante do Santíssimo (regra 19); o PDF do termo aparece na semana.`);
+      avisos.push(`${dataCurta(t.data)} ${t.hora}: Termo de posse — ${t.coordenacao}. Prepare o roteiro próprio desta Missa (regra 14), com a rubrica da assinatura diante do Santíssimo depois da Oração depois da Comunhão (regra 19), e envie-o como «Roteiro de outra celebração» com o horário; o PDF do termo aparece na semana.`);
     }
     avisos.push(...escala.avisos);
 
