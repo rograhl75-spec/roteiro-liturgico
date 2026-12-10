@@ -71,6 +71,11 @@ window.semanasData = [
      "comunhao": "870",
      "prefacio": "504 (Santos Pastores I)",
      "eucaristica": "537 (OE II)"
+    },
+    "equipe": {
+     "comentarista": "Caroline",
+     "leitor": "Andreia Biral",
+     "projecao": "Alessandro"
     }
    },
    {
@@ -149,7 +154,14 @@ window.semanasData = [
       "chave": "imaculada",
       "rotulo": "Preces — Imaculada Conceição"
      }
-    ]
+    ],
+    "equipe": {
+     "comentarista": "Carla",
+     "leitor": "Maria Eduarda Gomes Monteiro",
+     "leitor2": "Paulo de Tarso Figueiredo",
+     "preces": "Gabriel",
+     "projecao": "Datashow"
+    }
    },
    {
     "data": "2026-12-09",
@@ -198,6 +210,11 @@ window.semanasData = [
      "comunhao": "106",
      "eucaristica": "537 (OE II)",
      "prefacio": "451 (Advento I)"
+    },
+    "equipe": {
+     "comentarista": "Fabio",
+     "leitor": "Miguel Aoki Souza",
+     "projecao": "Reni"
     }
    },
    {
@@ -247,6 +264,11 @@ window.semanasData = [
      "comunhao": "107",
      "eucaristica": "537 (OE II)",
      "prefacio": "451 (Advento I)"
+    },
+    "equipe": {
+     "comentarista": "Dani",
+     "leitor": "Graciela Roberta Costa Marconi",
+     "projecao": "Arthur"
     }
    },
    {
@@ -303,6 +325,11 @@ window.semanasData = [
      "comunhao": "108",
      "eucaristica": "537 (OE II)",
      "prefacio": "451 (Advento I)"
+    },
+    "equipe": {
+     "comentarista": "Selma",
+     "leitor": "Gustavo Henriques Marconi",
+     "projecao": "Reni"
     }
    }
   ],
