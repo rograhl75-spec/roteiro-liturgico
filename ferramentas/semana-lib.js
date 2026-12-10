@@ -768,6 +768,7 @@
    *   escala: planilhas (Office.readXlsx) | null,
    *   escalaApp: conteúdo de dados/escala.json (publicado pelo app) | null — tem preferência sobre a planilha,
    *   sacramentos: conteúdo de dados/sacramentos.json | null — Crisma e Primeira Eucaristia (entram na escala),
+   *   termosPosse: conteúdo de dados/termos-posse.json | null — avisa a rubrica da assinatura (regra 19),
    *   lecionario: { 'referência normalizada': 'II / 1149' },
    *   missal: índice dados/missal.json
    * }
@@ -814,6 +815,11 @@
       else linhas.push([s.hora, local, `${s.presidente || 'A definir'} — ${descricao}`]);
       linhas.sort((a, b) => (a[3] ? 1 : 0) - (b[3] ? 1 : 0) || a[0].localeCompare(b[0]));
       avisos.push(`${dataCurta(s.data)} ${s.hora}: ${descricao} — prepare o roteiro próprio desta Missa (regra 17) e envie-o como «Roteiro de outra celebração» com o horário.`);
+    }
+    // Termos de posse (dados/termos-posse.json — regra 19): a assinatura entra no roteiro da Missa da posse.
+    for (const t of ((entrada.termosPosse || {}).itens || [])) {
+      if (t.data < segunda || t.data > domingo) continue;
+      avisos.push(`${dataCurta(t.data)} ${t.hora}: Termo de posse — ${t.coordenacao}. Inclua no roteiro desta Missa, depois da Oração depois da Comunhão, a rubrica da assinatura diante do Santíssimo (regra 19); o PDF do termo aparece na semana.`);
     }
     avisos.push(...escala.avisos);
 

@@ -88,3 +88,11 @@
 
 18. **Aclamação depois da consagração (aclamação memorial) no Advento e no Tempo do Natal**: em **todas** as Missas do **Advento** e do **Tempo do Natal** (até o Batismo do Senhor), **inclusive nas solenidades e festas** (Imaculada Conceição, Natal, Sagrada Família, Santa Maria Mãe de Deus, Epifania, Batismo do Senhor…), o sacerdote diz **«Mistério da fé e do amor!»** e todos respondem: **«Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!»** — a aclamação que fala da vinda do Senhor. Os modelos do Advento já trazem essa forma; ao usar os modelos **Dominical** ou **Solene** nesses tempos, trocar «Mistério da fé!» / «Anunciamos, Senhor…» por ela. No restante do ano, segue a forma de cada modelo.
 
+
+19. **Termos de posse de coordenações (pastorais, movimentos e serviços)** — a partir de 10/12/2026, todo termo de posse programado vai para a página e para o roteiro:
+    - **Cadastro**: o termo (PDF já pronto) fica em `termos-posse/` com o nome «TERMO DE POSSE - <COORDENAÇÃO> - <DIA MÊS ANO>.pdf», e a posse é registrada em `dados/termos-posse.json` (data, hora, local, coordenação, empossados, vias, arquivo).
+    - **Página**: na semana da posse (só depois que a semana for aprovada — regra 7), a programação mostra o quadro **«✍️ Termos de posse nesta semana»**, com o botão «📄 Termo de posse (impressão)».
+    - **Roteiro**: a ferramenta *Montar a semana* avisa; no roteiro da Missa da posse (só nessa Missa; prefixo «Na Missa das …:» quando o roteiro servir a mais de uma Missa), **depois da Oração depois da Comunhão** e antes da bênção final, incluir a rubrica:
+      «Terminada a distribuição da Comunhão, a âmbula com o Santíssimo Sacramento permanece sobre o altar. Após a Oração depois da Comunhão, diante do altar, prepara-se uma mesa com as vias do Termo de Posse. Os coordenadores empossados, o Pároco e as testemunhas assinam o termo diante do Santíssimo. Concluídas as assinaturas, a âmbula é reposta no tabernáculo e segue-se a bênção final.»
+    - nas orientações da equipe de liturgia/sacristia: mesa com toalha, caneta e as vias já impressas;
+    - convenções do termo: mandato de dois anos; vias = na Paróquia, 1 para o arquivo paroquial + 1 por coordenador; na Capela São Domingos Sávio, 3 (capela, paróquia, coordenadores).

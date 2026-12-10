@@ -1,0 +1,23 @@
+{
+ "nota": "Termos de posse de coordenações (pastorais, movimentos e serviços) — regra 19. Cada termo aparece na semana da posse (quadro «Termos de posse nesta semana», com o PDF para impressão) e a ferramenta Montar a semana avisa para incluir no roteiro da Missa a rubrica da assinatura, depois da Oração depois da Comunhão, diante do Santíssimo.",
+ "itens": [
+  {
+   "data": "2027-01-31",
+   "hora": "11h00",
+   "local": "Igreja Matriz",
+   "coordenacao": "Pastoral da Catequese",
+   "empossados": "Ariane da Costa Matos e Mello (coordenadora) e Yuna Ortenzi Bastos (vice-coordenadora)",
+   "vias": 3,
+   "arquivo": "termos-posse/TERMO DE POSSE - CATEQUESE - 31 JANEIRO 2027.pdf"
+  },
+  {
+   "data": "2027-01-31",
+   "hora": "18h30",
+   "local": "Igreja Matriz",
+   "coordenacao": "AUJE – Adolescentes Unidos em Jesus",
+   "empossados": "Felipe Ulbrich Silva (coordenador geral), Eloisa Freire Arantes Heim e Rafael Tardem Oliveira (coordenadores conjuntos)",
+   "vias": 4,
+   "arquivo": "termos-posse/TERMO DE POSSE - AUJE - 31 JANEIRO 2027.pdf"
+  }
+ ]
+}

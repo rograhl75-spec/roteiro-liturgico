@@ -123,6 +123,20 @@
     if (!itens.length) return '';
     return `<div class="card card-sacramentos"><h2>📅 Sacramentos nesta semana — ${escapar(itens[0].local)}</h2>${tabelaSacramentos(itens)}</div>`;
   }
+  /* Termos de posse de coordenações (dados/termos-posse.json → window.termosPosseData — regra 19):
+     aparecem na semana da posse, com o PDF do termo para impressão. */
+  function quadroTermosPosse(semana) {
+    const inicio = semana.dias[0].data;
+    const fim = semana.fimDeSemana.dias[semana.fimDeSemana.dias.length - 1].data;
+    const itens = (window.termosPosseData || []).filter((t) => t.data >= inicio && t.data <= fim);
+    if (!itens.length) return '';
+    return `<div class="card card-sacramentos"><h2>✍️ Termos de posse nesta semana</h2>
+            <p class="source-note">Assinatura depois da Oração depois da Comunhão: a âmbula com o Santíssimo permanece sobre o altar e, diante dele, uma mesa com as vias do termo.</p>
+            <table class="liturgy-table"><thead><tr><th scope="col">Quando</th><th scope="col">Coordenação</th></tr></thead>
+            <tbody>${itens.map((t) => `<tr><td><strong>${dataCurta(t.data)}</strong> (${diaSemana(t.data)})<br>${escapar(t.hora)}${t.local ? `<br><small>${escapar(t.local)}</small>` : ''}</td>`
+              + `<td><strong>${escapar(t.coordenacao)}</strong>${t.empossados ? `<br><small>${escapar(t.empossados)}</small>` : ''}`
+              + `${t.arquivo ? `<div class="action-row"><a class="action-btn" href="${enderecoArquivo(t.arquivo)}" target="_blank" rel="noopener noreferrer">📄 Termo de posse (impressão${t.vias ? ` — ${t.vias} vias` : ''})</a></div>` : ''}</td></tr>`).join('')}</tbody></table></div>`;
+  }
   function abaSacramentos() {
     const itens = window.sacramentosData || [];
     if (!itens.length) return [];
@@ -257,6 +271,7 @@
         resumoAtendimentos(semana) +
         semana.dias.concat([fimDeSemana]).map(cartaoDia).join('') +
         quadroSacramentos(semana) +
+        quadroTermosPosse(semana) +
         documentos
     };
   }

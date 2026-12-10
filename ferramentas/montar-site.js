@@ -35,6 +35,15 @@ function sacramentosFuturos() {
   return (itens || []).filter((i) => i.data >= hoje).map((i) => ({ local, ...i }));
 }
 
+/* Termos de posse (dados/termos-posse.json — regra 19): só os que caem numa semana publicada.
+   O PDF do termo entra na lista de documentos da página junto com a semana. */
+function termosPosseDasSemanas(semanas) {
+  const arq = path.join(raiz, 'dados', 'termos-posse.json');
+  if (!fs.existsSync(arq)) return [];
+  const { itens } = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  return (itens || []).filter((t) => semanas.some((s) => t.data >= s.dias[0].data && t.data <= s.fim));
+}
+
 function lerSemanas() {
   const pasta = path.join(raiz, 'semanas');
   if (!fs.existsSync(pasta)) return [];
@@ -95,6 +104,8 @@ function gerar() {
       for (const botao of dia.botoes || []) if (botao.arquivo && !documentos.includes(botao.arquivo)) documentos.push(botao.arquivo);
     }
   }
+  const termosPosse = termosPosseDasSemanas(semanas);
+  for (const t of termosPosse) if (t.arquivo && !documentos.includes(t.arquivo)) documentos.push(t.arquivo);
   for (const doc of documentos) {
     if (!fs.existsSync(path.join(raiz, doc))) throw new Error(`Documento listado mas não enviado: ${doc}`);
   }
@@ -104,6 +115,7 @@ function gerar() {
    Para publicar uma semana, envie a pasta semanas/<segunda-feira>/ montada pela ferramenta. */
 window.semanasData = ${JSON.stringify(dadosSemanas, null, 1)};
 window.sacramentosData = ${JSON.stringify(sacramentosFuturos(), null, 1)};
+window.termosPosseData = ${JSON.stringify(termosPosse, null, 1)};
 `);
 
   const blocos = leituras.map(([semana, itens]) => `    /* SEMANA DE ${semana.periodo.toUpperCase()} */\n` + itens.map(([chave, leitura]) =>
