@@ -1396,7 +1396,7 @@
    "titulo": "Roteiro — 3º Domingo do Advento — 12 e 13/12/2026",
    "fonte": "semanas/2026-12-07/3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026 - ANO B.docx",
    "pdf": "semanas/2026-12-07/pdf/3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026 - ANO B.pdf",
-   "pdfHash": "e4328962ba52ec64",
+   "pdfHash": "2181e5f91730e413",
    "cabecalho": "● 3º DOMINGO DO ADVENTO – 12 E 13 DEZEMBRO 2026 – ANO B – COR RÓSEA",
    "secoes": [
     {
@@ -1462,6 +1462,14 @@
       [
        "Comentarista",
        "As intenções desta Santa Missa são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."
+      ],
+      [
+       "Orientação",
+       "Acolhida aos dizimistas da paróquia:"
+      ],
+      [
+       "Comentarista",
+       "Neste fim de semana, acolhemos com alegria e gratidão os dizimistas da nossa paróquia. Pela fidelidade e generosidade de cada um, a nossa comunidade anuncia o Evangelho, celebra a fé, cuida dos mais necessitados e mantém viva a casa de Deus. Que o Senhor abençoe vocês e suas famílias e retribua com abundância a sua partilha. Sejam todos muito bem-vindos!"
       ],
       [
        "Orientação",
@@ -1995,6 +2003,8 @@
    "tipo": "preces",
    "titulo": "Preces — 3º Domingo do Advento",
    "fonte": "semanas/2026-12-07/PRECES - 3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026.docx",
+   "pdf": "semanas/2026-12-07/pdf/PRECES - 3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026.pdf",
+   "pdfHash": "658c9fdfd51aed8c",
    "cabecalho": "● PRECES – 3º DOMINGO DO ADVENTO – 12 E 13 DEZEMBRO 2026",
    "formularios": [
     {
@@ -2026,7 +2036,7 @@
       ],
       [
        "Diácono / Leitor",
-       "Vós, que criastes o universo e tudo o que nele existe, vinde renovar a obra de vossas mãos, nós vos pedimos."
+       "Senhor, que amais quem dá com alegria, abençoai os dizimistas da nossa paróquia: recompensai a sua generosidade e fidelidade, e fazei de toda a nossa comunidade uma família que partilha e serve com alegria, nós vos pedimos."
       ],
       [
        "Todos",
@@ -2075,7 +2085,7 @@
       ],
       [
        "Diácono / Leitor",
-       "Revesti-nos de nosso Senhor Jesus Cristo, e seremos repletos do Espírito Santo, nós vos pedimos."
+       "Senhor, que amais quem dá com alegria, abençoai os dizimistas da nossa paróquia: recompensai a sua generosidade e fidelidade, e fazei de toda a nossa comunidade uma família que partilha e serve com alegria, nós vos pedimos."
       ],
       [
        "Todos",
@@ -2124,7 +2134,7 @@
       ],
       [
        "Diácono / Leitor",
-       "Jesus Salvador, cujo nome foi revelado pelo anjo a José, homem justo, vinde libertar vosso povo de seus pecados, nós vos pedimos."
+       "Senhor, que amais quem dá com alegria, abençoai os dizimistas da nossa paróquia: recompensai a sua generosidade e fidelidade, e fazei de toda a nossa comunidade uma família que partilha e serve com alegria, nós vos pedimos."
       ],
       [
        "Todos",
@@ -2144,9 +2154,7 @@
       ]
      ]
     }
-   ],
-   "pdf": "semanas/2026-12-07/pdf/PRECES - 3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026.pdf",
-   "pdfHash": "49485cb940953e7d"
+   ]
   },
   "roteiro_13_rito": {
    "tipo": "roteiro",

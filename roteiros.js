@@ -213,7 +213,7 @@ window.roteirosData = {
     "titulo": "Roteiro — 3º Domingo do Advento — 12 e 13/12/2026",
     "fonte": "semanas/2026-12-07/3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026 - ANO B.docx",
     "pdf": "semanas/2026-12-07/pdf/3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026 - ANO B.pdf",
-    "pdfHash": "e4328962ba52ec64",
+    "pdfHash": "2181e5f91730e413",
     "cabecalho": "● 3º DOMINGO DO ADVENTO – 12 E 13 DEZEMBRO 2026 – ANO B – COR RÓSEA",
     "secoes": [
       {
@@ -238,6 +238,8 @@ window.roteirosData = {
           ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); por todas as intenções deixadas nos comentários das redes sociais e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
           ["Orientação", "Demais Missas (sem transmissão):"],
           ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
+          ["Orientação", "Acolhida aos dizimistas da paróquia:"],
+          ["Comentarista", "Neste fim de semana, acolhemos com alegria e gratidão os dizimistas da nossa paróquia. Pela fidelidade e generosidade de cada um, a nossa comunidade anuncia o Evangelho, celebra a fé, cuida dos mais necessitados e mantém viva a casa de Deus. Que o Senhor abençoe vocês e suas famílias e retribua com abundância a sua partilha. Sejam todos muito bem-vindos!"],
           ["Orientação", "Monição inicial:"],
           ["Comentarista", "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! É uma alegria acolher cada um de vocês, as famílias e os visitantes. Neste domingo, a coleta é destinada à Campanha para a Evangelização, que sustenta a missão da Igreja no Brasil. Com alegria, acompanhemos a procissão de entrada, cantando."],
           ["Cantores", "Canto de Entrada"],
@@ -392,6 +394,8 @@ window.roteirosData = {
     "tipo": "preces",
     "titulo": "Preces — 3º Domingo do Advento",
     "fonte": "semanas/2026-12-07/PRECES - 3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026.docx",
+    "pdf": "semanas/2026-12-07/pdf/PRECES - 3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026.pdf",
+    "pdfHash": "658c9fdfd51aed8c",
     "cabecalho": "● PRECES – 3º DOMINGO DO ADVENTO – 12 E 13 DEZEMBRO 2026",
     "formularios": [
       {
@@ -403,7 +407,7 @@ window.roteirosData = {
           ["Todos", "R. Vinde, Senhor, e não tardeis!"],
           ["Diácono / Leitor", "Vós, que existis eternamente, antes da criação do mundo vinde salvar todos os que vivem neste mundo, nós vos pedimos."],
           ["Todos", "R. Vinde, Senhor, e não tardeis!"],
-          ["Diácono / Leitor", "Vós, que criastes o universo e tudo o que nele existe, vinde renovar a obra de vossas mãos, nós vos pedimos."],
+          ["Diácono / Leitor", "Senhor, que amais quem dá com alegria, abençoai os dizimistas da nossa paróquia: recompensai a sua generosidade e fidelidade, e fazei de toda a nossa comunidade uma família que partilha e serve com alegria, nós vos pedimos."],
           ["Todos", "R. Vinde, Senhor, e não tardeis!"],
           ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
           ["Sacerdote", "Finaliza as preces."],
@@ -419,7 +423,7 @@ window.roteirosData = {
           ["Todos", "R. Mostrai-nos, Senhor, a vossa misericórdia!"],
           ["Diácono / Leitor", "Ajudai-nos a passar santamente este dia, e fazei-nos viver neste mundo com justiça e piedade, nós vos pedimos."],
           ["Todos", "R. Mostrai-nos, Senhor, a vossa misericórdia!"],
-          ["Diácono / Leitor", "Revesti-nos de nosso Senhor Jesus Cristo, e seremos repletos do Espírito Santo, nós vos pedimos."],
+          ["Diácono / Leitor", "Senhor, que amais quem dá com alegria, abençoai os dizimistas da nossa paróquia: recompensai a sua generosidade e fidelidade, e fazei de toda a nossa comunidade uma família que partilha e serve com alegria, nós vos pedimos."],
           ["Todos", "R. Mostrai-nos, Senhor, a vossa misericórdia!"],
           ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
           ["Sacerdote", "Finaliza as preces."],
@@ -435,16 +439,14 @@ window.roteirosData = {
           ["Todos", "R. Vinde, Senhor, ficai conosco!"],
           ["Diácono / Leitor", "Santo de Deus, com vossa chegada fizestes o Precursor exultar no seio de Isabel, vinde trazer ao mundo inteiro a alegria da salvação, nós vos pedimos."],
           ["Todos", "R. Vinde, Senhor, ficai conosco!"],
-          ["Diácono / Leitor", "Jesus Salvador, cujo nome foi revelado pelo anjo a José, homem justo, vinde libertar vosso povo de seus pecados, nós vos pedimos."],
+          ["Diácono / Leitor", "Senhor, que amais quem dá com alegria, abençoai os dizimistas da nossa paróquia: recompensai a sua generosidade e fidelidade, e fazei de toda a nossa comunidade uma família que partilha e serve com alegria, nós vos pedimos."],
           ["Todos", "R. Vinde, Senhor, ficai conosco!"],
           ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
           ["Sacerdote", "Finaliza as preces."],
           ["Todos", "Amém."]
         ]
       }
-    ],
-    "pdf": "semanas/2026-12-07/pdf/PRECES - 3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026.pdf",
-    "pdfHash": "49485cb940953e7d"
+    ]
   },
   "roteiro_13_rito": {
     "tipo": "roteiro",
