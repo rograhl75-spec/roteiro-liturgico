@@ -369,6 +369,17 @@ window.semanasData = [
        "casamento",
        "Matrimônio — Érico e Franciele"
       ]
+     ],
+     "equipes": [
+      {
+       "hora": "18h30",
+       "local": "Igreja Matriz",
+       "comentarista": "Ana Paula",
+       "leitor": "Beatriz Pegoraro",
+       "leitor2": "Roberto Febrini",
+       "preces": "Selma",
+       "liturgia": "Selma e Andrea"
+      }
      ]
     },
     {
@@ -390,6 +401,35 @@ window.semanasData = [
        "Igreja Matriz",
        "Pe. Heriberto"
       ]
+     ],
+     "equipes": [
+      {
+       "hora": "09h00",
+       "local": "Igreja Matriz",
+       "comentarista": "A definir",
+       "leitor": "Edvaldo Aparecido Romano",
+       "leitor2": "Reni Aparecida de Castro",
+       "preces": "Caroline",
+       "liturgia": "Reni"
+      },
+      {
+       "hora": "11h00",
+       "local": "Igreja Matriz",
+       "comentarista": "Lu",
+       "leitor": "Nilson Darlan Vieira",
+       "leitor2": "Fernanda Martin de Oliveira",
+       "preces": "Lisandro",
+       "liturgia": "Zilda, Alexandre e Lisandro"
+      },
+      {
+       "hora": "18h30",
+       "local": "Igreja Matriz",
+       "comentarista": "Fabio",
+       "leitor": "Kleber Fernando Gonçalves da Silva",
+       "leitor2": "Isabela Coelho Penteriche",
+       "preces": "Carla",
+       "liturgia": "Duda, Maycon e Fabio"
+      }
      ]
     }
    ],
