@@ -2,497 +2,6 @@
    Para publicar uma semana, envie a pasta semanas/<segunda-feira>/ montada pela ferramenta. */
 window.semanasData = [
  {
-  "legacyWeek": 13,
-  "id": "2026-12-07",
-  "periodo": "7 a 13 de dezembro",
-  "shortTitle": "7 a 13 de dezembro — 3º Domingo do Advento",
-  "fullTitle": "Semana de 7 a 13 de dezembro de 2026 — Imaculada Conceição da Bem-aventurada Virgem Maria e 3º Domingo do Advento",
-  "roteiroLabel": "📖 Roteiro — 3º Domingo do Advento",
-  "roteiroExtras": [
-   "imaculada",
-   "rito"
-  ],
-  "precesExtras": [
-   "imaculada"
-  ],
-  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Escala conforme a planilha da paróquia.",
-  "dias": [
-   {
-    "data": "2026-12-07",
-    "titulo": "Segunda-feira, 7 de Dezembro de 2026",
-    "dia": "Segunda",
-    "cor": "branco",
-    "grau": "Memória",
-    "celebracao": "Santo Ambrósio, bispo e doutor da Igreja — Memória; 2ª Semana do Advento",
-    "selecaoTitulo": "Segunda-feira — 07/12 — Santo Ambrósio",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Rafael"
-     ],
-     [
-      "14h00–17h30",
-      "Secretaria",
-      "A definir",
-      "confissao",
-      "Confissões e Direção Espiritual"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 35,1-10",
-      "s14_seg_l1",
-      "II / 65"
-     ],
-     [
-      "Salmo",
-      "Sl 84(85),9ab-10.11-12.13-14 (R. Is 35,4d)",
-      "s14_seg_sal",
-      "II / 66"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s14_seg_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Lc 5,17-26",
-      "s14_seg_ev",
-      "II / 66"
-     ]
-    ],
-    "missal": {
-     "coleta": "869",
-     "oferendas": "870",
-     "comunhao": "870",
-     "prefacio": "504 (Santos Pastores I)",
-     "eucaristica": "537 (OE II)"
-    },
-    "equipe": {
-     "comentarista": "Caroline",
-     "leitor": "Andreia Biral",
-     "projecao": "Alessandro"
-    }
-   },
-   {
-    "data": "2026-12-08",
-    "titulo": "Terça-feira, 8 de Dezembro de 2026",
-    "dia": "Terça",
-    "cor": "branco",
-    "grau": "Solenidade",
-    "celebracao": "Imaculada Conceição da Bem-aventurada Virgem Maria — Solenidade; 2ª Semana do Advento",
-    "selecaoTitulo": "Terça-feira — 08/12 — Imaculada Conceição da Bem-aventurada Virgem Maria",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ],
-     [
-      "14h30–17h30",
-      "Secretaria",
-      "Pe. Manuel José",
-      "confissao",
-      "Direção Espiritual — Padre de Schoenstatt"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Gn 3,9-15.20",
-      "s14_ter_l1",
-      "III / 218"
-     ],
-     [
-      "Salmo",
-      "Sl 97(98),1.2-3ab.3cd-4 (R. 1a)",
-      "s14_ter_sal",
-      "III / 219"
-     ],
-     [
-      "2ª Leitura",
-      "Ef 1,3-6.11-12",
-      "s14_ter_l2",
-      "III / 219"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "Cf. Lc 1,28",
-      "s14_ter_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Lc 1,26-38 (Anunciação)",
-      "s14_ter_ev",
-      "III / 220"
-     ]
-    ],
-    "missal": {
-     "coleta": "872",
-     "oferendas": "872",
-     "comunhao": "874",
-     "prefacio": "873 (Imaculada Conceição – O mistério de Maria e da Igreja)",
-     "eucaristica": "537 (OE II)",
-     "gloria": "Cantado (pág. 442)",
-     "creio": "Rezado (página omitida)",
-     "bencao": "585 (Bem-aventurada Virgem Maria)"
-    },
-    "antifonas": "antifonas_14_ter",
-    "botoes": [
-     {
-      "tipo": "roteiro",
-      "chave": "imaculada",
-      "rotulo": "Roteiro — Imaculada Conceição"
-     },
-     {
-      "tipo": "preces",
-      "chave": "imaculada",
-      "rotulo": "Preces — Imaculada Conceição"
-     }
-    ],
-    "equipe": {
-     "comentarista": "Carla",
-     "leitor": "Maria Eduarda Gomes Monteiro",
-     "leitor2": "Paulo de Tarso Figueiredo",
-     "preces": "Gabriel",
-     "projecao": "Datashow"
-    }
-   },
-   {
-    "data": "2026-12-09",
-    "titulo": "Quarta-feira, 9 de Dezembro de 2026",
-    "dia": "Quarta",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "2ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Quarta-feira — 09/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 40,25-31",
-      "s14_qua_l1",
-      "II / 70"
-     ],
-     [
-      "Salmo",
-      "Sl 102(103),1-2.3-4.8.10 (R. 1a)",
-      "s14_qua_sal",
-      "II / 70"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s14_qua_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Mt 11,28-30",
-      "s14_qua_ev",
-      "II / 71"
-     ]
-    ],
-    "missal": {
-     "coleta": "106",
-     "oferendas": "106",
-     "comunhao": "106",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "451 (Advento I)"
-    },
-    "equipe": {
-     "comentarista": "Fabio",
-     "leitor": "Miguel Aoki Souza",
-     "projecao": "Reni"
-    }
-   },
-   {
-    "data": "2026-12-10",
-    "titulo": "Quinta-feira, 10 de Dezembro de 2026",
-    "dia": "Quinta",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "2ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Quinta-feira — 10/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Laurindo"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 41,13-20",
-      "s14_qui_l1",
-      "II / 72"
-     ],
-     [
-      "Salmo",
-      "Sl 144(145),1.9.10-11.12-13ab (R. 8)",
-      "s14_qui_sal",
-      "II / 73"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "Cf. Is 45,8",
-      "s14_qui_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Mt 11,11-15",
-      "s14_qui_ev",
-      "II / 73"
-     ]
-    ],
-    "missal": {
-     "coleta": "107",
-     "oferendas": "107",
-     "comunhao": "107",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "451 (Advento I)"
-    },
-    "equipe": {
-     "comentarista": "Dani",
-     "leitor": "Graciela Roberta Costa Marconi",
-     "projecao": "Arthur"
-    }
-   },
-   {
-    "data": "2026-12-11",
-    "titulo": "Sexta-feira, 11 de Dezembro de 2026",
-    "dia": "Sexta",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "2ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Sexta-feira — 11/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ],
-     [
-      "20h00",
-      "Igreja Matriz",
-      "Diác. Rogério",
-      "casamento",
-      "Matrimônio — Arthur e Olívia"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 48,17-19",
-      "s14_sex_l1",
-      "II / 74"
-     ],
-     [
-      "Salmo",
-      "Sl 1,1-2.3.4 e 6 (R. cf. Jo 8,12)",
-      "s14_sex_sal",
-      "II / 74"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s14_sex_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Mt 11,16-19",
-      "s14_sex_ev",
-      "II / 75"
-     ]
-    ],
-    "missal": {
-     "coleta": "108",
-     "oferendas": "108",
-     "comunhao": "108",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "451 (Advento I)"
-    },
-    "equipe": {
-     "comentarista": "Selma",
-     "leitor": "Gustavo Henriques Marconi",
-     "projecao": "Reni"
-    }
-   }
-  ],
-  "fimDeSemana": {
-   "titulo": "Fim de semana: 12 e 13 de Dezembro de 2026",
-   "dia": "Sábado",
-   "cor": "rosa",
-   "grau": "Domingo",
-   "celebracao": "3º Domingo do Advento, Ano B — sábado vespertino e domingo",
-   "selecaoTitulo": "Fim de semana — 12 e 13/12 — 3º Domingo do Advento",
-   "dias": [
-    {
-     "data": "2026-12-12",
-     "dia": "Sábado",
-     "escala": [
-      [
-       "18h30",
-       "Igreja Matriz",
-       "Pe. Laurindo"
-      ],
-      [
-       "19h00",
-       "Capela São Domingos Sávio",
-       "Pe. Heriberto"
-      ],
-      [
-       "11h00",
-       "Capela de Pedra",
-       "Pe. Laurindo",
-       "casamento",
-       "Matrimônio — Arthur e Juliana"
-      ],
-      [
-       "16h00",
-       "Igreja Matriz",
-       "Diác. Rogério",
-       "casamento",
-       "Matrimônio — Érico e Franciele"
-      ]
-     ],
-     "equipes": [
-      {
-       "hora": "18h30",
-       "local": "Igreja Matriz",
-       "comentarista": "Ana Paula",
-       "leitor": "Beatriz Pegoraro",
-       "leitor2": "Roberto Febrini",
-       "preces": "Selma",
-       "liturgia": "Selma e Andrea"
-      }
-     ]
-    },
-    {
-     "data": "2026-12-13",
-     "dia": "Domingo",
-     "escala": [
-      [
-       "09h00",
-       "Igreja Matriz",
-       "Pe. Laurindo"
-      ],
-      [
-       "11h00",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ],
-      [
-       "18h30",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ]
-     ],
-     "equipes": [
-      {
-       "hora": "09h00",
-       "local": "Igreja Matriz",
-       "comentarista": "A definir",
-       "leitor": "Edvaldo Aparecido Romano",
-       "leitor2": "Reni Aparecida de Castro",
-       "preces": "Caroline",
-       "liturgia": "Reni"
-      },
-      {
-       "hora": "11h00",
-       "local": "Igreja Matriz",
-       "comentarista": "Lu",
-       "leitor": "Nilson Darlan Vieira",
-       "leitor2": "Fernanda Martin de Oliveira",
-       "preces": "Lisandro",
-       "liturgia": "Zilda, Alexandre e Lisandro"
-      },
-      {
-       "hora": "18h30",
-       "local": "Igreja Matriz",
-       "comentarista": "Fabio",
-       "leitor": "Kleber Fernando Gonçalves da Silva",
-       "leitor2": "Isabela Coelho Penteriche",
-       "preces": "Carla",
-       "liturgia": "Duda, Maycon e Fabio"
-      }
-     ]
-    }
-   ],
-   "leituras": [
-    [
-     "1ª Leitura",
-     "Is 61,1-2a.10-11",
-     "s14_dom_l1",
-     "I / 376"
-    ],
-    [
-     "Salmo",
-     "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
-     "s14_dom_sal",
-     "I / 376"
-    ],
-    [
-     "2ª Leitura",
-     "1Ts 5,16-24",
-     "s14_dom_l2",
-     "I / 377"
-    ],
-    [
-     "Aclamação ao Evangelho",
-     "Is 61,1 (Lc 4,18)",
-     "s14_dom_acl",
-     ""
-    ],
-    [
-     "Evangelho",
-     "Jo 1,6-8.19-28",
-     "s14_dom_ev",
-     "I / 378"
-    ]
-   ],
-   "missal": {
-    "coleta": "110",
-    "oferendas": "110",
-    "comunhao": "110",
-    "bencao": "578 (Tempo do Advento)",
-    "eucaristica": "537 (OE II)",
-    "prefacio": "451 (Advento I)",
-    "creio": "Rezado (página omitida)"
-   },
-   "antifonas": "antifonas_14",
-   "botoes": [
-    {
-     "tipo": "roteiro",
-     "chave": "rito",
-     "rotulo": "🕯️ 3ª vela do Advento"
-    }
-   ]
-  },
-  "documentos": [
-   "semanas/2026-12-07/Leituras 7 a 13 dezembro 2026.docx",
-   "semanas/2026-12-07/3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026 - ANO B.docx",
-   "semanas/2026-12-07/PRECES - 3º DOMINGO DO ADVENTO - 12 E 13 DEZEMBRO 2026.docx",
-   "semanas/2026-12-07/IMACULADA CONCEIÇÃO - SOLENIDADE - 8 DEZEMBRO 2026.docx",
-   "semanas/2026-12-07/PRECES - IMACULADA CONCEIÇÃO - 8 DEZEMBRO 2026.docx",
-   "semanas/2026-12-07/RITO - 3ª VELA DO ADVENTO - 12 E 13 DEZEMBRO 2026.docx"
-  ]
- },
- {
   "legacyWeek": 14,
   "id": "2026-12-14",
   "periodo": "14 a 20 de dezembro",
@@ -527,6 +36,11 @@ window.semanasData = [
       "Confissões e Direção Espiritual"
      ]
     ],
+    "equipe": {
+     "comentarista": "Caroline",
+     "leitor": "Luis Eduardo Delpin Malvezi",
+     "projecao": "Lu"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -583,6 +97,11 @@ window.semanasData = [
       "Direção Espiritual — Padre de Schoenstatt"
      ]
     ],
+    "equipe": {
+     "comentarista": "Vilma",
+     "leitor": "João Pedro de Souza Santos",
+     "projecao": "Isabela"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -632,6 +151,11 @@ window.semanasData = [
       "Pe. Heriberto"
      ]
     ],
+    "equipe": {
+     "comentarista": "Carla",
+     "leitor": "Cesar Augusto Malvezi",
+     "projecao": "Reni"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -681,6 +205,11 @@ window.semanasData = [
       "Pe. Laurindo"
      ]
     ],
+    "equipe": {
+     "comentarista": "Lu",
+     "leitor": "Maria Cristina Barreiro Garcia",
+     "projecao": "Lisandro"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -730,6 +259,11 @@ window.semanasData = [
       "Pe. Heriberto"
      ]
     ],
+    "equipe": {
+     "comentarista": "Simone",
+     "leitor": "Maria Conceição Arenales Febrini",
+     "projecao": "Reni"
+    },
     "leituras": [
      [
       "1ª Leitura",
