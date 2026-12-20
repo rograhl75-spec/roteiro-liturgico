@@ -319,8 +319,19 @@ window.semanasData = [
       [
        "19h00",
        "Capela São Domingos Sávio",
-       "Pe. Laurindo"
+       "Pe. Lairton"
       ]
+     ],
+     "equipes": [
+      {
+       "hora": "18h30",
+       "local": "Igreja Matriz",
+       "comentarista": "Selma",
+       "leitor": "Valdir de Lima",
+       "leitor2": "Sueli de Fátima Raymundo Lima",
+       "preces": "Gabriel",
+       "liturgia": "Simone, Jose Flavio e Marina"
+      }
      ]
     },
     {
@@ -335,13 +346,42 @@ window.semanasData = [
       [
        "11h00",
        "Igreja Matriz",
-       "Pe. Laurindo"
+       "Pe. Lairton"
       ],
       [
        "18h30",
        "Igreja Matriz",
        "Pe. Heriberto"
       ]
+     ],
+     "equipes": [
+      {
+       "hora": "09h00",
+       "local": "Igreja Matriz",
+       "comentarista": "Caroline",
+       "leitor": "Rebeca Augusto Romano",
+       "leitor2": "Reni Aparecida de Castro",
+       "preces": "Reni",
+       "liturgia": "Carla"
+      },
+      {
+       "hora": "11h00",
+       "local": "Igreja Matriz",
+       "comentarista": "Dani",
+       "leitor": "Fernanda Fabrin",
+       "leitor2": "Alexandre Sakuma",
+       "preces": "Juan",
+       "liturgia": "Fabiane e Michel"
+      },
+      {
+       "hora": "18h30",
+       "local": "Igreja Matriz",
+       "comentarista": "Fabio",
+       "leitor": "Carla Ransolin Vardanega",
+       "leitor2": "Graciele Lins Ferreira",
+       "preces": "Ana Paula",
+       "liturgia": "Duda e Maycon"
+      }
      ]
     }
    ],
@@ -1084,7 +1124,7 @@ window.semanasData = [
      [
       "19h00",
       "Capela São Domingos Sávio",
-      "A definir"
+      "Pe. Djhon"
      ]
     ],
     "leituras": [
@@ -1181,7 +1221,7 @@ window.semanasData = [
       [
        "11h00",
        "Igreja Matriz",
-       "A definir"
+       "Pe. Heriberto"
       ],
       [
        "18h30",
