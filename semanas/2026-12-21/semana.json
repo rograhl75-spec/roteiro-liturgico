@@ -731,7 +731,6 @@
    "botao": "📖 Roteiro — Natal – Missa da Noite",
    "fonte": "semanas/2026-12-21/NATAL DO SENHOR - MISSA DA NOITE - 24 DEZEMBRO 2026.docx",
    "pdf": "semanas/2026-12-21/pdf/NATAL DO SENHOR - MISSA DA NOITE - 24 DEZEMBRO 2026.pdf",
-   "pdfHash": "e20ff15b0e3dd7ca",
    "cabecalho": "● NATAL DO SENHOR – MISSA DA NOITE – 24 DE DEZEMBRO DE 2026 – 19h00 – SOLENIDADE – COR BRANCA",
    "secoes": [
     {
@@ -981,7 +980,7 @@
       ],
       [
        "Orientação",
-       "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «A Ele a glória»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."
+       "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."
       ],
       [
        "Diácono / Sacerdote",
@@ -1009,7 +1008,7 @@
       ],
       [
        "Orientação",
-       "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes, exceto as da árvore de Natal."
+       "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes."
       ],
       [
        "Orientação",
@@ -1356,7 +1355,7 @@
       ],
       [
        "Orientação",
-       "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio, e acendem-se as da árvore de Natal. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."
+       "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."
       ],
       [
        "Orientação",
@@ -1412,7 +1411,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "pdfHash": "44df8ce73f80acbf"
   },
   "roteiro_15_natal_dia": {
    "tipo": "roteiro",
@@ -2929,7 +2929,7 @@
       ],
       [
        "Orientação",
-       "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «A Ele a glória»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."
+       "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."
       ],
       [
        "Orientação",
@@ -2949,7 +2949,7 @@
       ],
       [
        "Orientação",
-       "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes, exceto as da árvore de Natal."
+       "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes."
       ],
       [
        "Orientação",
@@ -3021,7 +3021,7 @@
       ],
       [
        "Orientação",
-       "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio, e acendem-se as da árvore de Natal. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."
+       "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."
       ]
      ]
     }
@@ -3030,7 +3030,7 @@
    "cartao": true,
    "botao": "🕯️ Bênção do presépio e ritos da Noite",
    "pdf": "semanas/2026-12-21/pdf/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.pdf",
-   "pdfHash": "6522753e0e572e4d"
+   "pdfHash": "c45626ea22238db7"
   }
  }
 }
