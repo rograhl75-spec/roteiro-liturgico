@@ -1,48 +1,6 @@
 /* GERADO AUTOMATICAMENTE por ferramentas/montar-site.js — não edite.
    Antífonas, aclamações e citações para a transmissão. Chave: antifonas_<legacyWeek + 1>[_<extra>]. */
 window.antifonasData = {
-  "antifonas_15": {
-    "title": "Antífonas, Aclamação e Citações para a transmissão — 4º Domingo do Advento (19 e 20/12/2026)",
-    "items": [
-      {
-        "label": "Antífona de Entrada",
-        "reference": "Missal Romano — Cf. Is 45,8 Não se diz o Glória.",
-        "text": "Céus, deixai cair o orvalho, as nuvens façam chover o justo; abra-se a terra, e deixe germinar o Salvador!"
-      },
-      {
-        "label": "Aclamação ao Evangelho",
-        "reference": "Lc 1,38",
-        "text": "R. Aleluia, Aleluia, Aleluia.\nV. Eis a serva do Senhor;\n    cumpra-se em mim a tua palavra!"
-      },
-      {
-        "label": "Antífona de Comunhão",
-        "options": [
-          {
-            "reference": "Missal Romano — Is 7,14",
-            "text": "Eis que uma virgem conceberá e dará à luz um filho; e lhe porá o nome de Emanuel."
-          }
-        ]
-      }
-    ],
-    "citations": [
-      {
-        "label": "Primeira Leitura",
-        "text": "O teu reino será estável para sempre diante de mim, diz o Senhor."
-      },
-      {
-        "label": "Salmo Responsorial",
-        "text": "Ó Senhor, eu cantarei eternamente o vosso amor!"
-      },
-      {
-        "label": "Segunda Leitura",
-        "text": "O mistério mantido em sigilo desde sempre agora foi manifestado."
-      },
-      {
-        "label": "Evangelho",
-        "text": "Eis que conceberás e darás à luz um filho."
-      }
-    ]
-  },
   "antifonas_16_qui": {
     "title": "Antífonas, Aclamação e Citações para a transmissão — Natal do Senhor, Missa da Noite (24/12/2026)",
     "items": [

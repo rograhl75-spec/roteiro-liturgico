@@ -1,276 +1,12 @@
 /* GERADO AUTOMATICAMENTE por ferramentas/montar-site.js — não edite.
    Roteiros e preces. Chave: <tipo>_<legacyWeek>[_<extra>]; cada linha é [papel, texto]. */
 window.roteirosData = {
-  "roteiro_14": {
-    "tipo": "roteiro",
-    "titulo": "Roteiro — 4º Domingo do Advento — 19 e 20/12/2026",
-    "fonte": "semanas/2026-12-14/4º DOMINGO DO ADVENTO - 19 E 20 DEZEMBRO 2026 - ANO B.docx",
-    "pdf": "semanas/2026-12-14/pdf/4º DOMINGO DO ADVENTO - 19 E 20 DEZEMBRO 2026 - ANO B.pdf",
-    "pdfHash": "6a4cdccc4dce1e01",
-    "cabecalho": "● 4º DOMINGO DO ADVENTO – 19 E 20 DEZEMBRO 2026 – ANO B – COR ROXA",
-    "secoes": [
-      {
-        "titulo": "Orientações",
-        "linhas": [
-          ["Orientação", "Tempo do Advento – cor roxa. O altar é ornado com flores de modo moderado, e os instrumentos musicais acompanham o canto com moderação, sem antecipar a alegria plena do Natal (IGMR 305 e 313). Não se diz o Glória. Ao fim da Missa, Bênção Solene do Tempo do Advento (Missal Romano, pág. 578)."],
-          ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
-          ["Orientação", "A equipe de liturgia chega 40 minutos antes da Missa para escolher e orientar a pessoa que levará a vela e preparar as demais atividades da celebração."],
-          ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
-          ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
-        ]
-      },
-      {
-        "titulo": "RITOS INICIAIS",
-        "linhas": [
-          ["Orientação", "Antes do canto de entrada, o comentarista saúda a assembleia:"],
-          ["Comentarista", "Louvado seja Nosso Senhor Jesus Cristo!"],
-          ["Todos", "Para sempre seja louvado."],
-          ["Orientação", "O comentarista apresenta as intenções da Missa."],
-          ["Orientação", "Missas com transmissão (sábado e domingo, 18h30 – Igreja Matriz):"],
-          ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); por todas as intenções deixadas nos comentários das redes sociais e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
-          ["Orientação", "Demais Missas (sem transmissão):"],
-          ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
-          ["Orientação", "Monição inicial:"],
-          ["Comentarista", "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! É uma alegria acolher cada um de vocês, as famílias e os visitantes. Com alegria, acompanhemos a procissão de entrada, cantando."],
-          ["Cantores", "Canto de Entrada"],
-          ["Sacerdote", "Em nome do Pai ✠ e do Filho e do Espírito Santo."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."],
-          ["Todos", "Bendito seja Deus que nos reuniu no amor de Cristo."],
-          ["Orientação", "ACENDIMENTO DA QUARTA VELA (a primeira, a segunda e a terceira vela já acesas antes da Missa). Depois da saudação, o comentarista faz a motivação:"],
-          ["Comentarista", "Acendemos a quarta vela, e a coroa está completa: o Natal está próximo. Deus cumpre a promessa feita a Davi e prepara para o seu Filho uma morada: o seio da Virgem Maria, que acolheu a Palavra com o seu sim."],
-          ["Orientação", "Durante o canto, uma pessoa (leitores, preces, liturgia ou comunidade), de túnica branca, traz a quarta vela acesa em procissão pelo corredor central e a coloca na coroa."],
-          ["Cantores", "Canto durante a procissão da vela."],
-          ["Orientação", "Colocada a vela, o sacerdote diz:"],
-          ["Sacerdote", "Nosso bondoso Deus, esta última vela representa o Seu Amor perfeito, que se manifesta no Menino Jesus. Ao acendermos todas as luzes, lembramos que o tempo de espera está terminando. Pedimos que o Espírito Santo nos prepare para celebrar a plenitude do Natal, amando e servindo uns aos outros como Vós nos amais. Agradecemos por serdes a Luz que ilumina as trevas do mundo e pedimos que a vossa paz reine em nossa família e nos inspire a viver uma vida santa."],
-          ["Todos", "Amém."],
-          ["Orientação", "Segue-se o ato penitencial."],
-          ["Sacerdote", "Irmãos e irmãs, reconheçamos os nossos pecados, para celebrarmos dignamente os santos mistérios."],
-          ["Cantores", "Ato Penitencial"],
-          ["Sacerdote", "(segue-se a absolvição sacerdotal)\nDeus todo-poderoso tenha compaixão de nós, perdoe os nossos pecados e nos conduza à vida eterna."],
-          ["Todos", "Amém."],
-          ["Orientação", "Seguem-se as invocações Senhor, tende piedade de nós (Kýrie, eléison), caso já não tenham ocorrido no ato penitencial:"],
-          ["Sacerdote", "Senhor, tende piedade de nós."],
-          ["Todos", "Senhor, tende piedade de nós."],
-          ["Sacerdote", "Cristo, tende piedade de nós."],
-          ["Todos", "Cristo, tende piedade de nós."],
-          ["Sacerdote", "Senhor, tende piedade de nós."],
-          ["Todos", "Senhor, tende piedade de nós."],
-          ["Sacerdote", "Oremos."],
-          ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
-          ["Sacerdote", "Oração da Coleta (pág. 116)"],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "LITURGIA DA PALAVRA",
-        "linhas": [
-          ["Leitor", "2Sm 7,1-5.8b-12.14a.16"],
-          ["Leitor", "Palavra do Senhor."],
-          ["Todos", "Graças a Deus."],
-          ["Orientação", "Breve silêncio para meditar a Palavra (IGMR 56)."],
-          ["Salmista", "Salmo Responsorial Sl 88(89),2-3.4-5.27.29 (R. 2a)"],
-          ["Leitor", "Rm 16,25-27"],
-          ["Leitor", "Palavra do Senhor."],
-          ["Todos", "Graças a Deus."],
-          ["Cantores e Todos", "Aclamação ao Evangelho ."],
-          ["Diácono / Sacerdote", "O Senhor esteja convosco."],
-          ["Todos", "Ele está no meio de nós."],
-          ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Lucas."],
-          ["Todos", "Glória a vós, Senhor."],
-          ["Diácono / Sacerdote", "Lc 1,26-38"],
-          ["Diácono / Sacerdote", "Palavra da Salvação."],
-          ["Todos", "Glória a vós, Senhor."],
-          ["Sacerdote / Diácono", "Homilia."],
-          ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
-          ["Todos", "Para sempre seja louvado."],
-          ["Orientação", "Breve silêncio depois da homilia (IGMR 66)."],
-          ["Sacerdote e Todos", "(Profissão de fé – Símbolo dos Apóstolos; pode ser substituído pelo Símbolo Niceno-Constantinopolitano, próprio do domingo)\nCreio em Deus Pai todo-poderoso, criador do céu e da terra; e em Jesus Cristo, seu único Filho, Nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos; creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."],
-          ["Sacerdote", "Faz a introdução às preces."],
-          ["Diácono / Leitor", "Conforme formulário de preces para cada horário."],
-          ["Sacerdote", "Finaliza as preces."],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "LITURGIA EUCARÍSTICA",
-        "linhas": [
-          ["Comentarista", "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."],
-          ["Cantores", "Canto das Oferendas"],
-          ["Sacerdote", "Preparação das oferendas."],
-          ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
-          ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
-          ["Sacerdote", "Oração sobre as Oferendas (pág. 116)"],
-          ["Todos", "Amém."],
-          ["Sacerdote", "O Senhor esteja convosco."],
-          ["Todos", "Ele está no meio de nós."],
-          ["Sacerdote", "Corações ao alto."],
-          ["Todos", "O nosso coração está em Deus."],
-          ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
-          ["Todos", "É nosso dever e nossa salvação."],
-          ["Sacerdote", "Prefácio do Advento II (pág. 453)"],
-          ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso, por Cristo, Senhor nosso.\nFoi ele que os profetas predisseram, a Virgem esperou com amor de mãe, João Batista anunciou estar próximo e mostrou presente no mundo.\nO próprio Senhor nos dá a alegria de nos prepararmos desde agora para o mistério de seu Natal, a fim de encontrar-nos vigilantes na oração e celebrando exultantes os seus louvores.\nPor isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes, entoamos o hino da vossa glória, cantando a uma só voz:"],
-          ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
-          ["Sacerdote", "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."],
-          ["Todos", "Enviai o vosso Espírito Santo!"],
-          ["Sacerdote", "Estando para ser entregue e abraçando livremente a paixão, Jesus tomou o pão, pronunciou a bênção de ação de graças, partiu e o deu a seus discípulos, dizendo:\nTOMAI, TODOS E COMEI: ISTO É O MEU CORPO, QUE SERÁ ENTREGUE POR VÓS.\nDo mesmo modo, no fim da Ceia, ele tomou o cálice em suas mãos e, dando graças novamente, o entregou a seus discípulos, dizendo:\nTOMAI, TODOS E BEBEI: ESTE É O CÁLICE DO MEU SANGUE, O SANGUE DA NOVA E ETERNA ALIANÇA, QUE SERÁ DERRAMADO POR VÓS E POR TODOS PARA REMISSÃO DOS PECADOS. FAZEI ISTO EM MEMÓRIA DE MIM.\nMistério da fé e do amor!"],
-          ["Todos", "Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!"],
-          ["Sacerdote", "Celebrando, pois, o memorial da morte e ressurreição do vosso Filho, nós vos oferecemos, ó Pai, o Pão da vida e o Cálice da salvação; e vos agradecemos porque nos tornastes dignos de estar aqui na vossa presença e vos servir."],
-          ["Todos", "Aceitai, ó Senhor, a nossa oferta!"],
-          ["Sacerdote", "Suplicantes, vos pedimos que, participando do Corpo e Sangue de Cristo, sejamos reunidos pelo Espírito Santo num só corpo."],
-          ["Todos", "O Espírito nos una num só corpo!"],
-          ["Sacerdote", "Lembrai-vos, ó Pai, da vossa Igreja que se faz presente pelo mundo inteiro; e aqui convocada no dia em que Cristo venceu a morte e nos fez participantes de sua vida imortal; que ela cresça na caridade, em comunhão com o Papa Leão, com o nosso Bispo Geremias, os bispos do mundo inteiro, os presbíteros, os diáconos e todos os ministros do vosso povo."],
-          ["Todos", "Lembrai-vos, ó Pai, da vossa Igreja!"],
-          ["Sacerdote", "Lembrai-vos também, na vossa misericórdia, dos nossos irmãos e irmãs que adormeceram na esperança da ressurreição e de todos os que partiram desta vida; acolhei-os junto a vós na luz da vossa face."],
-          ["Todos", "Concedei-lhes, ó Senhor, a luz eterna!"],
-          ["Sacerdote", "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."],
-          ["Sacerdote", "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "RITO DA COMUNHÃO",
-        "linhas": [
-          ["Sacerdote", "Obedientes à palavra do Salvador e formados por seu divino ensinamento, ousamos dizer:"],
-          ["Todos", "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal."],
-          ["Sacerdote", "Livrai-nos de todos os males, ó Pai, e dai-nos hoje a vossa paz. Ajudados pela vossa misericórdia, sejamos sempre livres do pecado e protegidos de todos os perigos, enquanto aguardamos a feliz esperança e a vinda do nosso Salvador, Jesus Cristo."],
-          ["Todos", "Vosso é o Reino, o poder e a glória para sempre."],
-          ["Sacerdote", "Senhor Jesus Cristo, dissestes aos vossos Apóstolos: Eu vos deixo a paz, eu vos dou a minha paz. Não olheis os nossos pecados, mas a fé que anima vossa Igreja; dai-lhe, segundo o vosso desejo, a paz e a unidade. Vós que sois Deus com o Pai e o Espírito Santo."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "A paz do Senhor esteja sempre convosco."],
-          ["Todos", "O amor de Cristo nos uniu."],
-          ["Diácono / Sacerdote", "(Opcional – abraço da paz) Irmãos e irmãs, saudai-vos em Cristo Jesus."],
-          ["Orientação", "Se houver o abraço da paz, cada um saúda sobriamente apenas quem está mais próximo (IGMR 82)."],
-          ["Orientação", "Fração do pão: enquanto o sacerdote parte o pão, canta-se ou diz-se o Cordeiro de Deus, repetindo-o enquanto durar a fração (IGMR 83)."],
-          ["Todos", "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus que tirais o pecado do mundo, dai-nos a paz."],
-          ["Sacerdote", "Felizes os convidados para a Ceia do Senhor. Eis o Cordeiro de Deus, que tira o pecado do mundo."],
-          ["Todos", "Senhor, eu não sou digno/a de que entreis em minha morada, mas dizei uma palavra e serei salvo/a."],
-          ["Orientação", "Comunhão do sacerdote (em silêncio)."],
-          ["Comentarista", "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."],
-          ["Cantores", "Canto da Comunhão ."],
-          ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
-          ["Sacerdote", "Oremos."],
-          ["Sacerdote", "Oração depois da Comunhão (pág. 116)"],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "RITOS DE ENCERRAMENTO",
-        "linhas": [
-          ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
-          ["Sacerdote", "Bênção dos pães (quando houver)."],
-          ["Sacerdote", "Nossa Senhora Auxiliadora!"],
-          ["Todos", "Rogai por nós."],
-          ["Sacerdote", "O Senhor esteja convosco!"],
-          ["Todos", "Ele está no meio de nós."],
-          ["Orientação", "Bênção Solene do Advento (Missal, pág. 578):"],
-          ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
-          ["Sacerdote", "Bênção Solene – Tempo do Advento (pág. 578)\nO Deus onipotente e misericordioso vos santifique com o esplendor do advento do seu Filho, em cuja vinda credes e cuja volta esperais, e derrame sobre vós as suas bênçãos."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "Durante esta vida, Deus vos torne firmes na fé, alegres na esperança e solícitos na caridade."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "E vós, que vos alegrais com fé e devoção pela vinda, segundo a carne, do nosso Redentor, sejais recompensados com o prêmio da vida eterna, quando ele vier de novo na majestade da sua glória."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "E a bênção de Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo, desça sobre vós e permaneça para sempre."],
-          ["Todos", "Amém."],
-          ["Diácono / Sacerdote", "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"],
-          ["Todos", "Graças a Deus."],
-          ["Cantores", "Canto Final."]
-        ]
-      }
-    ]
-  },
-  "preces_14": {
-    "tipo": "preces",
-    "titulo": "Preces — 4º Domingo do Advento",
-    "fonte": "semanas/2026-12-14/PRECES - 4º DOMINGO DO ADVENTO - 19 E 20 DEZEMBRO 2026.docx",
-    "cabecalho": "● PRECES – 4º DOMINGO DO ADVENTO – 19 E 20 DEZEMBRO 2026",
-    "formularios": [
-      {
-        "titulo": "Data: 19/12/2026 — Horário: Sábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) – I Vésperas",
-        "linhas": [
-          ["Sacerdote", "Oremos, irmãos e irmãs caríssimos, a Cristo nosso Senhor que nasceu da Virgem Maria; e digamos com humildade e alegria:"],
-          ["Todos", "R. Vinde Senhor Jesus!"],
-          ["Diácono / Leitor", "Filho Unigênito de Deus, que haveis de vir como verdadeiro mensageiro da Aliança, fazei que o mundo vos acolha e reconheça, nós vos pedimos."],
-          ["Todos", "R. Vinde Senhor Jesus!"],
-          ["Diácono / Leitor", "Filho Unigênito de Deus, que sois fonte de vida e quisestes experimentar a morte livrai-nos da sentença de morte que merecemos, nós vos pedimos."],
-          ["Todos", "R. Vinde Senhor Jesus!"],
-          ["Diácono / Leitor", "Filho Unigênito de Deus, que vindes julgar o mundo e trazeis convosco a recompensa, aumentai a nossa esperança para que sejamos dignos das vossas promessas, nós vos pedimos."],
-          ["Todos", "R. Vinde Senhor Jesus!"],
-          ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
-          ["Sacerdote", "Finaliza as preces."],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "Data: 20/12/2026 — Horário: Domingo 09h00 e 11h00 – Laudes",
-        "linhas": [
-          ["Sacerdote", "Rezemos, irmãos e irmãs caríssimos, a nosso Senhor Jesus Cristo, Juiz dos vivos e dos mortos; e digamos:"],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Diácono / Leitor", "Senhor Jesus Cristo, que viestes salvar os pecadores, defendei-nos de toda tentação, nós vos pedimos."],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Diácono / Leitor", "Senhor Jesus Cristo, que vireis cheio de glória para julgar o mundo, manifestai em nós o poder da vossa salvação, nós vos pedimos."],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Diácono / Leitor", "Ajudai-nos a cumprir, na força do Espírito, os mandamentos de vossa lei, para que possamos acolher com amor o dia de vossa vinda, nós vos pedimos."],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
-          ["Sacerdote", "Finaliza as preces."],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "Data: 20/12/2026 — Horário: Domingo 18h30 – II Vésperas",
-        "linhas": [
-          ["Sacerdote", "Imploremos, irmãos e irmãs caríssimos, a Cristo Redentor, que veio salvar a humanidade; e digamos confiantes:"],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Diácono / Leitor", "Senhor Jesus Cristo, que pelo mistério da encarnação revelastes aos seres humanos a glória da vossa divindade, daí vida ao mundo com a vossa vinda, nós vos pedimos."],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Diácono / Leitor", "Vós, que assumistes a fragilidade da natureza humana, concedei-nos a vossa misericórdia, nós vos pedimos."],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Diácono / Leitor", "Vós, que, na primeira vez, viestes humildes, para remir o mundo de seus pecados, quando virdes novamente, absolvei-nos de toda culpa, nós vos pedimos."],
-          ["Todos", "R. Vinde, Senhor Jesus!"],
-          ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
-          ["Sacerdote", "Finaliza as preces."],
-          ["Todos", "Amém."]
-        ]
-      }
-    ],
-    "pdf": "semanas/2026-12-14/pdf/PRECES - 4º DOMINGO DO ADVENTO - 19 E 20 DEZEMBRO 2026.pdf",
-    "pdfHash": "b92bbdf0d87a2a8f"
-  },
-  "roteiro_14_rito": {
-    "tipo": "roteiro",
-    "titulo": "4ª vela do Advento",
-    "secoes": [
-      {
-        "titulo": "4ª VELA DO ADVENTO",
-        "linhas": [
-          ["Orientação", "4º Domingo do Advento – 19 e 20 de dezembro de 2026\nSábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio); domingo 9h00, 11h00 e 18h30"],
-          ["Orientação", "Momento: Ritos iniciais, logo após a saudação do sacerdote («Bendito seja Deus que nos reuniu no amor de Cristo»), antes do ato penitencial."],
-          ["Orientação", "ACENDIMENTO DA QUARTA VELA (a primeira, a segunda e a terceira vela já acesas antes da Missa). Depois da saudação, o comentarista faz a motivação:"],
-          ["Comentarista", "Acendemos a quarta vela, e a coroa está completa: o Natal está próximo. Deus cumpre a promessa feita a Davi e prepara para o seu Filho uma morada: o seio da Virgem Maria, que acolheu a Palavra com o seu sim."],
-          ["Orientação", "Durante o canto, uma pessoa (leitores, preces, liturgia ou comunidade), de túnica branca, traz a quarta vela acesa em procissão pelo corredor central e a coloca na coroa."],
-          ["Orientação", "Canto durante a procissão da vela."],
-          ["Orientação", "Colocada a vela, o sacerdote diz:"],
-          ["Sacerdote", "Nosso bondoso Deus, esta última vela representa o Seu Amor perfeito, que se manifesta no Menino Jesus. Ao acendermos todas as luzes, lembramos que o tempo de espera está terminando. Pedimos que o Espírito Santo nos prepare para celebrar a plenitude do Natal, amando e servindo uns aos outros como Vós nos amais. Agradecemos por serdes a Luz que ilumina as trevas do mundo e pedimos que a vossa paz reine em nossa família e nos inspire a viver uma vida santa."],
-          ["Todos", "Amém."],
-          ["Orientação", "Segue-se o ato penitencial."]
-        ]
-      }
-    ],
-    "fonte": "semanas/2026-12-14/RITO - 4ª VELA DO ADVENTO - 19 E 20 DEZEMBRO 2026.docx",
-    "cartao": true,
-    "botao": "🕯️ 4ª vela do Advento",
-    "pdf": "semanas/2026-12-14/pdf/RITO - 4ª VELA DO ADVENTO - 19 E 20 DEZEMBRO 2026.pdf",
-    "pdfHash": "a550481d35852122"
-  },
   "roteiro_15_natal_noite": {
     "tipo": "roteiro",
     "titulo": "Roteiro — Natal – Missa da Noite — 24/12/2026",
     "botao": "📖 Roteiro — Natal – Missa da Noite",
     "fonte": "semanas/2026-12-21/NATAL DO SENHOR - MISSA DA NOITE - 24 DEZEMBRO 2026.docx",
     "pdf": "semanas/2026-12-21/pdf/NATAL DO SENHOR - MISSA DA NOITE - 24 DEZEMBRO 2026.pdf",
-    "pdfHash": "e20ff15b0e3dd7ca",
     "cabecalho": "● NATAL DO SENHOR – MISSA DA NOITE – 24 DE DEZEMBRO DE 2026 – 19h00 – SOLENIDADE – COR BRANCA",
     "secoes": [
       {
@@ -344,14 +80,14 @@ window.roteirosData = {
           ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Lucas."],
           ["Todos", "Glória a vós, Senhor."],
           ["Diácono / Sacerdote", "Lc 2,1-14"],
-          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «A Ele a glória»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
+          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
           ["Diácono / Sacerdote", "Palavra da Salvação."],
           ["Todos", "Glória a vós, Senhor."],
           ["Orientação", "RITO DA LUZ – canta-se «Vinde, Cristãos», enquanto o sacerdote incensa o presépio e a imagem do Menino Jesus."],
           ["Orientação", "BÊNÇÃO DO PRESÉPIO – terminada a incensação, o sacerdote, diante do presépio, de mãos estendidas, diz a oração de bênção (Ritual de Bênçãos, adaptado – combinar com o pároco). A oração não consagra as imagens: pede que todos os que contemplarem o presépio recordem o nascimento de Jesus."],
           ["Sacerdote", "Deus eterno e todo-poderoso, nós vos bendizemos pelo vosso grande amor: enviastes ao mundo o vosso Filho, nascido da Virgem Maria, para nos salvar e nos conduzir de volta a vós.\nAbençoai ✠ todos os que contemplarem este presépio. Que, ao verem a pobreza da manjedoura, recordem o humilde nascimento de Jesus e o reconheçam como Deus-conosco e Salvador do mundo. E que, acolhendo-o no coração, levem sua luz e sua paz a todos os irmãos.\nPor Cristo, nosso Senhor."],
           ["Todos", "Amém."],
-          ["Orientação", "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes, exceto as da árvore de Natal."],
+          ["Orientação", "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes."],
           ["Orientação", "Na homilia, o celebrante pode explicar o sentido da bênção do presépio: desde São Francisco de Assis, em Greccio (1223), o presépio ajuda o povo a contemplar o mistério da Encarnação – o Filho de Deus nasce pobre e pequeno para habitar entre nós."],
           ["Sacerdote / Diácono", "Homilia."],
           ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
@@ -449,7 +185,7 @@ window.roteirosData = {
           ["Sacerdote", "O Senhor esteja convosco!"],
           ["Todos", "Ele está no meio de nós."],
           ["Comentarista", "Irmãos e irmãs, o mistério do Natal não termina aqui; ele segue conosco. Neste momento, vamos acender nossas velas. (Pausa breve enquanto o fogo começa a passar.) Vejam como a luz se espalha e vence a escuridão! Esta chama representa o próprio Jesus, a Luz que nenhuma treva pode apagar. Ao som desta canção que atravessa gerações, convidamos cada família a erguer sua luz. Que o brilho que nasce no presépio ilumine agora os seus lares, trazendo paz, reconciliação e esperança. Cantemos, unidos numa só fé, a doçura desta Noite Feliz."],
-          ["Orientação", "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio, e acendem-se as da árvore de Natal. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."],
+          ["Orientação", "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."],
           ["Orientação", "Bênção Solene:"],
           ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
           ["Sacerdote", "Bênção Solene – Natal do Senhor (pág. 129)\nO Deus de infinita bondade, que, pela encarnação do seu Filho, dissipou as trevas do mundo e, com seu glorioso nascimento, inundou de luz esta noite santíssima, expulse dos vossos corações as trevas dos vícios e vos ilumine com a luz das virtudes."],
@@ -465,7 +201,8 @@ window.roteirosData = {
           ["Cantores", "Canto Final."]
         ]
       }
-    ]
+    ],
+    "pdfHash": "44df8ce73f80acbf"
   },
   "roteiro_15_natal_dia": {
     "tipo": "roteiro",
@@ -954,12 +691,12 @@ window.roteirosData = {
           ["Orientação", "Momento: Três momentos dentro da Missa (indicados abaixo)."],
           ["Orientação", "1. RITO DA LUZ E BÊNÇÃO DO PRESÉPIO – Liturgia da Palavra (aclamação e Evangelho)"],
           ["Orientação", "RITO DA LUZ – o datashow mostra: «Nesta Noite Santa, a Palavra se faz Vida. Silêncio… O Salvador chegou.» A música faz um fundo do «Aleluia» enquanto se acendem as velas; terminado o acendimento, o responsável pelo som dá o sinal para a aclamação. Iniciada a aclamação, os coroinhas apresentam o incenso ao sacerdote; o diácono pede a bênção e vai ao ambão."],
-          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «A Ele a glória»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
+          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
           ["Orientação", "RITO DA LUZ – canta-se «Vinde, Cristãos», enquanto o sacerdote incensa o presépio e a imagem do Menino Jesus."],
           ["Orientação", "BÊNÇÃO DO PRESÉPIO – terminada a incensação, o sacerdote, diante do presépio, de mãos estendidas, diz a oração de bênção:"],
           ["Sacerdote", "Deus eterno e todo-poderoso, nós vos bendizemos pelo vosso grande amor: enviastes ao mundo o vosso Filho, nascido da Virgem Maria, para nos salvar e nos conduzir de volta a vós.\nAbençoai ✠ todos os que contemplarem este presépio. Que, ao verem a pobreza da manjedoura, recordem o humilde nascimento de Jesus e o reconheçam como Deus-conosco e Salvador do mundo. E que, acolhendo-o no coração, levem sua luz e sua paz a todos os irmãos.\nPor Cristo, nosso Senhor."],
           ["Todos", "Amém."],
-          ["Orientação", "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes, exceto as da árvore de Natal."],
+          ["Orientação", "Em seguida, o sacerdote asperge o presépio com água benta. Acendem-se todas as luzes."],
           ["Orientação", "2. ORAÇÃO DOS FIÉIS – depois do Creio"],
           ["Orientação", "Preces próprias da Noite de Natal:"],
           ["Sacerdote", "Irmãos e irmãs, nesta noite santa o Pai nos deu o seu Filho, nascido da Virgem Maria. Diante do presépio, que nos recorda este mistério, apresentemos a Deus as nossas preces."],
@@ -977,7 +714,7 @@ window.roteirosData = {
           ["Todos", "Amém."],
           ["Orientação", "3. RITO DA NOITE FELIZ – depois da oração depois da comunhão e dos avisos, antes da Bênção Solene"],
           ["Comentarista", "Irmãos e irmãs, o mistério do Natal não termina aqui; ele segue conosco. Neste momento, vamos acender nossas velas. (Pausa breve enquanto o fogo começa a passar.) Vejam como a luz se espalha e vence a escuridão! Esta chama representa o próprio Jesus, a Luz que nenhuma treva pode apagar. Ao som desta canção que atravessa gerações, convidamos cada família a erguer sua luz. Que o brilho que nasce no presépio ilumine agora os seus lares, trazendo paz, reconciliação e esperança. Cantemos, unidos numa só fé, a doçura desta Noite Feliz."],
-          ["Orientação", "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio, e acendem-se as da árvore de Natal. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."]
+          ["Orientação", "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."]
         ]
       }
     ],
@@ -985,7 +722,7 @@ window.roteirosData = {
     "cartao": true,
     "botao": "🕯️ Bênção do presépio e ritos da Noite",
     "pdf": "semanas/2026-12-21/pdf/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.pdf",
-    "pdfHash": "6522753e0e572e4d"
+    "pdfHash": "c45626ea22238db7"
   },
   "roteiro_16_deum": {
     "tipo": "roteiro",
