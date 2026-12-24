@@ -840,7 +840,7 @@ window.semanasData = [
     {
      "tipo": "roteiro",
      "chave": "solene",
-     "rotulo": "Roteiro — Domingo 18h30 · Missa solene"
+     "rotulo": "Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene"
     }
    ]
   },

@@ -732,7 +732,8 @@ window.roteirosData = {
           ["Todos", "Vinde, Senhor, habitar entre nós!"],
           ["Leitor", "Pelos pais e mães, para que, a exemplo de Maria e José, transmitam a fé aos filhos com amor e cuidado, rezemos ao Senhor."],
           ["Todos", "Vinde, Senhor, habitar entre nós!"],
-          ["Orientação", "Todos rezam a Oração do Jubileu de Diamante (telão)."],
+          ["Orientação", "Todos rezam a Oração do Jubileu de Diamante – 60 anos da Paróquia (também no telão):"],
+          ["Todos", "Deus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
           ["Sacerdote", "Finaliza as preces."],
           ["Todos", "Amém."],
           ["Orientação", "3. RITO DA NOITE FELIZ – depois da oração depois da comunhão e dos avisos, antes da Bênção Solene"],
@@ -745,13 +746,13 @@ window.roteirosData = {
     "cartao": true,
     "botao": "🕯️ Bênção do presépio e ritos da Noite",
     "pdf": "semanas/2026-12-21/pdf/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.pdf",
-    "pdfHash": "7bbc95391d83fa73"
+    "pdfHash": "c51887cdc3dd6cab"
   },
   "roteiro_15_solene": {
     "tipo": "roteiro",
     "titulo": "Roteiro — Sagrada Família de Jesus, Maria e José — Domingo 18h30 (Missa solene) — 27/12/2026",
     "fonte": "semanas/2026-12-21/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.docx",
-    "botao": "📖 Roteiro — Domingo 18h30 · Missa solene",
+    "botao": "📖 Roteiro — Sagrada Família · Domingo 18h30 · Missa solene",
     "missas": [
       {
         "data": "2026-12-27",
@@ -1619,7 +1620,7 @@ window.roteirosData = {
   "roteiro_16_solene": {
     "tipo": "roteiro",
     "titulo": "Roteiro — Epifania do Senhor — Domingo 18h30 (Missa solene) — 03/01/2027",
-    "botao": "📖 Roteiro — Domingo 18h30 · Missa solene",
+    "botao": "📖 Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene",
     "fonte": "semanas/2026-12-28/EPIFANIA DO SENHOR - DOMINGO 18H30 - 3 JANEIRO 2027.docx",
     "missas": [
       {
