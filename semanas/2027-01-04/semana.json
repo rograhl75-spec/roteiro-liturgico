@@ -566,6 +566,7 @@
    "tipo": "roteiro",
    "titulo": "Roteiro — Batismo do Senhor — 9 e 10/01/2027",
    "fonte": "semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
+   "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
    "cabecalho": "● BATISMO DO SENHOR – FESTA – 9 E 10 JANEIRO 2027 – ANO B – COR BRANCA",
    "secoes": [
     {
@@ -1163,8 +1164,7 @@
      ]
     }
    ],
-   "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
-   "pdfHash": "8ef8dea900b1c07b"
+   "pdfHash": "ec6e411a16b8799a"
   },
   "preces_17": {
    "tipo": "preces",

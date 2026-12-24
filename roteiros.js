@@ -643,7 +643,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "5c315b712116c2fd"
+    "pdfHash": "855ba3103d72676d"
   },
   "preces_15": {
     "tipo": "preces",
@@ -938,7 +938,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "b3ff33e66fae1e12"
+    "pdfHash": "8707c6730c2d1eef"
   },
   "roteiro_16_deum": {
     "tipo": "roteiro",
@@ -1532,7 +1532,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "4bf984f9476a67ca"
+    "pdfHash": "3ee121b1adf335d6"
   },
   "preces_16": {
     "tipo": "preces",
@@ -1801,7 +1801,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "8746a93c1d4a6904"
+    "pdfHash": "c208f1f4829bc1cf"
   },
   "roteiro_16_palavra": {
     "tipo": "roteiro",
@@ -1815,6 +1815,7 @@ window.roteirosData = {
         "local": "Capela São Domingos Sávio"
       }
     ],
+    "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.pdf",
     "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – CELEBRAÇÃO DA PALAVRA COM A DISTRIBUIÇÃO DA EUCARISTIA – SÁBADO, 2 DE JANEIRO DE 2027 – COR BRANCA Roteiro próprio: sábado 19h00 – Capela São Domingos Sávio – preside o diácono",
     "secoes": [
       {
@@ -1947,13 +1948,13 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.pdf",
-    "pdfHash": "344c75ea1c6f11c4"
+    "pdfHash": "a95f253639f9eede"
   },
   "roteiro_17": {
     "tipo": "roteiro",
     "titulo": "Roteiro — Batismo do Senhor — 9 e 10/01/2027",
     "fonte": "semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
+    "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
     "cabecalho": "● BATISMO DO SENHOR – FESTA – 9 E 10 JANEIRO 2027 – ANO B – COR BRANCA",
     "secoes": [
       {
@@ -2128,8 +2129,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
-    "pdfHash": "8ef8dea900b1c07b"
+    "pdfHash": "ec6e411a16b8799a"
   },
   "preces_17": {
     "tipo": "preces",

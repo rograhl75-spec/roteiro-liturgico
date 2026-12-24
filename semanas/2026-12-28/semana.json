@@ -2617,7 +2617,7 @@
      ]
     }
    ],
-   "pdfHash": "4bf984f9476a67ca"
+   "pdfHash": "3ee121b1adf335d6"
   },
   "preces_16": {
    "tipo": "preces",
@@ -3426,7 +3426,7 @@
      ]
     }
    ],
-   "pdfHash": "8746a93c1d4a6904"
+   "pdfHash": "c208f1f4829bc1cf"
   },
   "roteiro_16_palavra": {
    "tipo": "roteiro",
@@ -3440,6 +3440,7 @@
      "local": "Capela São Domingos Sávio"
     }
    ],
+   "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.pdf",
    "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – CELEBRAÇÃO DA PALAVRA COM A DISTRIBUIÇÃO DA EUCARISTIA – SÁBADO, 2 DE JANEIRO DE 2027 – COR BRANCA Roteiro próprio: sábado 19h00 – Capela São Domingos Sávio – preside o diácono",
    "secoes": [
     {
@@ -3869,8 +3870,7 @@
      ]
     }
    ],
-   "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.pdf",
-   "pdfHash": "344c75ea1c6f11c4"
+   "pdfHash": "a95f253639f9eede"
   }
  }
 }
