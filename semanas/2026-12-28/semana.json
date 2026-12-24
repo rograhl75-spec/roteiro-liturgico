@@ -754,12 +754,15 @@
    "botao": "📖 Roteiro — 31/12 – Te Deum",
    "fonte": "semanas/2026-12-28/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.docx",
    "pdf": "semanas/2026-12-28/pdf/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.pdf",
-   "pdfHash": "df3957955d67c02a",
    "cabecalho": "● MISSA – QUINTA-FEIRA, 31 DE DEZEMBRO DE 2026 – 7º DIA NA OITAVA DO NATAL – COR BRANCA",
    "secoes": [
     {
      "titulo": "Orientações",
      "linhas": [
+      [
+       "Orientação",
+       "7º dia na Oitava do Natal (quinta-feira, 31/12, 19h00 – Igreja Matriz): Glória; não se diz o Creio. Oração Eucarística II. Prefácio do Natal (págs. 455-457). Antes da bênção final, canta-se o Te Deum em ação de graças pelo ano que termina. Missa sem transmissão (regra 15)."
+      ],
       [
        "Orientação",
        "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."
@@ -1267,7 +1270,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "pdfHash": "aad4cba8e1f3d323"
   },
   "roteiro_16_mae_deus": {
    "tipo": "roteiro",
@@ -1286,7 +1290,7 @@
       ],
       [
        "Orientação",
-       "manter aberta a Igreja Velha para acolher a comunidade e prever os demais recursos (acolhida, liturgia, MESC); ornamentar com a imagem de Santa Maria, Mãe de Deus; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados para a incensação."
+       "Manter aberta a Igreja Velha para acolher a comunidade e prever os demais recursos (acolhida, liturgia, MESC); ornamentar com a imagem de Santa Maria, Mãe de Deus; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados para a incensação."
       ],
       [
        "Orientação",
@@ -1888,7 +1892,7 @@
      ]
     }
    ],
-   "pdfHash": "58662d78f206be61"
+   "pdfHash": "ad91ac7642492375"
   },
   "preces_16_deum": {
    "tipo": "preces",
@@ -2044,7 +2048,7 @@
      "linhas": [
       [
        "Orientação",
-       "procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."
+       "Epifania do Senhor (Solenidade) – demais Missas: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio da Epifania do Senhor (pág. 458). Procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."
       ],
       [
        "Orientação",
@@ -2610,7 +2614,7 @@
      ]
     }
    ],
-   "pdfHash": "21740c15acb05e55"
+   "pdfHash": "50018680dab9b3e8"
   },
   "preces_16": {
    "tipo": "preces",
@@ -2821,11 +2825,11 @@
      "linhas": [
       [
        "Orientação",
-       "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados."
+       "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados. Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio da Epifania do Senhor (pág. 458)."
       ],
       [
        "Orientação",
-       "procissão de entrada com turíbulo, cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados por causa da incensação. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."
+       "Procissão de entrada com turíbulo, cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados por causa da incensação. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."
       ],
       [
        "Orientação",
@@ -3419,7 +3423,7 @@
      ]
     }
    ],
-   "pdfHash": "8516244e6028f517"
+   "pdfHash": "8746a93c1d4a6904"
   }
  }
 }
