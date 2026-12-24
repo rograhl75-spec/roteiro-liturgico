@@ -1218,6 +1218,401 @@ window.semanasData = [
    "semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
    "semanas/2027-01-04/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.docx"
   ]
+ },
+ {
+  "legacyWeek": 18,
+  "id": "2027-01-11",
+  "periodo": "11 a 17 de janeiro",
+  "shortTitle": "11 a 17 de janeiro — 2º Domingo do Tempo Comum",
+  "fullTitle": "Semana de 11 a 17 de janeiro de 2027 — 2º Domingo do Tempo Comum",
+  "roteiroLabel": "📖 Roteiro — 2º Domingo do Tempo Comum",
+  "precesLabel": "🙏 Preces — 2º Domingo do Tempo Comum",
+  "roteiroExtras": [],
+  "precesExtras": [],
+  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Dias de semana: féria da 1ª Semana do Tempo Comum, Ano Ímpar (I), com a OE V (memória facultativa de Santo Hilário, 13/1, não celebrada — regra da paróquia).",
+  "dias": [
+   {
+    "data": "2027-01-11",
+    "titulo": "Segunda-feira, 11 de Janeiro de 2027",
+    "dia": "Segunda",
+    "cor": "verde",
+    "grau": "Féria",
+    "celebracao": "Segunda-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+    "selecaoTitulo": "Segunda-feira — 11/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Laurindo"
+     ],
+     [
+      "14h00–17h30",
+      "Secretaria",
+      "Pe. Laurindo",
+      "confissao",
+      "Confissões e Direção Espiritual"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "Hb 1,1-6",
+      "s19_seg_l1",
+      "II / 393"
+     ],
+     [
+      "Salmo",
+      "Sl 96(97),1.2b.6.7c.9 (R. cf. 7c)",
+      "s19_seg_sal",
+      ""
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "Mc 1,15",
+      "s19_seg_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mc 1,14-20",
+      "s19_seg_ev",
+      "II / 396"
+     ]
+    ],
+    "missal": {
+     "coleta": "383",
+     "oferendas": "383",
+     "comunhao": "383",
+     "prefacio": "564 (próprio da OE V)",
+     "eucaristica": "565 (OE V)"
+    }
+   },
+   {
+    "data": "2027-01-12",
+    "titulo": "Terça-feira, 12 de Janeiro de 2027",
+    "dia": "Terça",
+    "cor": "verde",
+    "grau": "Féria",
+    "celebracao": "Terça-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+    "selecaoTitulo": "Terça-feira — 12/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Afonso"
+     ],
+     [
+      "14h30–17h30",
+      "Secretaria",
+      "Pe. Afonso",
+      "confissao",
+      "Direção Espiritual — Padre de Schoenstatt"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "Hb 2,5-12",
+      "s19_ter_l1",
+      "II / 396"
+     ],
+     [
+      "Salmo",
+      "Sl 8,2a.5.6-7.8-9 (R. cf. 7)",
+      "s19_ter_sal",
+      "II / 397"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "cf. 1Ts 2,13",
+      "s19_ter_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mc 1,21b-28",
+      "s19_ter_ev",
+      "II / 400"
+     ]
+    ],
+    "missal": {
+     "coleta": "383",
+     "oferendas": "383",
+     "comunhao": "383",
+     "prefacio": "564 (próprio da OE V)",
+     "eucaristica": "565 (OE V)"
+    }
+   },
+   {
+    "data": "2027-01-13",
+    "titulo": "Quarta-feira, 13 de Janeiro de 2027",
+    "dia": "Quarta",
+    "cor": "verde",
+    "grau": "Féria",
+    "celebracao": "Quarta-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+    "selecaoTitulo": "Quarta-feira — 13/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "Hb 2,14-18",
+      "s19_qua_l1",
+      "II / 401"
+     ],
+     [
+      "Salmo",
+      "Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a)",
+      "s19_qua_sal",
+      "II / 401"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "Jo 10,27",
+      "s19_qua_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mc 1,29-39",
+      "s19_qua_ev",
+      "II / 404"
+     ]
+    ],
+    "missal": {
+     "coleta": "383",
+     "oferendas": "383",
+     "comunhao": "383",
+     "prefacio": "564 (próprio da OE V)",
+     "eucaristica": "565 (OE V)"
+    }
+   },
+   {
+    "data": "2027-01-14",
+    "titulo": "Quinta-feira, 14 de Janeiro de 2027",
+    "dia": "Quinta",
+    "cor": "verde",
+    "grau": "Féria",
+    "celebracao": "Quinta-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+    "selecaoTitulo": "Quinta-feira — 14/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Laurindo"
+     ],
+     [
+      "14h00–17h30",
+      "Secretaria",
+      "Pe. Laurindo",
+      "confissao",
+      "Atendimentos (com agendamento)"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "Hb 3,7-14",
+      "s19_qui_l1",
+      "II / 405"
+     ],
+     [
+      "Salmo",
+      "Sl 94(95),6-7.8-9.10-11 (R. 8)",
+      "s19_qui_sal",
+      "II / 405"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "cf. Mt 4,23",
+      "s19_qui_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mc 1,40-45",
+      "s19_qui_ev",
+      "II / 408"
+     ]
+    ],
+    "missal": {
+     "coleta": "383",
+     "oferendas": "383",
+     "comunhao": "383",
+     "prefacio": "564 (próprio da OE V)",
+     "eucaristica": "565 (OE V)"
+    }
+   },
+   {
+    "data": "2027-01-15",
+    "titulo": "Sexta-feira, 15 de Janeiro de 2027",
+    "dia": "Sexta",
+    "cor": "verde",
+    "grau": "Féria",
+    "celebracao": "Sexta-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+    "selecaoTitulo": "Sexta-feira — 15/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ],
+     [
+      "20h00",
+      "Igreja Matriz",
+      "Diác. Pedrinho",
+      "casamento",
+      "Matrimônio — Hélio e Cintia"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "Hb 4,1-5.11",
+      "s19_sex_l1",
+      "II / 409"
+     ],
+     [
+      "Salmo",
+      "Sl 77(78),3.4bc.6c-7.8 (R. cf. 7c)",
+      "s19_sex_sal",
+      "II / 409"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "Lc 7,16",
+      "s19_sex_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mc 2,1-12",
+      "s19_sex_ev",
+      "II / 412"
+     ]
+    ],
+    "missal": {
+     "coleta": "383",
+     "oferendas": "383",
+     "comunhao": "383",
+     "prefacio": "564 (próprio da OE V)",
+     "eucaristica": "565 (OE V)"
+    }
+   }
+  ],
+  "fimDeSemana": {
+   "titulo": "Fim de semana: 16 e 17 de Janeiro de 2027",
+   "dia": "Sábado",
+   "cor": "verde",
+   "grau": "Domingo",
+   "celebracao": "2º Domingo do Tempo Comum, Ano B — sábado vespertino e domingo",
+   "selecaoTitulo": "Fim de semana — 16 e 17/01 — 2º Domingo do Tempo Comum",
+   "dias": [
+    {
+     "data": "2027-01-16",
+     "dia": "Sábado",
+     "escala": [
+      [
+       "18h30",
+       "Igreja Matriz",
+       "Pe. Heriberto"
+      ],
+      [
+       "19h00",
+       "Capela São Domingos Sávio",
+       "Pe. Afonso"
+      ],
+      [
+       "11h00",
+       "Capela de Pedra",
+       "Diác. Pedrinho",
+       "casamento",
+       "Matrimônio — Pedro e Larissa"
+      ],
+      [
+       "20h00",
+       "Igreja Matriz",
+       "Diác. Pedrinho",
+       "casamento",
+       "Matrimônio — João e Amanda"
+      ]
+     ]
+    },
+    {
+     "data": "2027-01-17",
+     "dia": "Domingo",
+     "escala": [
+      [
+       "09h00",
+       "Igreja Matriz",
+       "Pe. Heriberto"
+      ],
+      [
+       "11h00",
+       "Igreja Matriz",
+       "Pe. Heriberto"
+      ],
+      [
+       "18h30",
+       "Igreja Matriz",
+       "Pe. Heriberto"
+      ]
+     ]
+    }
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "1Sm 3,3b-10.19",
+     "s19_dom_l1",
+     "I / 567"
+    ],
+    [
+     "Salmo",
+     "Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)",
+     "s19_dom_sal",
+     "I / 568"
+    ],
+    [
+     "2ª Leitura",
+     "1Cor 6,13c-15a.17-20",
+     "s19_dom_l2",
+     "I / 568"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "Jo 1,41.17b",
+     "s19_dom_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Jo 1,35-42",
+     "s19_dom_ev",
+     "I / 569"
+    ]
+   ],
+   "missal": {
+    "coleta": "384",
+    "oferendas": "384",
+    "comunhao": "384",
+    "eucaristica": "537 (OE II)",
+    "gloria": "Cantado (pág. 442)",
+    "creio": "Rezado (página omitida)",
+    "prefacio": "474 (Domingos do Tempo Comum I)"
+   },
+   "antifonas": "antifonas_19"
+  },
+  "documentos": [
+   "semanas/2027-01-11/Leituras 11 a 17 janeiro 2027.docx",
+   "semanas/2027-01-11/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.docx",
+   "semanas/2027-01-11/PRECES - 2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027.docx"
+  ]
  }
 ];
 window.sacramentosData = [

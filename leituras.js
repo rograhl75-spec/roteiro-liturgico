@@ -2261,6 +2261,466 @@ E logo, ao sair da água, viu o céu se abrindo, e o Espírito, como pomba, desc
 11
 E do céu veio uma voz: “Tu és o meu Filho amado, em ti ponho meu bem-querer”.
 Palavra da Salvação.`
+    },
+    /* SEMANA DE 11 A 17 DE JANEIRO */
+    's19_seg_l1': {
+        title: "1ª Leitura — Hb 1,1-6 (Lecionário II, pág. 393)",
+        day: "Segunda-feira (11/01)",
+        momento: "1ª Leitura",
+        referencia: "Hb 1,1-6",
+        text: `PRIMEIRA LEITURA
+Início da Carta aos Hebreus 1,1-6
+1
+Muitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas;
+2
+nestes dias, que são os últimos, ele nos falou por meio do Filho, a quem ele constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo.
+3
+Este é o esplendor da glória do Pai, a expressão do seu ser. Ele sustenta o universo com o poder de sua palavra. Tendo feito a purificação dos pecados, ele sentou-se à direita da majestade divina, nas alturas.
+4
+Ele foi colocado tanto acima dos anjos quanto o nome que ele herdou supera o nome deles.
+5
+De fato, a qual dos anjos Deus disse alguma vez: “Tu és o meu Filho, eu hoje te gerei”? Ou ainda: “Eu serei para ele um Pai e ele será para mim um filho”?
+6
+Mas, quando faz entrar o Primogênito no mundo, Deus diz: “Todos os anjos devem adorá-lo!”
+Palavra do Senhor.`
+    },
+    's19_seg_sal': {
+        title: "Salmo Responsorial — Sl 96(97),1.2b.6.7c.9 (R. cf. 7c)",
+        day: "Segunda-feira (11/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 96(97),1.2b.6.7c.9 (R. cf. 7c)",
+        text: `Salmo responsorial
+Sl 96(97),1.2b.6.7c.9 (R. cf. 7c)
+R. Adorai o Senhor Deus, vós anjos todos!
+Deus é Rei! Exulte a terra de alegria, e as ilhas numerosas rejubilem! Treva e nuvem o rodeiam no seu trono, que se apoia na justiça e no direito. R.
+E assim proclama o céu sua justiça, todos os povos podem ver a sua glória. Aos pés de Deus vêm se prostrar todos os deuses! R.
+Porque vós sois o Altíssimo, Senhor, muito acima do universo que criastes, e de muito superais todos os deuses. R.`
+    },
+    's19_seg_acl': {
+        title: "Aclamação ao Evangelho — Mc 1,15",
+        day: "Segunda-feira (11/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "Mc 1,15",
+        text: `Aclamação ao Evangelho
+Mc 1,15
+R. Aleluia, Aleluia, Aleluia.
+V. O Reino do céu está perto! Convertei-vos, irmãos, e crede no Evangelho!`
+    },
+    's19_seg_ev': {
+        title: "Evangelho — Mc 1,14-20 (Lecionário II, pág. 396)",
+        day: "Segunda-feira (11/01)",
+        momento: "Evangelho",
+        referencia: "Mc 1,14-20",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 1,14-20
+Depois que João Batista foi preso, Jesus foi para a Galileia, pregando o Evangelho de Deus e dizendo:
+15
+“O tempo já se completou e o Reino de Deus está próximo. Convertei-vos e crede no Evangelho!”
+16
+E, passando à beira do mar da Galileia, Jesus viu Simão e André, seu irmão, que lançavam a rede ao mar, pois eram pescadores.
+17
+Jesus lhes disse: “Segui-me e eu farei de vós pescadores de homens”.
+18
+E eles, deixando imediatamente as redes, seguiram a Jesus.
+19
+Caminhando mais um pouco, viu também Tiago e João, filhos de Zebedeu. Estavam na barca, consertando as redes;
+20
+e logo os chamou. Eles deixaram seu pai Zebedeu na barca com os empregados, e partiram, seguindo Jesus.
+Palavra da Salvação.`
+    },
+    's19_ter_l1': {
+        title: "1ª Leitura — Hb 2,5-12 (Lecionário II, pág. 396)",
+        day: "Terça-feira (12/01)",
+        momento: "1ª Leitura",
+        referencia: "Hb 2,5-12",
+        text: `PRIMEIRA LEITURA
+Leitura da Carta aos Hebreus 2,5-12
+5
+Não foi aos anjos que Deus submeteu o mundo futuro, do qual estamos falando.
+6
+A este respeito, porém, houve quem afirmasse: “O que é o homem, para dele te lembrares, ou o filho do homem, para com ele te ocupares?
+7
+Tu o fizeste um pouco menor que os anjos, de glória e honra o coroaste,
+8
+e todas as coisas puseste debaixo de seus pés”. Se Deus lhe submeteu todas as coisas, nada deixou que não lhe fosse submisso. Atualmente, porém, ainda não vemos que tudo lhe esteja submisso.
+9
+Jesus, a quem Deus fez pouco menor do que os anjos, nós o vemos coroado de glória e honra, por ter sofrido a morte. Sim, pela graça de Deus em favor de todos, ele provou a morte.
+10
+Convinha de fato que aquele, por quem e para quem todas as coisas existem, e que desejou conduzir muitos filhos à glória, levasse o iniciador da salvação deles à consumação, por meio de sofrimentos.
+11
+Pois tanto Jesus, o Santificador, quanto os santificados, são descendentes do mesmo ancestral; por esta razão, ele não se envergonha de os chamar irmãos,
+12
+dizendo: “Anunciarei o teu nome a meus irmãos; e no meio da assembleia te louvarei”.
+Palavra do Senhor.`
+    },
+    's19_ter_sal': {
+        title: "Salmo Responsorial — Sl 8,2a.5.6-7.8-9 (R. cf. 7) (Lecionário II, pág. 397)",
+        day: "Terça-feira (12/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 8,2a.5.6-7.8-9 (R. cf. 7)",
+        text: `Salmo responsorial
+Sl 8,2a.5.6-7.8-9 (R. cf. 7)
+R. Destes domínio ao vosso Filho sobre tudo o que criastes.
+Ó Senhor, nosso Deus, como é grande vosso nome por todo o universo! Perguntamos: “Senhor, que é o homem, para dele assim vos lembrardes e o tratardes com tanto carinho?” R.
+Pouco abaixo de Deus o fizestes, coroando-o de glória e esplendor; vós lhe destes poder sobre tudo, vossas obras aos pés lhe pusestes: R.
+as ovelhas, os bois, os rebanhos, todo o gado e as feras da mata; passarinhos e peixes dos mares, todo ser que se move nas águas. R.`
+    },
+    's19_ter_acl': {
+        title: "Aclamação ao Evangelho — cf. 1Ts 2,13",
+        day: "Terça-feira (12/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "cf. 1Ts 2,13",
+        text: `Aclamação ao Evangelho
+cf. 1Ts 2,13
+R. Aleluia, Aleluia, Aleluia.
+V. Recebei a palavra de Deus, não como palavra humana, mas como palavra de Deus, o que ela é em verdade!`
+    },
+    's19_ter_ev': {
+        title: "Evangelho — Mc 1,21b-28 (Lecionário II, pág. 400)",
+        day: "Terça-feira (12/01)",
+        momento: "Evangelho",
+        referencia: "Mc 1,21b-28",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 1,21b-28
+21b
+Estando com seus discípulos em Cafarnaum, Jesus, num dia de sábado, entrou na sinagoga e começou a ensinar.
+22
+Todos ficavam admirados com o seu ensinamento, pois ensinava como quem tem autoridade, não como os mestres da Lei.
+23
+Estava então na sinagoga um homem possuído por um espírito mau. Ele gritou:
+24
+“Que queres de nós, Jesus Nazareno? Vieste para nos destruir? Eu sei quem tu és: tu és o Santo de Deus”.
+25
+Jesus o intimou: “Cala-te e sai dele”!
+26
+Então o espírito mau sacudiu o homem com violência, deu um grande grito e saiu.
+27
+E todos ficaram muito espantados e perguntavam uns aos outros: “O que é isto? Um ensinamento novo dado com autoridade: Ele manda até nos espíritos maus, e eles obedecem!”
+28
+E a fama de Jesus logo se espalhou por toda parte, em toda a região da Galileia.
+Palavra da Salvação.`
+    },
+    's19_qua_l1': {
+        title: "1ª Leitura — Hb 2,14-18 (Lecionário II, pág. 401)",
+        day: "Quarta-feira (13/01)",
+        momento: "1ª Leitura",
+        referencia: "Hb 2,14-18",
+        text: `PRIMEIRA LEITURA
+Leitura da Carta aos Hebreus 2,14-18
+14
+Visto que os filhos têm em comum a carne e o sangue, também Jesus participou da mesma condição, para assim destruir, com a sua morte, aquele que tinha o poder da morte, isto é, o diabo,
+15
+e libertar os que, por medo da morte, estavam a vida toda sujeitos à escravidão.
+16
+Pois, afinal, não veio ocupar-se com os anjos, mas com a descendência de Abraão.
+17
+Por isso devia fazer-se em tudo semelhante aos irmãos, para se tornar um sumo-sacerdote misericordioso e digno de confiança nas coisas referentes a Deus, a fim de expiar os pecados do povo.
+18
+Pois, tendo ele próprio sofrido ao ser tentado, é capaz de socorrer os que agora sofrem a tentação.
+Palavra do Senhor.`
+    },
+    's19_qua_sal': {
+        title: "Salmo Responsorial — Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a) (Lecionário II, pág. 401)",
+        day: "Quarta-feira (13/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a)",
+        text: `Salmo responsorial
+Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a)
+R. O Senhor se lembra sempre da Aliança.
+Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos! Cantai, entoai salmos para ele, publicai todas as suas maravilhas! R.
+Gloriai-vos em seu nome que é santo, exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face! R.
+Descendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra. R.
+Ele sempre se recorda da Aliança, promulgada a incontáveis gerações; da Aliança que ele fez com Abraão, e do seu santo juramento a Isaac. R.`
+    },
+    's19_qua_acl': {
+        title: "Aclamação ao Evangelho — Jo 10,27",
+        day: "Quarta-feira (13/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "Jo 10,27",
+        text: `Aclamação ao Evangelho
+Jo 10,27
+R. Aleluia, Aleluia, Aleluia.
+V. As minhas ovelhas escutam a minha voz, minha voz estão elas a escutar; eu conheço, então, minhas ovelhas, que me seguem comigo a caminhar!`
+    },
+    's19_qua_ev': {
+        title: "Evangelho — Mc 1,29-39 (Lecionário II, pág. 404)",
+        day: "Quarta-feira (13/01)",
+        momento: "Evangelho",
+        referencia: "Mc 1,29-39",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 1,29-39
+Naquele tempo,
+29
+Jesus saiu da sinagoga e foi, com Tiago e João, para a casa de Simão e André.
+30
+A sogra de Simão estava de cama, com febre, e eles logo contaram a Jesus.
+31
+E ele se aproximou, segurou sua mão e ajudou-a a levantar-se. Então, a febre desapareceu; e ela começou a servi-los.
+32
+À tarde, depois do pôr do sol, levaram a Jesus todos os doentes e os possuídos pelo demônio.
+33
+A cidade inteira se reuniu em frente da casa.
+34
+Jesus curou muitas pessoas de diversas doenças e expulsou muitos demônios. E não deixava que os demônios falassem, pois sabiam quem ele era.
+35
+De madrugada, quando ainda estava escuro, Jesus se levantou e foi rezar num lugar deserto.
+36
+Simão e seus companheiros foram à procura de Jesus.
+37
+Quando o encontraram, disseram: “Todos estão te procurando”.
+38
+Jesus respondeu: “Vamos a outros lugares, às aldeias da redondeza! Devo pregar também ali, pois foi para isso que eu vim”.
+39
+E andava por toda a Galileia, pregando em suas sinagogas e expulsando os demônios.
+Palavra da Salvação.`
+    },
+    's19_qui_l1': {
+        title: "1ª Leitura — Hb 3,7-14 (Lecionário II, pág. 405)",
+        day: "Quinta-feira (14/01)",
+        momento: "1ª Leitura",
+        referencia: "Hb 3,7-14",
+        text: `PRIMEIRA LEITURA
+Leitura da Carta aos Hebreus 3,7-14
+Irmãos,
+7
+escutai o que declara o Espírito Santo: “Hoje, se ouvirdes a sua voz,
+8
+não endureçais os vossos corações, como aconteceu na provocação, no dia da tentação, no deserto,
+9
+onde vossos pais me tentaram, colocando-me à prova,
+10
+embora vissem as minhas obras, durante quarenta anos. Por isso me irritei com essa geração e afirmei: sempre se enganam no coração e desconhecem os meus caminhos.
+11
+Assim jurei em minha ira: não entrarão no meu repouso”.
+12
+Cuidai, irmãos, que não se ache em algum de vós um coração transviado pela incredulidade, levando-o a afastar-se do Deus vivo.
+13
+Antes, animai-vos uns aos outros, dia após dia, enquanto ainda se disser “hoje”, para que nenhum de vós se endureça pela sedução do pecado
+14
+pois tornamo-nos companheiros de Cristo, contanto que mantenhamos firme até ao fim a nossa confiança inicial.
+Palavra do Senhor.`
+    },
+    's19_qui_sal': {
+        title: "Salmo Responsorial — Sl 94(95),6-7.8-9.10-11 (R. 8) (Lecionário II, pág. 405)",
+        day: "Quinta-feira (14/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 94(95),6-7.8-9.10-11 (R. 8)",
+        text: `Salmo responsorial
+Sl 94(95),6-7.8-9.10-11 (R. 8)
+R. Oxalá ouvísseis hoje a sua voz: não fecheis os vossos corações.
+Vinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão. R.
+Oxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”. R.
+Quarenta anos desgostou-me aquela raça e eu disse: “Eis um povo transviado, seu coração não conheceu os meus caminhos!” E por isso lhes jurei na minha ira: “Não entrarão no meu repouso prometido!” R.`
+    },
+    's19_qui_acl': {
+        title: "Aclamação ao Evangelho — cf. Mt 4,23",
+        day: "Quinta-feira (14/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "cf. Mt 4,23",
+        text: `Aclamação ao Evangelho
+cf. Mt 4,23
+R. Aleluia, Aleluia, Aleluia.
+V. Jesus Cristo pregava o Evangelho, a boa notícia do Reino e curava seu povo doente de todos os males, sua gente!`
+    },
+    's19_qui_ev': {
+        title: "Evangelho — Mc 1,40-45 (Lecionário II, pág. 408)",
+        day: "Quinta-feira (14/01)",
+        momento: "Evangelho",
+        referencia: "Mc 1,40-45",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 1,40-45
+Naquele tempo,
+40
+um leproso chegou perto de Jesus, e de joelhos pediu: “Se queres, tens o poder de curar-me”.
+41
+Jesus, cheio de compaixão, estendeu a mão, tocou nele, e disse: “Eu quero: fica curado!”
+42
+No mesmo instante a lepra desapareceu e ele ficou curado.
+43
+Então Jesus o mandou logo embora,
+44
+falando com firmeza: “Não contes nada disso a ninguém! Vai, mostra-te ao sacerdote e oferece, pela tua purificação, o que Moisés ordenou, como prova para eles!”
+45
+Ele foi e começou a contar e a divulgar muito o fato. Por isso Jesus não podia mais entrar publicamente numa cidade: ficava fora, em lugares desertos. E de toda parte vinham procurá-lo.
+Palavra da Salvação.`
+    },
+    's19_sex_l1': {
+        title: "1ª Leitura — Hb 4,1-5.11 (Lecionário II, pág. 409)",
+        day: "Sexta-feira (15/01)",
+        momento: "1ª Leitura",
+        referencia: "Hb 4,1-5.11",
+        text: `PRIMEIRA LEITURA
+Leitura da Carta aos Hebreus 4,1-5.11
+Irmãos,
+1
+tenhamos cuidado, enquanto nos é oferecida a oportunidade de entrar no repouso de Deus, não aconteça que alguém de vós fique para trás.
+2
+Também nós, como eles, recebemos uma boa-nova. Mas a proclamação da palavra de nada lhes adiantou, por não ter sido acompanhada da fé naqueles que a tinham ouvido,
+3
+enquanto nós, que acreditamos, entramos no seu repouso. É assim como ele falou: “Por isso jurei na minha ira: jamais entrarão no meu repouso”. Isso, não obstante as obras de Deus estarem terminadas desde a criação do mundo.
+4
+Pois, em certos lugares, assim falou do sétimo dia: “E Deus repousou no sétimo dia de todas as suas obras”,
+5
+e ainda novamente: “Não entrarão no meu repouso”.
+11
+Esforcemo-nos, portanto, por entrar neste repouso, para que ninguém repita o acima referido exemplo de desobediência.
+Palavra do Senhor.`
+    },
+    's19_sex_sal': {
+        title: "Salmo Responsorial — Sl 77(78),3.4bc.6c-7.8 (R. cf. 7c) (Lecionário II, pág. 409)",
+        day: "Sexta-feira (15/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 77(78),3.4bc.6c-7.8 (R. cf. 7c)",
+        text: `Salmo responsorial
+Sl 77(78),3.4bc.6c-7.8 (R. cf. 7c)
+R. Não vos esqueçais das obras do Senhor!
+Tudo aquilo que ouvimos e aprendemos, e transmitiram para nós os nossos pais, à nova geração nós contaremos: As grandezas do Senhor e seu poder. R.
+Levantem-se e as contem a seus filhos, para que ponham no Senhor sua esperança; das obras do Senhor não se esqueçam, e observem fielmente os seus preceitos. R.
+Nem se tornem, a exemplo de seus pais, rebelde e obstinada geração, uma raça de inconstante coração, infiel ao Senhor Deus, em seu espírito. R.`
+    },
+    's19_sex_acl': {
+        title: "Aclamação ao Evangelho — Lc 7,16",
+        day: "Sexta-feira (15/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "Lc 7,16",
+        text: `Aclamação ao Evangelho
+Lc 7,16
+R. Aleluia, Aleluia, Aleluia.
+V. Um grande profeta surgiu, surgiu e entre nós se mostrou; é Deus que seu povo visita, seu povo, meu Deus visitou!`
+    },
+    's19_sex_ev': {
+        title: "Evangelho — Mc 2,1-12 (Lecionário II, pág. 412)",
+        day: "Sexta-feira (15/01)",
+        momento: "Evangelho",
+        referencia: "Mc 2,1-12",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 2,1-12
+1
+Alguns dias depois, Jesus entrou de novo em Cafarnaum. Logo se espalhou a notícia de que ele estava em casa.
+2
+E reuniram-se ali tantas pessoas, que já não havia lugar, nem mesmo diante da porta. E Jesus anunciava-lhes a Palavra.
+3
+Trouxeram-lhe, então, um paralítico, carregado por quatro homens.
+4
+Mas não conseguindo chegar até Jesus, por causa da multidão, abriram então o teto, bem em cima do lugar onde ele se encontrava. Por essa abertura desceram a cama em que o paralítico estava deitado.
+5
+Quando viu a fé daqueles homens, Jesus disse ao paralítico: “Filho, os teus pecados estão perdoados”.
+6
+Ora, alguns mestres da Lei, que estavam ali sentados, refletiam em seus corações:
+7
+“Como este homem pode falar assim? Ele está blasfemando: ninguém pode perdoar pecados, a não ser Deus”.
+8
+Jesus percebeu logo o que eles estavam pensando no seu íntimo, e disse: “Por que pensais assim em vossos corações?
+9
+O que é mais fácil: dizer ao paralítico: ‘Os teus pecados estão perdoados’, ou dizer: ‘Levanta-te, pega a tua cama e anda’?
+10
+Pois bem, para que saibais que o Filho do Homem tem, na terra, poder de perdoar pecados, – disse ele ao paralítico: –
+11
+eu te ordeno: levanta-te, pega tua cama, e vai para tua casa!”
+12
+O paralítico então se levantou e, carregando a sua cama, saiu diante de todos. E ficaram todos admirados e louvavam a Deus, dizendo: “Nunca vimos uma coisa assim”.
+Palavra da Salvação.`
+    },
+    's19_dom_l1': {
+        title: "1ª Leitura — 1Sm 3,3b-10.19 (Lecionário I, pág. 567)",
+        day: "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+        momento: "1ª Leitura",
+        referencia: "1Sm 3,3b-10.19",
+        text: `PRIMEIRA LEITURA
+Leitura do Primeiro Livro de Samuel 3,3b-10.19
+Naqueles dias,
+3b
+Samuel estava dormindo no templo do Senhor, onde se encontrava a arca de Deus.
+4
+Então o Senhor chamou: “Samuel, Samuel!” Ele respondeu: “Estou aqui”.
+5
+E correu para junto de Eli e disse: “Tu me chamaste, aqui estou”. Eli respondeu: “Eu não te chamei. Volta a dormir!” E ele foi deitar-se.
+6
+O Senhor chamou de novo: “Samuel, Samuel!” E Samuel levantou-se, foi ter com Eli e disse: “Tu me chamaste, aqui estou”. Ele respondeu: “Não te chamei, meu filho. Volta a dormir!”
+7
+Samuel ainda não conhecia o Senhor, pois, até então, a palavra do Senhor não se lhe tinha manifestado.
+8
+O Senhor chamou pela terceira vez: “Samuel, Samuel!” Ele levantou-se, foi para junto de Eli e disse: “Tu me chamaste, aqui estou”. Eli compreendeu que era o Senhor que estava chamando o menino.
+9
+Então disse a Samuel: “Volta a deitar-te e, se alguém te chamar, responderás: ‘Senhor, fala, que teu servo escuta!’” E Samuel voltou ao seu lugar para dormir.
+10
+O Senhor veio, pôs-se junto dele e chamou-o como das outras vezes: “Samuel! Samuel!” E ele respondeu: “Fala, que teu servo escuta”.
+19
+Samuel crescia, e o Senhor estava com ele. E não deixava cair por terra nenhuma de suas palavras.
+Palavra do Senhor.`
+    },
+    's19_dom_sal': {
+        title: "Salmo Responsorial — Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a) (Lecionário I, pág. 568)",
+        day: "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)",
+        text: `Salmo responsorial
+Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)
+R. Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade.
+Esperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. Canto novo ele pôs em meus lábios, um poema em louvor ao Senhor. R.
+Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados. R.
+E então eu vos disse: “Eis que venho!” Sobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!” R.
+Boas-novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios R.`
+    },
+    's19_dom_l2': {
+        title: "2ª Leitura — 1Cor 6,13c-15a.17-20 (Lecionário I, pág. 568)",
+        day: "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+        momento: "2ª Leitura",
+        referencia: "1Cor 6,13c-15a.17-20",
+        text: `SEGUNDA LEITURA
+Leitura da Primeira Carta de São Paulo aos Coríntios 6,13c-15a.17-20
+Irmãos:
+13c
+O corpo não é para a imoralidade, mas para o Senhor, e o Senhor é para o corpo;
+14
+e Deus, que ressuscitou o Senhor, nos ressuscitará também a nós, pelo seu poder.
+15a
+Porventura ignorais que vossos corpos são membros de Cristo?
+17
+Quem adere ao Senhor torna-se com ele um só espírito.
+18
+Fugi da imoralidade. Em geral, qualquer pecado que uma pessoa venha a cometer fica fora do seu corpo. Mas o fornicador peca contra o seu próprio corpo.
+19
+Ou ignorais que o vosso corpo é santuário do Espírito Santo, que mora em vós e que vos é dado por Deus? E, portanto, ignorais também que vós não pertenceis a vós mesmos?
+20
+De fato, fostes comprados, e por preço muito alto. Então, glorificai a Deus com o vosso corpo.
+Palavra do Senhor.`
+    },
+    's19_dom_acl': {
+        title: "Aclamação ao Evangelho — Jo 1,41.17b",
+        day: "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+        momento: "Aclamação ao Evangelho",
+        referencia: "Jo 1,41.17b",
+        text: `Aclamação ao Evangelho
+Jo 1,41.17b
+R. Aleluia, Aleluia, Aleluia.
+V. Encontramos o Messias, Jesus Cristo, de graça e verdade ele é pleno; de sua imensa riqueza graças, sem fim, recebemos.`
+    },
+    's19_dom_ev': {
+        title: "Evangelho — Jo 1,35-42 (Lecionário I, pág. 569)",
+        day: "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+        momento: "Evangelho",
+        referencia: "Jo 1,35-42",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo João 1,35-42
+Naquele tempo,
+35
+João estava de novo com dois de seus discípulos
+36
+e, vendo Jesus passar, disse: “Eis o Cordeiro de Deus!”
+37
+Ouvindo essas palavras, os dois discípulos seguiram Jesus.
+38
+Voltando-se para eles e vendo que o estavam seguindo, Jesus perguntou: “O que estais procurando?” Eles disseram: “Rabi (que quer dizer: Mestre), onde moras?”
+39
+Jesus respondeu: “Vinde ver”. Foram pois ver onde ele morava e, nesse dia, permaneceram com ele. Era por volta das quatro da tarde.
+40
+André, irmão de Simão Pedro, era um dos dois que ouviram as palavras de João e seguiram Jesus.
+41
+Ele foi encontrar primeiro seu irmão Simão e lhe disse: “Encontramos o Messias” (que quer dizer: Cristo).
+42
+Então André conduziu Simão a Jesus. Jesus olhou bem para ele e disse: “Tu és Simão, filho de João; tu serás chamado Cefas” (que quer dizer: Pedra).
+Palavra da Salvação.`
     }
 };
 
