@@ -8,6 +8,7 @@ window.semanasData = [
   "shortTitle": "21 a 27 de dezembro — Natal do Senhor e Sagrada Família",
   "fullTitle": "Semana de 21 a 27 de dezembro de 2026 — Natal do Senhor e Sagrada Família de Jesus, Maria e José",
   "roteiroLabel": "📖 Roteiro — Sagrada Família de Jesus, Maria e José (demais Missas)",
+  "precesLabel": "🙏 Preces — Sagrada Família de Jesus, Maria e José",
   "roteiroExtras": [
    "natal_noite",
    "natal_dia",
@@ -436,6 +437,7 @@ window.semanasData = [
   "shortTitle": "28 de dezembro a 3 de janeiro — Oitava do Natal, Mãe de Deus e Epifania",
   "fullTitle": "Semana de 28 de dezembro de 2026 a 3 de janeiro de 2027 — Oitava do Natal, Santa Maria, Mãe de Deus, e Epifania do Senhor",
   "roteiroLabel": "📖 Roteiro — Epifania do Senhor (demais Missas)",
+  "precesLabel": "🙏 Preces — Epifania do Senhor",
   "roteiroExtras": [
    "deum",
    "mae_deus",
