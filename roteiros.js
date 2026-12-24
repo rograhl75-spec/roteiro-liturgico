@@ -1807,5 +1807,244 @@ window.roteirosData = {
       }
     ],
     "pdfHash": "8746a93c1d4a6904"
+  },
+  "roteiro_17": {
+    "tipo": "roteiro",
+    "titulo": "Roteiro — Batismo do Senhor — 9 e 10/01/2027",
+    "fonte": "semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
+    "cabecalho": "● BATISMO DO SENHOR – FESTA – 9 E 10 JANEIRO 2027 – ANO B – COR BRANCA",
+    "secoes": [
+      {
+        "titulo": "Orientações",
+        "linhas": [
+          ["Orientação", "Festa do Batismo do Senhor, que encerra o Tempo do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Batismo do Senhor (pág. 159). Rito da bênção e aspersão da água (Missal, Apêndice II, pág. 1224) no lugar do Ato Penitencial, recordando o nosso Batismo. Bênção Solene da Epifania do Senhor (pág. 580), própria do Tempo do Natal."],
+          ["Orientação", "Aspersão: preparar 4 caldeiras e 4 aspersórios. A Ornamentação prepara os 4 aspersórios com fita branca; os MESC preparam as 4 caldeiras, já com água antes do início da Missa, e escolhem 3 ministros (ou 2, quando houver diácono) para auxiliar o sacerdote na aspersão. Ao chegarem ao presbitério, eles pegam as caldeiras e os aspersórios na credência e os levam ao sacerdote para a bênção da água e a aspersão do povo."],
+          ["Orientação", "Procissão de entrada: cruz processional entre duas velas, diácono com o Evangeliário, coroinhas que servem o altar e sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão."],
+          ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
+          ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
+          ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
+        ]
+      },
+      {
+        "titulo": "RITOS INICIAIS",
+        "linhas": [
+          ["Orientação", "Antes do canto de entrada, o comentarista saúda a assembleia:"],
+          ["Comentarista", "Louvado seja Nosso Senhor Jesus Cristo!"],
+          ["Todos", "Para sempre seja louvado."],
+          ["Orientação", "O comentarista apresenta as intenções da Missa."],
+          ["Orientação", "Missas com transmissão (sábado e domingo, 18h30 – Igreja Matriz):"],
+          ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); por todas as intenções deixadas nos comentários das redes sociais e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
+          ["Orientação", "Demais Missas (sem transmissão):"],
+          ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
+          ["Orientação", "Monição inicial:"],
+          ["Comentarista", "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! Nesta Missa, encerramos o Tempo do Natal com a festa do Batismo do Senhor. No Jordão, Jesus é batizado e o Pai o proclama seu Filho amado. Nele recebemos a filiação adotiva: somos filhos do mesmo Pai de bondade e infinita misericórdia e, por isso, somos todos irmãos. A bênção e a aspersão da água recordarão o nosso Batismo. Com alegria, acompanhemos a procissão de entrada, cantando."],
+          ["Cantores", "Canto de Entrada"],
+          ["Orientação", "Terminado o canto de entrada, o sacerdote beija o altar e vai à cadeira."],
+          ["Sacerdote", "Em nome do Pai ✠ e do Filho e do Espírito Santo."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."],
+          ["Todos", "Bendito seja Deus que nos reuniu no amor de Cristo."],
+          ["Orientação", "RITO DA BÊNÇÃO E ASPERSÃO DA ÁGUA (Missal, Apêndice II, pág. 1224) – substitui o Ato Penitencial. O sacerdote, de pé junto à cadeira, voltado para o povo, tendo diante de si a água que vai ser abençoada, convida o povo a rezar:"],
+          ["Sacerdote", "Meus irmãos e minhas irmãs, invoquemos o Senhor nosso Deus, para que abençoe esta água que vai ser aspergida sobre nós, recordando o nosso Batismo. Que ele se digne ajudar-nos, para permanecermos fiéis ao Espírito que recebemos."],
+          ["Orientação", "Após um momento de silêncio, o sacerdote prossegue de mãos unidas:"],
+          ["Sacerdote", "Deus eterno e todo-poderoso, pela água, fonte de vida e princípio de purificação, quisestes lavar-nos do pecado e dar-nos o prêmio da vida eterna. Neste dia que vos é consagrado, nós vos pedimos que vos digneis abençoar ✠ esta água, para que ela seja sinal da vossa proteção. Renovai em nós a fonte viva da vossa graça, e libertai-nos por ela de todo mal do espírito e do corpo, para que possamos nos aproximar de vós com o coração puro e receber dignamente a vossa salvação. Por Cristo, nosso Senhor."],
+          ["Todos", "Amém."],
+          ["Orientação", "O sacerdote asperge a si mesmo, os ministros e o povo, percorrendo a igreja, auxiliado pelos MESC com as caldeiras e os aspersórios."],
+          ["Cantores", "Canto de aspersão"],
+          ["Orientação", "Retornando à cadeira e terminado o canto, o sacerdote, de pé, voltado para o povo, diz, de mãos unidas:"],
+          ["Sacerdote", "Deus todo-poderoso nos purifique dos nossos pecados e, pela celebração desta Eucaristia, nos torne dignos da mesa do seu reino."],
+          ["Todos", "Amém."],
+          ["Orientação", "Seguem-se as invocações Senhor, tende piedade de nós (Kýrie, eléison):"],
+          ["Sacerdote", "Senhor, tende piedade de nós."],
+          ["Todos", "Senhor, tende piedade de nós."],
+          ["Sacerdote", "Cristo, tende piedade de nós."],
+          ["Todos", "Cristo, tende piedade de nós."],
+          ["Sacerdote", "Senhor, tende piedade de nós."],
+          ["Todos", "Senhor, tende piedade de nós."],
+          ["Cantores e Todos", "“Glória a Deus nas alturas” ."],
+          ["Sacerdote", "Oremos."],
+          ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
+          ["Sacerdote", "Oração da Coleta (pág. 158)"],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "LITURGIA DA PALAVRA",
+        "linhas": [
+          ["Leitor", "Is 42,1-4.6-7"],
+          ["Leitor", "Palavra do Senhor."],
+          ["Todos", "Graças a Deus."],
+          ["Orientação", "Breve silêncio para meditar a Palavra (IGMR 56)."],
+          ["Salmista", "Salmo Responsorial Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)"],
+          ["Leitor", "At 10,34-38"],
+          ["Leitor", "Palavra do Senhor."],
+          ["Todos", "Graças a Deus."],
+          ["Cantores e Todos", "Aclamação ao Evangelho ."],
+          ["Diácono / Sacerdote", "O Senhor esteja convosco."],
+          ["Todos", "Ele está no meio de nós."],
+          ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Marcos."],
+          ["Todos", "Glória a vós, Senhor."],
+          ["Diácono / Sacerdote", "Mc 1,7-11"],
+          ["Diácono / Sacerdote", "Palavra da Salvação."],
+          ["Todos", "Glória a vós, Senhor."],
+          ["Sacerdote / Diácono", "Homilia."],
+          ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
+          ["Todos", "Para sempre seja louvado."],
+          ["Orientação", "Breve silêncio depois da homilia (IGMR 66)."],
+          ["Orientação", "Às palavras «que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria», todos se inclinam."],
+          ["Sacerdote e Todos", "(Profissão de fé – Símbolo dos Apóstolos; pode ser substituído pelo Símbolo Niceno-Constantinopolitano, próprio do domingo)\nCreio em Deus Pai todo-poderoso, criador do céu e da terra; e em Jesus Cristo, seu único Filho, Nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos; creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."],
+          ["Sacerdote", "Faz a introdução às preces."],
+          ["Diácono / Leitor", "Conforme formulário de preces para cada horário."],
+          ["Sacerdote", "Finaliza as preces."],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "LITURGIA EUCARÍSTICA",
+        "linhas": [
+          ["Comentarista", "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."],
+          ["Cantores", "Canto das Oferendas"],
+          ["Sacerdote", "Preparação das oferendas."],
+          ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
+          ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
+          ["Sacerdote", "Oração sobre as Oferendas (pág. 159)"],
+          ["Todos", "Amém."],
+          ["Sacerdote", "O Senhor esteja convosco."],
+          ["Todos", "Ele está no meio de nós."],
+          ["Sacerdote", "Corações ao alto."],
+          ["Todos", "O nosso coração está em Deus."],
+          ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
+          ["Todos", "É nosso dever e nossa salvação."],
+          ["Sacerdote", "Prefácio do Batismo do Senhor (pág. 159)"],
+          ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso.\nHoje, nas águas do rio Jordão, revelais o novo Batismo com sinais admiráveis: pela voz descida do céu, fazeis o mundo acreditar que vosso Verbo habita entre os seres humanos; e, pelo Espírito Santo, descendo em forma de pomba, fazeis saber que vosso Servo, Jesus Cristo, foi ungido com o óleo da alegria e enviado para evangelizar os pobres.\nPor isso, hoje e sempre, nós nos unimos aos anjos e a todos os santos do céu, e proclamamos na terra a vossa glória, cantando a uma só voz:"],
+          ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
+          ["Sacerdote", "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."],
+          ["Todos", "Enviai o vosso Espírito Santo!"],
+          ["Sacerdote", "Estando para ser entregue e abraçando livremente a paixão, Jesus tomou o pão, pronunciou a bênção de ação de graças, partiu e o deu a seus discípulos, dizendo:\nTOMAI, TODOS E COMEI: ISTO É O MEU CORPO, QUE SERÁ ENTREGUE POR VÓS.\nDo mesmo modo, no fim da Ceia, ele tomou o cálice em suas mãos e, dando graças novamente, o entregou a seus discípulos, dizendo:\nTOMAI, TODOS E BEBEI: ESTE É O CÁLICE DO MEU SANGUE, O SANGUE DA NOVA E ETERNA ALIANÇA, QUE SERÁ DERRAMADO POR VÓS E POR TODOS PARA REMISSÃO DOS PECADOS. FAZEI ISTO EM MEMÓRIA DE MIM.\nMistério da fé e do amor!"],
+          ["Todos", "Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!"],
+          ["Sacerdote", "Celebrando, pois, o memorial da morte e ressurreição do vosso Filho, nós vos oferecemos, ó Pai, o Pão da vida e o Cálice da salvação; e vos agradecemos porque nos tornastes dignos de estar aqui na vossa presença e vos servir."],
+          ["Todos", "Aceitai, ó Senhor, a nossa oferta!"],
+          ["Sacerdote", "Suplicantes, vos pedimos que, participando do Corpo e Sangue de Cristo, sejamos reunidos pelo Espírito Santo num só corpo."],
+          ["Todos", "O Espírito nos una num só corpo!"],
+          ["Sacerdote", "Lembrai-vos, ó Pai, da vossa Igreja que se faz presente pelo mundo inteiro; e aqui convocada no dia em que Cristo venceu a morte e nos fez participantes de sua vida imortal; que ela cresça na caridade, em comunhão com o Papa Leão, com o nosso Bispo Geremias, os bispos do mundo inteiro, os presbíteros, os diáconos e todos os ministros do vosso povo."],
+          ["Todos", "Lembrai-vos, ó Pai, da vossa Igreja!"],
+          ["Sacerdote", "Lembrai-vos também, na vossa misericórdia, dos nossos irmãos e irmãs que adormeceram na esperança da ressurreição e de todos os que partiram desta vida; acolhei-os junto a vós na luz da vossa face."],
+          ["Todos", "Concedei-lhes, ó Senhor, a luz eterna!"],
+          ["Sacerdote", "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."],
+          ["Sacerdote", "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "RITO DA COMUNHÃO",
+        "linhas": [
+          ["Sacerdote", "Obedientes à palavra do Salvador e formados por seu divino ensinamento, ousamos dizer:"],
+          ["Todos", "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal."],
+          ["Sacerdote", "Livrai-nos de todos os males, ó Pai, e dai-nos hoje a vossa paz. Ajudados pela vossa misericórdia, sejamos sempre livres do pecado e protegidos de todos os perigos, enquanto aguardamos a feliz esperança e a vinda do nosso Salvador, Jesus Cristo."],
+          ["Todos", "Vosso é o Reino, o poder e a glória para sempre."],
+          ["Sacerdote", "Senhor Jesus Cristo, dissestes aos vossos Apóstolos: Eu vos deixo a paz, eu vos dou a minha paz. Não olheis os nossos pecados, mas a fé que anima vossa Igreja; dai-lhe, segundo o vosso desejo, a paz e a unidade. Vós que sois Deus com o Pai e o Espírito Santo."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "A paz do Senhor esteja sempre convosco."],
+          ["Todos", "O amor de Cristo nos uniu."],
+          ["Diácono / Sacerdote", "(Opcional – abraço da paz) Irmãos e irmãs, saudai-vos em Cristo Jesus."],
+          ["Orientação", "Se houver o abraço da paz, cada um saúda sobriamente apenas quem está mais próximo (IGMR 82)."],
+          ["Orientação", "Fração do pão: enquanto o sacerdote parte o pão, canta-se ou diz-se o Cordeiro de Deus, repetindo-o enquanto durar a fração (IGMR 83)."],
+          ["Todos", "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus que tirais o pecado do mundo, dai-nos a paz."],
+          ["Sacerdote", "Felizes os convidados para a Ceia do Senhor. Eis o Cordeiro de Deus, que tira o pecado do mundo."],
+          ["Todos", "Senhor, eu não sou digno/a de que entreis em minha morada, mas dizei uma palavra e serei salvo/a."],
+          ["Orientação", "Comunhão do sacerdote (em silêncio)."],
+          ["Comentarista", "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."],
+          ["Cantores", "Canto da Comunhão ."],
+          ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
+          ["Sacerdote", "Oremos."],
+          ["Sacerdote", "Oração depois da Comunhão (pág. 160)"],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "RITOS DE ENCERRAMENTO",
+        "linhas": [
+          ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
+          ["Sacerdote", "Bênção dos pães (quando houver)."],
+          ["Sacerdote", "Nossa Senhora Auxiliadora!"],
+          ["Todos", "Rogai por nós."],
+          ["Sacerdote", "O Senhor esteja convosco!"],
+          ["Todos", "Ele está no meio de nós."],
+          ["Orientação", "Bênção Solene:"],
+          ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
+          ["Sacerdote", "Bênção Solene – Epifania do Senhor (pág. 580)\nDeus, que vos chamou das trevas à sua luz admirável, derrame benigno sobre vós as suas bênçãos e confirme os vossos corações na fé, na esperança e na caridade."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "Porque seguis confiantes o Cristo, que hoje se manifestou ao mundo como luz que ilumina as trevas, Deus vos torne também uma luz para vossos irmãos e irmãs."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "Terminada a vossa peregrinação, possais chegar ao Cristo Senhor, luz da luz, que os magos procuravam guiados pela estrela e com grande alegria encontraram."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "E a bênção de Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo, desça sobre vós e permaneça para sempre."],
+          ["Todos", "Amém."],
+          ["Diácono / Sacerdote", "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"],
+          ["Todos", "Graças a Deus."],
+          ["Cantores", "Canto Final."]
+        ]
+      }
+    ],
+    "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
+    "pdfHash": "8ef8dea900b1c07b"
+  },
+  "preces_17": {
+    "tipo": "preces",
+    "titulo": "Preces — Batismo do Senhor",
+    "fonte": "semanas/2027-01-04/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.docx",
+    "cabecalho": "● PRECES – BATISMO DO SENHOR – 9 E 10 JANEIRO 2027",
+    "formularios": [
+      {
+        "titulo": "Data: 09/01/2027 — Horário: Sábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) – I Vésperas",
+        "linhas": [
+          ["Sacerdote", "Oremos a nosso Redentor, que quis ser batizado por João no rio Jordão; e digamos:"],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Diácono / Leitor", "Cristo, servo de Deus, em quem o Pai põe todo o seu agrado, enviai sobre nós o vosso Espírito, nós vos pedimos."],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Diácono / Leitor", "Cristo, Eleito de Deus, que não quebrais o caniço rachado nem apagais a mecha que ainda fumega, tende compaixão de todos os que vos procuram de coração sincero, nós vos pedimos."],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Diácono / Leitor", "Cristo, Filho de Deus, a quem o Pai escolheu pela Nova Aliança para ser a luz das nações, abri, nas águas do batismo, os olhos dos que ainda não têm fé, nós vos pedimos."],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
+          ["Sacerdote", "Finaliza as preces."],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "Data: 10/01/2027 — Horário: Domingo 09h00 e 11h00 – Laudes",
+        "linhas": [
+          ["Sacerdote", "Oremos a nosso Redentor, que quis ser batizado por João no rio Jordão; e digamos:"],
+          ["Todos", "R. Senhor, tende piedade de nós."],
+          ["Diácono / Leitor", "Cristo, que recebestes o batismo de vosso servo João para nos ensinar o caminho da humildade, concedei-nos o espírito de humildade no serviço para com todos, nós vos pedimos."],
+          ["Todos", "R. Senhor, tende piedade de nós."],
+          ["Diácono / Leitor", "Cristo, que pelo vosso batismo nos purificastes de todo pecado e nos tornastes filhos de Deus Pai, concedei o espírito de adoção filial a todos os que vos buscam, nós vos pedimos."],
+          ["Todos", "R. Senhor, tende piedade de nós."],
+          ["Diácono / Leitor", "Cristo, que pelo vosso batismo santificastes a criação inteira e abristes aos batizados as portas da conversão, fazei de nós mensageiros do vosso Evangelho por todo o mundo, nós vos pedimos."],
+          ["Todos", "R. Senhor, tende piedade de nós."],
+          ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
+          ["Sacerdote", "Finaliza as preces."],
+          ["Todos", "Amém."]
+        ]
+      },
+      {
+        "titulo": "Data: 10/01/2027 — Horário: Domingo 18h30 – II Vésperas",
+        "linhas": [
+          ["Sacerdote", "Oremos a nosso Redentor, que quis ser batizado por João no rio Jordão; e digamos:"],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Diácono / Leitor", "Cristo, servo de Deus, em quem o Pai põe todo o seu agrado, enviai sobre nós o vosso Espírito, nós vos pedimos."],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Diácono / Leitor", "Cristo, Eleito de Deus, que não quebrais o caniço rachado nem apagais a mecha que ainda fumega, tende compaixão de todos os que vos procuram de coração sincero, nós vos pedimos."],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Diácono / Leitor", "Cristo, Filho de Deus, a quem o Pai escolheu pela Nova Aliança para ser a luz das nações, abri, nas águas do batismo, os olhos dos que ainda não têm fé, nós vos pedimos."],
+          ["Todos", "R. Senhor, enviai-nos vosso Espírito!"],
+          ["Todos / Telão", "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"],
+          ["Sacerdote", "Finaliza as preces."],
+          ["Todos", "Amém."]
+        ]
+      }
+    ],
+    "pdf": "semanas/2027-01-04/pdf/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.pdf",
+    "pdfHash": "0be74117ee4b911d"
   }
 };

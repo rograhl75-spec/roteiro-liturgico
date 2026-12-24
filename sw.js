@@ -70,7 +70,12 @@ const ASSETS = [
   "./semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.pdf",
   "./semanas/2026-12-28/pdf/PRECES - EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.pdf",
   "./semanas/2026-12-28/pdf/RITO - TE DEUM - 31 DEZEMBRO 2026.pdf",
-  "./semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - DOMINGO 18H30 - 3 JANEIRO 2027.pdf"
+  "./semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - DOMINGO 18H30 - 3 JANEIRO 2027.pdf",
+  "./semanas/2027-01-04/Leituras 4 a 10 janeiro 2027.docx",
+  "./semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
+  "./semanas/2027-01-04/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.docx",
+  "./semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
+  "./semanas/2027-01-04/pdf/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.pdf"
 ];
 const clientVersions = new Map();
 let preparing;

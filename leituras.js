@@ -1812,6 +1812,455 @@ e lhe ofereceram presentes: ouro, incenso e mirra.
 Avisados em sonho para não voltarem a Herodes,
 retornaram para a sua terra, seguindo outro caminho.
 Palavra da Salvação.`
+    },
+    /* SEMANA DE 4 A 10 DE JANEIRO */
+    's18_seg_l1': {
+        title: "1ª Leitura — 1Jo 3,22-4,6 (Lecionário II, pág. 136)",
+        day: "Segunda-feira (04/01)",
+        momento: "1ª Leitura",
+        referencia: "1Jo 3,22-4,6",
+        text: `PRIMEIRA LEITURA
+Leitura da Primeira Carta de São João 3,22-4,6
+Caríssimos:
+22
+qualquer coisa que pedimos recebemos dele, porque guardamos os seus mandamentos e fazemos o que é do seu agrado.
+23
+Este é o seu mandamento: que creiamos no nome do seu Filho, Jesus Cristo, e nos amemos uns aos outros, de acordo com o mandamento que ele nos deu.
+24
+Quem guarda os seus mandamentos permanece com Deus e Deus permanece com ele. Que ele permanece conosco, sabemo-lo pelo Espírito que ele nos deu.
+4,1
+Caríssimos, não acrediteis em qualquer espírito, mas examinai os espíritos para ver se são de Deus, pois muitos falsos profetas vieram ao mundo.
+2
+Este é o critério para saber se uma inspiração vem de Deus: todo espírito que leva a professar que Jesus Cristo veio na carne é de Deus;
+3
+e todo espírito que não professa a fé em Jesus não é de Deus; é o espírito do Anticristo. Ouvistes dizer que o Anticristo virá; pois bem, ele já está no mundo.
+4
+Filhinhos, vós sois de Deus e vós vencestes o Anticristo. Pois convosco está quem é maior do que aquele que está no mundo.
+5
+Os vossos adversários são do mundo; por isso, agem conforme o mundo, e o mundo lhes presta ouvidos.
+6
+Nós somos de Deus. Quem conhece a Deus, escuta-nos; quem não é de Deus não nos escuta. Nisto reconhecemos o espírito da verdade e o espírito do erro.
+Palavra do Senhor.`
+    },
+    's18_seg_sal': {
+        title: "Salmo Responsorial — Sl 2,7-8.10-11 (R. 8a) (Lecionário II, pág. 137)",
+        day: "Segunda-feira (04/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 2,7-8.10-11 (R. 8a)",
+        text: `Salmo responsorial
+Sl 2,7-8.10-11 (R. 8a)
+R. Eu te darei por tua herança os povos todos.
+O decreto do Senhor promulgarei, foi assim que me falou o Senhor Deus: “Tu és meu Filho, e eu hoje te gerei!” Podes pedir-me, e em resposta eu te darei por tua herança os povos todos e as nações, e há de ser a terra inteira o teu domínio R.
+E agora, poderosos, entendei; soberanos, aprendei esta lição: Com temor servi a Deus, rendei-lhe glória e prestai-lhe homenagem com respeito! R.`
+    },
+    's18_seg_acl': {
+        title: "Aclamação ao Evangelho — cf. Mt 4,23",
+        day: "Segunda-feira (04/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "cf. Mt 4,23",
+        text: `Aclamação ao Evangelho
+cf. Mt 4,23
+R. Aleluia, Aleluia, Aleluia.
+V. Jesus pregava o Evangelho do Reino e curava toda espécie de doença no meio do povo.`
+    },
+    's18_seg_ev': {
+        title: "Evangelho — Mt 4,12-17.23-25 (Lecionário II, pág. 138)",
+        day: "Segunda-feira (04/01)",
+        momento: "Evangelho",
+        referencia: "Mt 4,12-17.23-25",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Mateus 4,12-17.23-25
+Naquele tempo,
+12
+ao saber que João tinha sido preso, Jesus voltou para a Galileia.
+13
+Deixou Nazaré e foi morar em Cafarnaum, que fica às margens do mar da Galileia,
+14
+no território de Zabulon e Neftali, para se cumprir o que foi dito pelo profeta Isaías:
+15
+“Terra de Zabulon, terra de Neftali, caminho do mar, região do outro lado do rio Jordão, Galileia dos pagãos!
+16
+O povo que vivia nas trevas viu uma grande luz; e para os que viviam na região escura da morte brilhou uma luz”.
+17
+Daí em diante, Jesus começou a pregar, dizendo: “Convertei-vos, porque o Reino dos Céus está próximo”.
+23
+Jesus andava por toda a Galileia, ensinando em suas sinagogas, pregando o Evangelho do Reino e curando todo tipo de doença e enfermidade do povo.
+24
+E sua fama espalhou-se por toda a Síria. Levavam-lhe todos os doentes, que sofriam diversas enfermidades e tormentos: endemoninhados, epiléticos e paralíticos. E Jesus os curava.
+25
+Numerosas multidões o seguiam, vindas da Galileia, da Decápole, de Jerusalém, da Judeia, e da região além do Jordão.
+Palavra da Salvação.`
+    },
+    's18_ter_l1': {
+        title: "1ª Leitura — 1Jo 4,7-10 (Lecionário II, pág. 139)",
+        day: "Terça-feira (05/01)",
+        momento: "1ª Leitura",
+        referencia: "1Jo 4,7-10",
+        text: `PRIMEIRA LEITURA
+Leitura da Primeira Carta de São João 4,7-10
+7
+Caríssimos, amemo-nos uns aos outros, porque o amor vem de Deus e todo aquele que ama nasceu de Deus e conhece Deus.
+8
+Quem não ama, não chegou a conhecer Deus, pois Deus é amor.
+9
+Foi assim que o amor de Deus se manifestou entre nós: Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele.
+10
+Nisto consiste o amor: não fomos nós que amamos a Deus, mas foi ele que nos amou e enviou o seu Filho como vítima de reparação pelos nossos pecados.
+Palavra do Senhor.`
+    },
+    's18_ter_sal': {
+        title: "Salmo Responsorial — Sl 71(72),1-2.3-4ab.7-8 (R. cf. 11) (Lecionário II, pág. 139)",
+        day: "Terça-feira (05/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 71(72),1-2.3-4ab.7-8 (R. cf. 11)",
+        text: `Salmo responsorial
+Sl 71(72),1-2.3-4ab.7-8 (R. cf. 11)
+R. Os reis de toda a terra hão de adorar-vos, ó Senhor!
+Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres. R.
+Das montanhas venha a paz a todo o povo, e desça das colinas a justiça! Este Rei defenderá os que são pobres, os filhos dos humildes salvará. R.
+Nos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra! R.`
+    },
+    's18_ter_acl': {
+        title: "Aclamação ao Evangelho — Lc 4,18",
+        day: "Terça-feira (05/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "Lc 4,18",
+        text: `Aclamação ao Evangelho
+Lc 4,18
+R. Aleluia, Aleluia, Aleluia.
+V. O Senhor me enviou para anunciar aos pobres a Boa-Nova, e aos cativos proclamar a libertação.`
+    },
+    's18_ter_ev': {
+        title: "Evangelho — Mc 6,34-44 (Lecionário II, pág. 140)",
+        day: "Terça-feira (05/01)",
+        momento: "Evangelho",
+        referencia: "Mc 6,34-44",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 6,34-44
+Naquele tempo,
+34
+Jesus viu uma numerosa multidão e teve compaixão, porque eram como ovelhas sem pastor. Começou, pois, a ensinar-lhes muitas coisas.
+35
+Quando estava ficando tarde, os discípulos chegaram perto de Jesus e disseram: “Este lugar é deserto e já é tarde.
+36
+Despede o povo, para que possa ir aos campos e povoados vizinhos comprar alguma coisa para comer”.
+37
+Mas, Jesus respondeu: “Dai-lhes vós mesmos de comer”. Os discípulos perguntaram: “Queres que gastemos duzentos denários para comprar pão e dar-lhes de comer?”
+38
+Jesus perguntou: “Quantos pães tendes? Ide ver”. Eles foram e responderam: “Cinco pães e dois peixes”.
+39
+Então Jesus mandou que todos se sentassem na grama verde, formando grupos.
+40
+E todos se sentaram, formando grupos de cem e de cinquenta pessoas.
+41
+Depois Jesus pegou os cinco pães e os dois peixes, ergueu os olhos para o céu, pronunciou a bênção, partiu os pães e ia dando aos discípulos, para que os distribuíssem. Dividiu entre todos também os dois peixes.
+42
+Todos comeram, ficaram satisfeitos,
+43
+e recolheram doze cestos cheios de pedaços de pão e também dos peixes.
+44
+O número dos que comeram os pães era de cinco mil homens.
+Palavra da Salvação.`
+    },
+    's18_qua_l1': {
+        title: "1ª Leitura — 1Jo 4,11-18 (Lecionário II, pág. 141)",
+        day: "Quarta-feira (06/01)",
+        momento: "1ª Leitura",
+        referencia: "1Jo 4,11-18",
+        text: `PRIMEIRA LEITURA
+Leitura da Primeira Carta de São João 4,11-18
+11
+Caríssimos, se Deus nos amou assim, nós também devemos amar-nos uns aos outros.
+12
+Ninguém jamais viu a Deus. Se nos amamos uns aos outros, Deus permanece conosco e seu amor é plenamente realizado entre nós.
+13
+A prova de que permanecemos com ele, e ele conosco, é que ele nos deu o seu Espírito.
+14
+E nós vimos, e damos testemunho, que o Pai enviou o seu Filho como Salvador do mundo.
+15
+Todo aquele que proclama que Jesus é o Filho de Deus, Deus permanece com ele, e ele com Deus.
+16
+E nós conhecemos o amor que Deus tem para conosco, e acreditamos nele. Deus é amor: quem permanece no amor, permanece com Deus, e Deus permanece com ele.
+17
+Nisto se realiza plenamente o seu amor para conosco: em nós termos plena confiança no dia do julgamento, porque, tal como Jesus, nós somos neste mundo.
+18
+No amor não há temor. Ao contrário, o perfeito amor lança fora o temor, pois o temor implica castigo, e aquele que teme não chegou à perfeição do amor.
+Palavra do Senhor.`
+    },
+    's18_qua_sal': {
+        title: "Salmo Responsorial — Sl 71(72),1-2.10-11.12-13 (R. cf. 11) (Lecionário II, pág. 142)",
+        day: "Quarta-feira (06/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 71(72),1-2.10-11.12-13 (R. cf. 11)",
+        text: `Salmo responsorial
+Sl 71(72),1-2.10-11.12-13 (R. cf. 11)
+R. As nações de toda a terra, hão de adorar-vos, ó Senhor!
+Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres. R.
+Os reis de Társis e das ilhas hão de vir e oferecer-lhe seus presentes e seus dons; e também os reis de Seba e de Sabá hão de trazer-lhe oferendas e tributos. Os reis de toda a terra hão de adorá-lo, e de todas as nações hão de servi-lo. R.
+Libertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará. R.`
+    },
+    's18_qua_acl': {
+        title: "Aclamação ao Evangelho — cf. 1Tm 3,16",
+        day: "Quarta-feira (06/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "cf. 1Tm 3,16",
+        text: `Aclamação ao Evangelho
+cf. 1Tm 3,16
+R. Aleluia, Aleluia, Aleluia.
+V. Glória a vós, ó Cristo, anunciado às nações! Glória a vós, ó Cristo, acreditado no mundo!`
+    },
+    's18_qua_ev': {
+        title: "Evangelho — Mc 6,45-52 (Lecionário II, pág. 142)",
+        day: "Quarta-feira (06/01)",
+        momento: "Evangelho",
+        referencia: "Mc 6,45-52",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 6,45-52
+Depois de saciar os cinco mil homens,
+45
+Jesus obrigou os discípulos a entrarem na barca e irem na frente para Betsaida, na outra margem, enquanto ele despedia a multidão.
+46
+Logo depois de se despedir deles, subiu ao monte para rezar.
+47
+Ao anoitecer, a barca estava no meio do mar e Jesus sozinho em terra.
+48
+Ele viu os discípulos cansados de remar, porque o vento era contrário. Então, pelas três da madrugada, Jesus foi até eles andando sobre as águas, e queria passar na frente deles.
+49
+Quando os discípulos o viram andando sobre o mar, pensaram que era um fantasma e começaram a gritar.
+50
+Com efeito, todos o tinham visto e ficaram assustados. Mas Jesus logo falou: “Coragem, sou eu! Não tenhais medo!”
+51
+Então subiu com eles na barca. E o vento cessou. Mas os discípulos ficaram ainda mais espantados,
+52
+porque não tinham compreendido nada a respeito dos pães. O coração deles estava endurecido.
+Palavra da Salvação.`
+    },
+    's18_qui_l1': {
+        title: "1ª Leitura — 1Jo 4,19–5,4 (Lecionário II, pág. 143)",
+        day: "Quinta-feira (07/01)",
+        momento: "1ª Leitura",
+        referencia: "1Jo 4,19–5,4",
+        text: `PRIMEIRA LEITURA
+Leitura da Primeira Carta de São João 4,19–5,4
+Caríssimos,
+19
+quanto a nós, amamos a Deus porque ele nos amou primeiro.
+20
+Se alguém disser: “Amo a Deus”, mas entretanto odeia o seu irmão, é um mentiroso; pois quem não ama o seu irmão, a quem vê, não poderá amar a Deus, a quem não vê.
+21
+E este é o mandamento que dele recebemos: aquele que ama a Deus, ame também o seu irmão.
+5,1
+Todo o que crê que Jesus é o Cristo nasceu de Deus, e quem ama aquele que gerou alguém, amará também aquele que dele nasceu.
+2
+Podemos saber que amamos os filhos de Deus, quando amamos a Deus e guardamos os seus mandamentos.
+3
+Pois isto é amar a Deus: observar os seus mandamentos. E os seus mandamentos não são pesados,
+4
+pois todo o que nasceu de Deus vence o mundo. E esta é a vitória que venceu o mundo: a nossa fé.
+Palavra do Senhor.`
+    },
+    's18_qui_sal': {
+        title: "Salmo Responsorial — Sl 71(72),1-2.14.15bc.17 (R. cf. 11) (Lecionário II, pág. 144)",
+        day: "Quinta-feira (07/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 71(72),1-2.14.15bc.17 (R. cf. 11)",
+        text: `Salmo responsorial
+Sl 71(72),1-2.14.15bc.17 (R. cf. 11)
+R. As nações de toda a terra hão de adorar-vos, ó Senhor!
+Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres. R.
+Há de livrá-los da violência e opressão, pois vale muito o sangue deles a seus olhos! Hão de rezar também por ele sem cessar, bendizê-lo e honrá-lo cada dia. R.
+Seja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor! R.`
+    },
+    's18_qui_acl': {
+        title: "Aclamação ao Evangelho — Lc 4,18",
+        day: "Quinta-feira (07/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "Lc 4,18",
+        text: `Aclamação ao Evangelho
+Lc 4,18
+R. Aleluia, Aleluia, Aleluia.
+V. O Senhor me enviou para anunciar aos pobres a Boa-Nova, e aos cativos proclamar a libertação.`
+    },
+    's18_qui_ev': {
+        title: "Evangelho — Lc 4,14-22a (Lecionário II, pág. 144)",
+        day: "Quinta-feira (07/01)",
+        momento: "Evangelho",
+        referencia: "Lc 4,14-22a",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Lucas 4,14-22a
+Naquele tempo,
+14
+Jesus voltou para a Galileia, com a força do Espírito, e sua fama espalhou-se por toda a redondeza.
+15
+Ele ensinava nas suas sinagogas e todos o elogiavam.
+16
+E veio à cidade de Nazaré, onde se tinha criado. Conforme seu costume, entrou na sinagoga no sábado, e levantou-se para fazer a leitura.
+17
+Deram-lhe o livro do profeta Isaías. Abrindo o livro, Jesus achou a passagem em que está escrito:
+18
+“O Espírito do Senhor está sobre mim, porque ele me consagrou com a unção para anunciar a Boa Nova aos pobres; enviou-me para proclamar a libertação aos cativos e aos cegos a recuperação da vista; para libertar os oprimidos
+19
+e para proclamar um ano da graça do Senhor”.
+20
+Depois fechou o livro, entregou-o ao ajudante, e sentou-se. Todos os que estavam na sinagoga tinham os olhos fixos nele.
+21
+Então começou a dizer-lhes: “Hoje se cumpriu esta passagem da Escritura que acabastes de ouvir”.
+22a
+Todos davam testemunho a seu respeito, admirados com as palavras cheias de encanto que saíam da sua boca.
+Palavra da Salvação.`
+    },
+    's18_sex_l1': {
+        title: "1ª Leitura — 1Jo 5,5-13 (Lecionário II, pág. 145)",
+        day: "Sexta-feira (08/01)",
+        momento: "1ª Leitura",
+        referencia: "1Jo 5,5-13",
+        text: `PRIMEIRA LEITURA
+Leitura da Primeira Carta de São João 5,5-13
+Caríssimos,
+5
+quem é o vencedor do mundo, senão aquele que crê que Jesus é o Filho de Deus?
+6
+Este é o que veio pela água e pelo sangue: Jesus Cristo. (Não veio somente com a água, mas com a água e o sangue.) E o Espírito é que dá testemunho, porque o Espírito é a Verdade.
+7
+Assim, são três que dão testemunho:
+8
+o Espírito, a água e o sangue; e os três são unânimes.
+9
+Se aceitamos o testemunho dos homens, o testemunho de Deus é maior. Este é o testemunho de Deus, pois ele deu testemunho a respeito de seu Filho.
+10
+Aquele que crê no Filho de Deus tem este testemunho dentro de si. Aquele que não crê em Deus faz dele um mentiroso, porque não crê no testemunho que Deus deu a respeito de seu Filho.
+11
+E o testemunho é este: Deus nos deu a vida eterna, e esta vida está em seu Filho.
+12
+Quem tem o Filho, tem a vida; quem não tem o Filho não tem a vida.
+13
+Eu vos escrevo estas coisas a vós que acreditastes no nome do Filho de Deus, para que saibais que possuís a vida eterna.
+Palavra do Senhor.`
+    },
+    's18_sex_sal': {
+        title: "Salmo Responsorial — Sl 147(147B),12-13.14-15.19-20 (R. 12a) (Lecionário II, pág. 146)",
+        day: "Sexta-feira (08/01)",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 147(147B),12-13.14-15.19-20 (R. 12a)",
+        text: `Salmo responsorial
+Sl 147(147B),12-13.14-15.19-20 (R. 12a)
+R. Glorifica o Senhor, Jerusalém!
+Glorifica o Senhor, Jerusalém! Ó Sião, canta louvores ao teu Deus! Pois reforçou com segurança as tuas portas, e os teus filhos em teu seio abençoou; R.
+a paz em teus limites garantiu e te dá como alimento a flor do trigo. Ele envia suas ordens para a terra, e a palavra que ele diz corre veloz. R.
+Anuncia a Jacó sua palavra, seus preceitos, suas leis a Israel. Nenhum povo recebeu tanto carinho, a nenhum outro revelou os seus preceitos. R.`
+    },
+    's18_sex_acl': {
+        title: "Aclamação ao Evangelho — cf. Mt 4,23",
+        day: "Sexta-feira (08/01)",
+        momento: "Aclamação ao Evangelho",
+        referencia: "cf. Mt 4,23",
+        text: `Aclamação ao Evangelho
+cf. Mt 4,23
+R. Aleluia, Aleluia, Aleluia.
+V. Jesus pregava o Evangelho do Reino e curava toda espécie de doença no meio do povo.`
+    },
+    's18_sex_ev': {
+        title: "Evangelho — Lc 5,12-16 (Lecionário II, pág. 147)",
+        day: "Sexta-feira (08/01)",
+        momento: "Evangelho",
+        referencia: "Lc 5,12-16",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Lucas 5,12-16
+12
+Aconteceu que Jesus estava numa cidade, e havia aí um homem leproso. Vendo Jesus, o homem caiu a seus pés, e pediu: “Senhor, se queres, tu tens o poder de me purificar”.
+13
+Jesus estendeu a mão, tocou nele, e disse: “Eu quero, fica purificado”. E, imediatamente, a lepra o deixou.
+14
+E Jesus recomendou-lhe: “Não digas nada a ninguém. Vai mostrar-te ao sacerdote e oferece pela purificação o prescrito por Moisés como prova de tua cura”.
+15
+Não obstante, sua fama ia crescendo, e numerosas multidões acorriam para ouvi-lo e serem curadas de suas enfermidades.
+16
+Ele, porém, se retirava para lugares solitários e se entregava à oração.
+Palavra da Salvação.`
+    },
+    's18_dom_l1': {
+        title: "1ª Leitura — Is 42,1-4.6-7 (Lecionário I, pág. 418)",
+        day: "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+        momento: "1ª Leitura",
+        referencia: "Is 42,1-4.6-7",
+        text: `PRIMEIRA LEITURA
+Leitura do Livro do Profeta Isaías 42,1-4.6-7
+Assim fala o Senhor:
+1
+“Eis o meu servo – eu o recebo; eis o meu eleito – nele se compraz minh’alma; pus meu espírito sobre ele, ele promoverá o julgamento das nações.
+2
+Ele não clama nem levanta a voz, nem se faz ouvir pelas ruas.
+3
+Não quebra uma cana rachada nem apaga um pavio que ainda fumega; mas promoverá o julgamento para obter a verdade.
+4
+Não esmorecerá nem se deixará abater, enquanto não estabelecer a justiça na terra; os países distantes esperam seus ensinamentos.
+6
+Eu, o Senhor, te chamei para a justiça e te tomei pela mão; eu te formei e te constituí como o centro de aliança do povo, luz das nações,
+7
+para abrires os olhos dos cegos, tirares os cativos da prisão, livrar do cárcere os que vivem nas trevas”.
+Palavra do Senhor.`
+    },
+    's18_dom_sal': {
+        title: "Salmo Responsorial — Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b) (Lecionário I, pág. 418)",
+        day: "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+        momento: "Salmo Responsorial",
+        referencia: "Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)",
+        text: `Salmo responsorial
+Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)
+R. Que o Senhor abençoe, com a paz, o seu povo!
+Filhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento! R.
+Eis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa. R.
+Sua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre! R.`
+    },
+    's18_dom_l2': {
+        title: "2ª Leitura — At 10,34-38 (Lecionário I, pág. 419)",
+        day: "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+        momento: "2ª Leitura",
+        referencia: "At 10,34-38",
+        text: `SEGUNDA LEITURA
+Leitura dos Atos dos Apóstolos 10,34-38
+Naqueles dias:
+34
+Pedro tomou a palavra e disse: “De fato, estou compreendendo que Deus não faz distinção entre as pessoas.
+35
+Pelo contrário, ele aceita quem o teme e pratica a justiça, qualquer que seja a nação a que pertença.
+36
+Deus enviou sua palavra aos israelitas e lhes anunciou a Boa-nova da paz, por meio de Jesus Cristo, que é o Senhor de todos.
+37
+Vós sabeis o que aconteceu em toda a Judeia, a começar pela Galileia, depois do batismo pregado por João:
+38
+como Jesus de Nazaré foi ungido por Deus com o Espírito Santo e com poder. Ele andou por toda a parte, fazendo o bem e curando a todos os que estavam dominados pelo demônio; porque Deus estava com ele”.
+Palavra do Senhor.`
+    },
+    's18_dom_acl': {
+        title: "Aclamação ao Evangelho — cf. Mc 9,7",
+        day: "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+        momento: "Aclamação ao Evangelho",
+        referencia: "cf. Mc 9,7",
+        text: `Aclamação ao Evangelho
+cf. Mc 9,7
+R. Aleluia, Aleluia, Aleluia.
+V. Abriram-se os céus e fez-se ouvir a voz do Pai: Eis meu Filho muito amado; escutai-o, todos vós!`
+    },
+    's18_dom_ev': {
+        title: "Evangelho — Mc 1,7-11 (Lecionário I, pág. 420)",
+        day: "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+        momento: "Evangelho",
+        referencia: "Mc 1,7-11",
+        text: `EVANGELHO
+Proclamação do Evangelho de Jesus Cristo segundo Marcos 1,7-11
+Naquele tempo,
+7
+João pregava, dizendo: “Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias.
+8
+Eu vos batizei com água, mas ele vos batizará com o Espírito Santo”.
+9
+Naqueles dias, Jesus veio de Nazaré da Galileia, e foi batizado por João no rio Jordão.
+10
+E logo, ao sair da água, viu o céu se abrindo, e o Espírito, como pomba, descer sobre ele.
+11
+E do céu veio uma voz: “Tu és o meu Filho amado, em ti ponho meu bem-querer”.
+Palavra da Salvação.`
     }
 };
 

@@ -1,0 +1,1327 @@
+{
+ "formato": 1,
+ "legacyWeek": 17,
+ "id": "2027-01-04",
+ "periodo": "4 a 10 de janeiro",
+ "shortTitle": "4 a 10 de janeiro — Batismo do Senhor",
+ "fullTitle": "Semana de 4 a 10 de janeiro de 2027 — Batismo do Senhor",
+ "roteiroLabel": "📖 Roteiro — Batismo do Senhor",
+ "precesLabel": "🙏 Preces — Batismo do Senhor",
+ "roteiroExtras": [],
+ "precesExtras": [],
+ "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Dias de semana: féria do Tempo do Natal depois da Epifania (memória facultativa de São Raimundo, 7/1, não celebrada — regra da paróquia).",
+ "dias": [
+  {
+   "data": "2027-01-04",
+   "titulo": "Segunda-feira, 4 de Janeiro de 2027",
+   "dia": "Segunda",
+   "cor": "branco",
+   "grau": "Féria",
+   "celebracao": "Segunda-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+   "selecaoTitulo": "Segunda-feira — 04/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Laurindo"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "1Jo 3,22-4,6",
+     "s18_seg_l1",
+     "II / 136"
+    ],
+    [
+     "Salmo",
+     "Sl 2,7-8.10-11 (R. 8a)",
+     "s18_seg_sal",
+     "II / 137"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "cf. Mt 4,23",
+     "s18_seg_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mt 4,12-17.23-25",
+     "s18_seg_ev",
+     "II / 138"
+    ]
+   ],
+   "missal": {
+    "coleta": "146",
+    "oferendas": "147",
+    "comunhao": "147",
+    "eucaristica": "537 (OE II)",
+    "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+   }
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Terça-feira, 5 de Janeiro de 2027",
+   "dia": "Terça",
+   "cor": "branco",
+   "grau": "Féria",
+   "celebracao": "Terça-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+   "selecaoTitulo": "Terça-feira — 05/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Heriberto"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "1Jo 4,7-10",
+     "s18_ter_l1",
+     "II / 139"
+    ],
+    [
+     "Salmo",
+     "Sl 71(72),1-2.3-4ab.7-8 (R. cf. 11)",
+     "s18_ter_sal",
+     "II / 139"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "Lc 4,18",
+     "s18_ter_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 6,34-44",
+     "s18_ter_ev",
+     "II / 140"
+    ]
+   ],
+   "missal": {
+    "coleta": "148",
+    "oferendas": "148",
+    "comunhao": "149",
+    "eucaristica": "537 (OE II)",
+    "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+   }
+  },
+  {
+   "data": "2027-01-06",
+   "titulo": "Quarta-feira, 6 de Janeiro de 2027",
+   "dia": "Quarta",
+   "cor": "branco",
+   "grau": "Féria",
+   "celebracao": "Quarta-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+   "selecaoTitulo": "Quarta-feira — 06/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Heriberto"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "1Jo 4,11-18",
+     "s18_qua_l1",
+     "II / 141"
+    ],
+    [
+     "Salmo",
+     "Sl 71(72),1-2.10-11.12-13 (R. cf. 11)",
+     "s18_qua_sal",
+     "II / 142"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "cf. 1Tm 3,16",
+     "s18_qua_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 6,45-52",
+     "s18_qua_ev",
+     "II / 142"
+    ]
+   ],
+   "missal": {
+    "coleta": "150",
+    "oferendas": "150",
+    "comunhao": "151",
+    "eucaristica": "537 (OE II)",
+    "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+   }
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Quinta-feira, 7 de Janeiro de 2027",
+   "dia": "Quinta",
+   "cor": "branco",
+   "grau": "Féria",
+   "celebracao": "Quinta-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+   "selecaoTitulo": "Quinta-feira — 07/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Laurindo"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "1Jo 4,19–5,4",
+     "s18_qui_l1",
+     "II / 143"
+    ],
+    [
+     "Salmo",
+     "Sl 71(72),1-2.14.15bc.17 (R. cf. 11)",
+     "s18_qui_sal",
+     "II / 144"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "Lc 4,18",
+     "s18_qui_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Lc 4,14-22a",
+     "s18_qui_ev",
+     "II / 144"
+    ]
+   ],
+   "missal": {
+    "coleta": "152",
+    "oferendas": "152",
+    "comunhao": "153",
+    "eucaristica": "537 (OE II)",
+    "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+   }
+  },
+  {
+   "data": "2027-01-08",
+   "titulo": "Sexta-feira, 8 de Janeiro de 2027",
+   "dia": "Sexta",
+   "cor": "branco",
+   "grau": "Féria",
+   "celebracao": "Sexta-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+   "selecaoTitulo": "Sexta-feira — 08/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Heriberto"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "1Jo 5,5-13",
+     "s18_sex_l1",
+     "II / 145"
+    ],
+    [
+     "Salmo",
+     "Sl 147(147B),12-13.14-15.19-20 (R. 12a)",
+     "s18_sex_sal",
+     "II / 146"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "cf. Mt 4,23",
+     "s18_sex_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Lc 5,12-16",
+     "s18_sex_ev",
+     "II / 147"
+    ]
+   ],
+   "missal": {
+    "coleta": "154",
+    "oferendas": "154",
+    "comunhao": "155",
+    "eucaristica": "537 (OE II)",
+    "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+   }
+  }
+ ],
+ "fimDeSemana": {
+  "titulo": "Fim de semana: 9 e 10 de Janeiro de 2027",
+  "dia": "Sábado",
+  "cor": "branco",
+  "grau": "Festa",
+  "celebracao": "Batismo do Senhor (Festa) — sábado vespertino e domingo",
+  "selecaoTitulo": "Fim de semana — 09 e 10/01 — Batismo do Senhor",
+  "dias": [
+   {
+    "data": "2027-01-09",
+    "dia": "Sábado",
+    "escala": [
+     [
+      "18h30",
+      "Igreja Matriz",
+      "A definir"
+     ],
+     [
+      "19h00",
+      "Capela São Domingos Sávio",
+      "Pe. Heriberto"
+     ]
+    ]
+   },
+   {
+    "data": "2027-01-10",
+    "dia": "Domingo",
+    "escala": [
+     [
+      "09h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ],
+     [
+      "11h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ],
+     [
+      "18h30",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ]
+    ]
+   }
+  ],
+  "leituras": [
+   [
+    "1ª Leitura",
+    "Is 42,1-4.6-7",
+    "s18_dom_l1",
+    "I / 418"
+   ],
+   [
+    "Salmo",
+    "Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)",
+    "s18_dom_sal",
+    "I / 418"
+   ],
+   [
+    "2ª Leitura",
+    "At 10,34-38",
+    "s18_dom_l2",
+    "I / 419"
+   ],
+   [
+    "Aclamação ao Evangelho",
+    "cf. Mc 9,7",
+    "s18_dom_acl",
+    ""
+   ],
+   [
+    "Evangelho",
+    "Mc 1,7-11",
+    "s18_dom_ev",
+    "I / 420"
+   ]
+  ],
+  "missal": {
+   "coleta": "158",
+   "oferendas": "159",
+   "comunhao": "160",
+   "eucaristica": "537 (OE II)",
+   "prefacio": "159 (Batismo do Senhor)",
+   "gloria": "Cantado (pág. 442)",
+   "creio": "Rezado (página omitida)",
+   "bencao": "580 (da Epifania do Senhor)"
+  },
+  "antifonas": "antifonas_18"
+ },
+ "documentos": [
+  "semanas/2027-01-04/Leituras 4 a 10 janeiro 2027.docx",
+  "semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
+  "semanas/2027-01-04/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.docx"
+ ],
+ "leituras": {
+  "s18_seg_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "1Jo 3,22-4,6",
+   "day": "Segunda-feira (04/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Primeira Carta de São João 3,22-4,6\nCaríssimos:\n22\nqualquer coisa que pedimos recebemos dele, porque guardamos os seus mandamentos e fazemos o que é do seu agrado.\n23\nEste é o seu mandamento: que creiamos no nome do seu Filho, Jesus Cristo, e nos amemos uns aos outros, de acordo com o mandamento que ele nos deu.\n24\nQuem guarda os seus mandamentos permanece com Deus e Deus permanece com ele. Que ele permanece conosco, sabemo-lo pelo Espírito que ele nos deu.\n4,1\nCaríssimos, não acrediteis em qualquer espírito, mas examinai os espíritos para ver se são de Deus, pois muitos falsos profetas vieram ao mundo.\n2\nEste é o critério para saber se uma inspiração vem de Deus: todo espírito que leva a professar que Jesus Cristo veio na carne é de Deus;\n3\ne todo espírito que não professa a fé em Jesus não é de Deus; é o espírito do Anticristo. Ouvistes dizer que o Anticristo virá; pois bem, ele já está no mundo.\n4\nFilhinhos, vós sois de Deus e vós vencestes o Anticristo. Pois convosco está quem é maior do que aquele que está no mundo.\n5\nOs vossos adversários são do mundo; por isso, agem conforme o mundo, e o mundo lhes presta ouvidos.\n6\nNós somos de Deus. Quem conhece a Deus, escuta-nos; quem não é de Deus não nos escuta. Nisto reconhecemos o espírito da verdade e o espírito do erro.\nPalavra do Senhor.",
+   "title": "1ª Leitura — 1Jo 3,22-4,6 (Lecionário II, pág. 136)"
+  },
+  "s18_seg_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 2,7-8.10-11 (R. 8a)",
+   "day": "Segunda-feira (04/01)",
+   "text": "Salmo responsorial\nSl 2,7-8.10-11 (R. 8a)\nR. Eu te darei por tua herança os povos todos.\nO decreto do Senhor promulgarei, foi assim que me falou o Senhor Deus: “Tu és meu Filho, e eu hoje te gerei!” Podes pedir-me, e em resposta eu te darei por tua herança os povos todos e as nações, e há de ser a terra inteira o teu domínio R.\nE agora, poderosos, entendei; soberanos, aprendei esta lição: Com temor servi a Deus, rendei-lhe glória e prestai-lhe homenagem com respeito! R.",
+   "title": "Salmo Responsorial — Sl 2,7-8.10-11 (R. 8a) (Lecionário II, pág. 137)"
+  },
+  "s18_seg_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "cf. Mt 4,23",
+   "day": "Segunda-feira (04/01)",
+   "text": "Aclamação ao Evangelho\ncf. Mt 4,23\nR. Aleluia, Aleluia, Aleluia.\nV. Jesus pregava o Evangelho do Reino e curava toda espécie de doença no meio do povo.",
+   "title": "Aclamação ao Evangelho — cf. Mt 4,23"
+  },
+  "s18_seg_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mt 4,12-17.23-25",
+   "day": "Segunda-feira (04/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Mateus 4,12-17.23-25\nNaquele tempo,\n12\nao saber que João tinha sido preso, Jesus voltou para a Galileia.\n13\nDeixou Nazaré e foi morar em Cafarnaum, que fica às margens do mar da Galileia,\n14\nno território de Zabulon e Neftali, para se cumprir o que foi dito pelo profeta Isaías:\n15\n“Terra de Zabulon, terra de Neftali, caminho do mar, região do outro lado do rio Jordão, Galileia dos pagãos!\n16\nO povo que vivia nas trevas viu uma grande luz; e para os que viviam na região escura da morte brilhou uma luz”.\n17\nDaí em diante, Jesus começou a pregar, dizendo: “Convertei-vos, porque o Reino dos Céus está próximo”.\n23\nJesus andava por toda a Galileia, ensinando em suas sinagogas, pregando o Evangelho do Reino e curando todo tipo de doença e enfermidade do povo.\n24\nE sua fama espalhou-se por toda a Síria. Levavam-lhe todos os doentes, que sofriam diversas enfermidades e tormentos: endemoninhados, epiléticos e paralíticos. E Jesus os curava.\n25\nNumerosas multidões o seguiam, vindas da Galileia, da Decápole, de Jerusalém, da Judeia, e da região além do Jordão.\nPalavra da Salvação.",
+   "title": "Evangelho — Mt 4,12-17.23-25 (Lecionário II, pág. 138)"
+  },
+  "s18_ter_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "1Jo 4,7-10",
+   "day": "Terça-feira (05/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Primeira Carta de São João 4,7-10\n7\nCaríssimos, amemo-nos uns aos outros, porque o amor vem de Deus e todo aquele que ama nasceu de Deus e conhece Deus.\n8\nQuem não ama, não chegou a conhecer Deus, pois Deus é amor.\n9\nFoi assim que o amor de Deus se manifestou entre nós: Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele.\n10\nNisto consiste o amor: não fomos nós que amamos a Deus, mas foi ele que nos amou e enviou o seu Filho como vítima de reparação pelos nossos pecados.\nPalavra do Senhor.",
+   "title": "1ª Leitura — 1Jo 4,7-10 (Lecionário II, pág. 139)"
+  },
+  "s18_ter_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 71(72),1-2.3-4ab.7-8 (R. cf. 11)",
+   "day": "Terça-feira (05/01)",
+   "text": "Salmo responsorial\nSl 71(72),1-2.3-4ab.7-8 (R. cf. 11)\nR. Os reis de toda a terra hão de adorar-vos, ó Senhor!\nDai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres. R.\nDas montanhas venha a paz a todo o povo, e desça das colinas a justiça! Este Rei defenderá os que são pobres, os filhos dos humildes salvará. R.\nNos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra! R.",
+   "title": "Salmo Responsorial — Sl 71(72),1-2.3-4ab.7-8 (R. cf. 11) (Lecionário II, pág. 139)"
+  },
+  "s18_ter_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "Lc 4,18",
+   "day": "Terça-feira (05/01)",
+   "text": "Aclamação ao Evangelho\nLc 4,18\nR. Aleluia, Aleluia, Aleluia.\nV. O Senhor me enviou para anunciar aos pobres a Boa-Nova, e aos cativos proclamar a libertação.",
+   "title": "Aclamação ao Evangelho — Lc 4,18"
+  },
+  "s18_ter_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 6,34-44",
+   "day": "Terça-feira (05/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 6,34-44\nNaquele tempo,\n34\nJesus viu uma numerosa multidão e teve compaixão, porque eram como ovelhas sem pastor. Começou, pois, a ensinar-lhes muitas coisas.\n35\nQuando estava ficando tarde, os discípulos chegaram perto de Jesus e disseram: “Este lugar é deserto e já é tarde.\n36\nDespede o povo, para que possa ir aos campos e povoados vizinhos comprar alguma coisa para comer”.\n37\nMas, Jesus respondeu: “Dai-lhes vós mesmos de comer”. Os discípulos perguntaram: “Queres que gastemos duzentos denários para comprar pão e dar-lhes de comer?”\n38\nJesus perguntou: “Quantos pães tendes? Ide ver”. Eles foram e responderam: “Cinco pães e dois peixes”.\n39\nEntão Jesus mandou que todos se sentassem na grama verde, formando grupos.\n40\nE todos se sentaram, formando grupos de cem e de cinquenta pessoas.\n41\nDepois Jesus pegou os cinco pães e os dois peixes, ergueu os olhos para o céu, pronunciou a bênção, partiu os pães e ia dando aos discípulos, para que os distribuíssem. Dividiu entre todos também os dois peixes.\n42\nTodos comeram, ficaram satisfeitos,\n43\ne recolheram doze cestos cheios de pedaços de pão e também dos peixes.\n44\nO número dos que comeram os pães era de cinco mil homens.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 6,34-44 (Lecionário II, pág. 140)"
+  },
+  "s18_qua_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "1Jo 4,11-18",
+   "day": "Quarta-feira (06/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Primeira Carta de São João 4,11-18\n11\nCaríssimos, se Deus nos amou assim, nós também devemos amar-nos uns aos outros.\n12\nNinguém jamais viu a Deus. Se nos amamos uns aos outros, Deus permanece conosco e seu amor é plenamente realizado entre nós.\n13\nA prova de que permanecemos com ele, e ele conosco, é que ele nos deu o seu Espírito.\n14\nE nós vimos, e damos testemunho, que o Pai enviou o seu Filho como Salvador do mundo.\n15\nTodo aquele que proclama que Jesus é o Filho de Deus, Deus permanece com ele, e ele com Deus.\n16\nE nós conhecemos o amor que Deus tem para conosco, e acreditamos nele. Deus é amor: quem permanece no amor, permanece com Deus, e Deus permanece com ele.\n17\nNisto se realiza plenamente o seu amor para conosco: em nós termos plena confiança no dia do julgamento, porque, tal como Jesus, nós somos neste mundo.\n18\nNo amor não há temor. Ao contrário, o perfeito amor lança fora o temor, pois o temor implica castigo, e aquele que teme não chegou à perfeição do amor.\nPalavra do Senhor.",
+   "title": "1ª Leitura — 1Jo 4,11-18 (Lecionário II, pág. 141)"
+  },
+  "s18_qua_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 71(72),1-2.10-11.12-13 (R. cf. 11)",
+   "day": "Quarta-feira (06/01)",
+   "text": "Salmo responsorial\nSl 71(72),1-2.10-11.12-13 (R. cf. 11)\nR. As nações de toda a terra, hão de adorar-vos, ó Senhor!\nDai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres. R.\nOs reis de Társis e das ilhas hão de vir e oferecer-lhe seus presentes e seus dons; e também os reis de Seba e de Sabá hão de trazer-lhe oferendas e tributos. Os reis de toda a terra hão de adorá-lo, e de todas as nações hão de servi-lo. R.\nLibertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará. R.",
+   "title": "Salmo Responsorial — Sl 71(72),1-2.10-11.12-13 (R. cf. 11) (Lecionário II, pág. 142)"
+  },
+  "s18_qua_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "cf. 1Tm 3,16",
+   "day": "Quarta-feira (06/01)",
+   "text": "Aclamação ao Evangelho\ncf. 1Tm 3,16\nR. Aleluia, Aleluia, Aleluia.\nV. Glória a vós, ó Cristo, anunciado às nações! Glória a vós, ó Cristo, acreditado no mundo!",
+   "title": "Aclamação ao Evangelho — cf. 1Tm 3,16"
+  },
+  "s18_qua_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 6,45-52",
+   "day": "Quarta-feira (06/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 6,45-52\nDepois de saciar os cinco mil homens,\n45\nJesus obrigou os discípulos a entrarem na barca e irem na frente para Betsaida, na outra margem, enquanto ele despedia a multidão.\n46\nLogo depois de se despedir deles, subiu ao monte para rezar.\n47\nAo anoitecer, a barca estava no meio do mar e Jesus sozinho em terra.\n48\nEle viu os discípulos cansados de remar, porque o vento era contrário. Então, pelas três da madrugada, Jesus foi até eles andando sobre as águas, e queria passar na frente deles.\n49\nQuando os discípulos o viram andando sobre o mar, pensaram que era um fantasma e começaram a gritar.\n50\nCom efeito, todos o tinham visto e ficaram assustados. Mas Jesus logo falou: “Coragem, sou eu! Não tenhais medo!”\n51\nEntão subiu com eles na barca. E o vento cessou. Mas os discípulos ficaram ainda mais espantados,\n52\nporque não tinham compreendido nada a respeito dos pães. O coração deles estava endurecido.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 6,45-52 (Lecionário II, pág. 142)"
+  },
+  "s18_qui_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "1Jo 4,19–5,4",
+   "day": "Quinta-feira (07/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Primeira Carta de São João 4,19–5,4\nCaríssimos,\n19\nquanto a nós, amamos a Deus porque ele nos amou primeiro.\n20\nSe alguém disser: “Amo a Deus”, mas entretanto odeia o seu irmão, é um mentiroso; pois quem não ama o seu irmão, a quem vê, não poderá amar a Deus, a quem não vê.\n21\nE este é o mandamento que dele recebemos: aquele que ama a Deus, ame também o seu irmão.\n5,1\nTodo o que crê que Jesus é o Cristo nasceu de Deus, e quem ama aquele que gerou alguém, amará também aquele que dele nasceu.\n2\nPodemos saber que amamos os filhos de Deus, quando amamos a Deus e guardamos os seus mandamentos.\n3\nPois isto é amar a Deus: observar os seus mandamentos. E os seus mandamentos não são pesados,\n4\npois todo o que nasceu de Deus vence o mundo. E esta é a vitória que venceu o mundo: a nossa fé.\nPalavra do Senhor.",
+   "title": "1ª Leitura — 1Jo 4,19–5,4 (Lecionário II, pág. 143)"
+  },
+  "s18_qui_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 71(72),1-2.14.15bc.17 (R. cf. 11)",
+   "day": "Quinta-feira (07/01)",
+   "text": "Salmo responsorial\nSl 71(72),1-2.14.15bc.17 (R. cf. 11)\nR. As nações de toda a terra hão de adorar-vos, ó Senhor!\nDai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres. R.\nHá de livrá-los da violência e opressão, pois vale muito o sangue deles a seus olhos! Hão de rezar também por ele sem cessar, bendizê-lo e honrá-lo cada dia. R.\nSeja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor! R.",
+   "title": "Salmo Responsorial — Sl 71(72),1-2.14.15bc.17 (R. cf. 11) (Lecionário II, pág. 144)"
+  },
+  "s18_qui_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "Lc 4,18",
+   "day": "Quinta-feira (07/01)",
+   "text": "Aclamação ao Evangelho\nLc 4,18\nR. Aleluia, Aleluia, Aleluia.\nV. O Senhor me enviou para anunciar aos pobres a Boa-Nova, e aos cativos proclamar a libertação.",
+   "title": "Aclamação ao Evangelho — Lc 4,18"
+  },
+  "s18_qui_ev": {
+   "momento": "Evangelho",
+   "referencia": "Lc 4,14-22a",
+   "day": "Quinta-feira (07/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Lucas 4,14-22a\nNaquele tempo,\n14\nJesus voltou para a Galileia, com a força do Espírito, e sua fama espalhou-se por toda a redondeza.\n15\nEle ensinava nas suas sinagogas e todos o elogiavam.\n16\nE veio à cidade de Nazaré, onde se tinha criado. Conforme seu costume, entrou na sinagoga no sábado, e levantou-se para fazer a leitura.\n17\nDeram-lhe o livro do profeta Isaías. Abrindo o livro, Jesus achou a passagem em que está escrito:\n18\n“O Espírito do Senhor está sobre mim, porque ele me consagrou com a unção para anunciar a Boa Nova aos pobres; enviou-me para proclamar a libertação aos cativos e aos cegos a recuperação da vista; para libertar os oprimidos\n19\ne para proclamar um ano da graça do Senhor”.\n20\nDepois fechou o livro, entregou-o ao ajudante, e sentou-se. Todos os que estavam na sinagoga tinham os olhos fixos nele.\n21\nEntão começou a dizer-lhes: “Hoje se cumpriu esta passagem da Escritura que acabastes de ouvir”.\n22a\nTodos davam testemunho a seu respeito, admirados com as palavras cheias de encanto que saíam da sua boca.\nPalavra da Salvação.",
+   "title": "Evangelho — Lc 4,14-22a (Lecionário II, pág. 144)"
+  },
+  "s18_sex_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "1Jo 5,5-13",
+   "day": "Sexta-feira (08/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Primeira Carta de São João 5,5-13\nCaríssimos,\n5\nquem é o vencedor do mundo, senão aquele que crê que Jesus é o Filho de Deus?\n6\nEste é o que veio pela água e pelo sangue: Jesus Cristo. (Não veio somente com a água, mas com a água e o sangue.) E o Espírito é que dá testemunho, porque o Espírito é a Verdade.\n7\nAssim, são três que dão testemunho:\n8\no Espírito, a água e o sangue; e os três são unânimes.\n9\nSe aceitamos o testemunho dos homens, o testemunho de Deus é maior. Este é o testemunho de Deus, pois ele deu testemunho a respeito de seu Filho.\n10\nAquele que crê no Filho de Deus tem este testemunho dentro de si. Aquele que não crê em Deus faz dele um mentiroso, porque não crê no testemunho que Deus deu a respeito de seu Filho.\n11\nE o testemunho é este: Deus nos deu a vida eterna, e esta vida está em seu Filho.\n12\nQuem tem o Filho, tem a vida; quem não tem o Filho não tem a vida.\n13\nEu vos escrevo estas coisas a vós que acreditastes no nome do Filho de Deus, para que saibais que possuís a vida eterna.\nPalavra do Senhor.",
+   "title": "1ª Leitura — 1Jo 5,5-13 (Lecionário II, pág. 145)"
+  },
+  "s18_sex_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 147(147B),12-13.14-15.19-20 (R. 12a)",
+   "day": "Sexta-feira (08/01)",
+   "text": "Salmo responsorial\nSl 147(147B),12-13.14-15.19-20 (R. 12a)\nR. Glorifica o Senhor, Jerusalém!\nGlorifica o Senhor, Jerusalém! Ó Sião, canta louvores ao teu Deus! Pois reforçou com segurança as tuas portas, e os teus filhos em teu seio abençoou; R.\na paz em teus limites garantiu e te dá como alimento a flor do trigo. Ele envia suas ordens para a terra, e a palavra que ele diz corre veloz. R.\nAnuncia a Jacó sua palavra, seus preceitos, suas leis a Israel. Nenhum povo recebeu tanto carinho, a nenhum outro revelou os seus preceitos. R.",
+   "title": "Salmo Responsorial — Sl 147(147B),12-13.14-15.19-20 (R. 12a) (Lecionário II, pág. 146)"
+  },
+  "s18_sex_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "cf. Mt 4,23",
+   "day": "Sexta-feira (08/01)",
+   "text": "Aclamação ao Evangelho\ncf. Mt 4,23\nR. Aleluia, Aleluia, Aleluia.\nV. Jesus pregava o Evangelho do Reino e curava toda espécie de doença no meio do povo.",
+   "title": "Aclamação ao Evangelho — cf. Mt 4,23"
+  },
+  "s18_sex_ev": {
+   "momento": "Evangelho",
+   "referencia": "Lc 5,12-16",
+   "day": "Sexta-feira (08/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Lucas 5,12-16\n12\nAconteceu que Jesus estava numa cidade, e havia aí um homem leproso. Vendo Jesus, o homem caiu a seus pés, e pediu: “Senhor, se queres, tu tens o poder de me purificar”.\n13\nJesus estendeu a mão, tocou nele, e disse: “Eu quero, fica purificado”. E, imediatamente, a lepra o deixou.\n14\nE Jesus recomendou-lhe: “Não digas nada a ninguém. Vai mostrar-te ao sacerdote e oferece pela purificação o prescrito por Moisés como prova de tua cura”.\n15\nNão obstante, sua fama ia crescendo, e numerosas multidões acorriam para ouvi-lo e serem curadas de suas enfermidades.\n16\nEle, porém, se retirava para lugares solitários e se entregava à oração.\nPalavra da Salvação.",
+   "title": "Evangelho — Lc 5,12-16 (Lecionário II, pág. 147)"
+  },
+  "s18_dom_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "Is 42,1-4.6-7",
+   "day": "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+   "text": "PRIMEIRA LEITURA\nLeitura do Livro do Profeta Isaías 42,1-4.6-7\nAssim fala o Senhor:\n1\n“Eis o meu servo – eu o recebo; eis o meu eleito – nele se compraz minh’alma; pus meu espírito sobre ele, ele promoverá o julgamento das nações.\n2\nEle não clama nem levanta a voz, nem se faz ouvir pelas ruas.\n3\nNão quebra uma cana rachada nem apaga um pavio que ainda fumega; mas promoverá o julgamento para obter a verdade.\n4\nNão esmorecerá nem se deixará abater, enquanto não estabelecer a justiça na terra; os países distantes esperam seus ensinamentos.\n6\nEu, o Senhor, te chamei para a justiça e te tomei pela mão; eu te formei e te constituí como o centro de aliança do povo, luz das nações,\n7\npara abrires os olhos dos cegos, tirares os cativos da prisão, livrar do cárcere os que vivem nas trevas”.\nPalavra do Senhor.",
+   "title": "1ª Leitura — Is 42,1-4.6-7 (Lecionário I, pág. 418)"
+  },
+  "s18_dom_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)",
+   "day": "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+   "text": "Salmo responsorial\nSl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)\nR. Que o Senhor abençoe, com a paz, o seu povo!\nFilhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento! R.\nEis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa. R.\nSua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre! R.",
+   "title": "Salmo Responsorial — Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b) (Lecionário I, pág. 418)"
+  },
+  "s18_dom_l2": {
+   "momento": "2ª Leitura",
+   "referencia": "At 10,34-38",
+   "day": "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+   "text": "SEGUNDA LEITURA\nLeitura dos Atos dos Apóstolos 10,34-38\nNaqueles dias:\n34\nPedro tomou a palavra e disse: “De fato, estou compreendendo que Deus não faz distinção entre as pessoas.\n35\nPelo contrário, ele aceita quem o teme e pratica a justiça, qualquer que seja a nação a que pertença.\n36\nDeus enviou sua palavra aos israelitas e lhes anunciou a Boa-nova da paz, por meio de Jesus Cristo, que é o Senhor de todos.\n37\nVós sabeis o que aconteceu em toda a Judeia, a começar pela Galileia, depois do batismo pregado por João:\n38\ncomo Jesus de Nazaré foi ungido por Deus com o Espírito Santo e com poder. Ele andou por toda a parte, fazendo o bem e curando a todos os que estavam dominados pelo demônio; porque Deus estava com ele”.\nPalavra do Senhor.",
+   "title": "2ª Leitura — At 10,34-38 (Lecionário I, pág. 419)"
+  },
+  "s18_dom_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "cf. Mc 9,7",
+   "day": "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+   "text": "Aclamação ao Evangelho\ncf. Mc 9,7\nR. Aleluia, Aleluia, Aleluia.\nV. Abriram-se os céus e fez-se ouvir a voz do Pai: Eis meu Filho muito amado; escutai-o, todos vós!",
+   "title": "Aclamação ao Evangelho — cf. Mc 9,7"
+  },
+  "s18_dom_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 1,7-11",
+   "day": "Fim de Semana (09 e 10/01) — Batismo do Senhor",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 1,7-11\nNaquele tempo,\n7\nJoão pregava, dizendo: “Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias.\n8\nEu vos batizei com água, mas ele vos batizará com o Espírito Santo”.\n9\nNaqueles dias, Jesus veio de Nazaré da Galileia, e foi batizado por João no rio Jordão.\n10\nE logo, ao sair da água, viu o céu se abrindo, e o Espírito, como pomba, descer sobre ele.\n11\nE do céu veio uma voz: “Tu és o meu Filho amado, em ti ponho meu bem-querer”.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 1,7-11 (Lecionário I, pág. 420)"
+  }
+ },
+ "antifonas": {
+  "antifonas_18": {
+   "title": "Antífonas, Aclamação e Citações para a transmissão — Batismo do Senhor (09 e 10/01/2027)",
+   "items": [
+    {
+     "label": "Antífona de Entrada",
+     "reference": "Missal Romano — Cf. Mt 3,16-17",
+     "text": "Batizado o Senhor, os céus se abriram e, como uma pomba, o Espírito pairou sobre ele. Então a voz do Pai se fez ouvir: Este é o meu Filho dileto, nele está todo o meu amor."
+    },
+    {
+     "label": "Aclamação ao Evangelho",
+     "reference": "cf. Mc 9,7",
+     "text": "R. Aleluia, Aleluia, Aleluia.\nV. Abriram-se os céus e fez-se ouvir a voz do Pai: Eis meu Filho muito amado; escutai-o, todos vós!"
+    },
+    {
+     "label": "Antífona de Comunhão",
+     "options": [
+      {
+       "reference": "Missal Romano — Cf. Jo 1,32-34",
+       "text": "Eis aquele de quem João dizia: Eu vi, e dou testemunho: este é o Filho de Deus!"
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "label": "Salmo Responsorial",
+     "text": "Que o Senhor abençoe, com a paz, o seu povo! Filhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento! R. Eis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa. R. Sua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre! R."
+    }
+   ]
+  }
+ },
+ "roteiros": {
+  "roteiro_17": {
+   "tipo": "roteiro",
+   "titulo": "Roteiro — Batismo do Senhor — 9 e 10/01/2027",
+   "fonte": "semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
+   "cabecalho": "● BATISMO DO SENHOR – FESTA – 9 E 10 JANEIRO 2027 – ANO B – COR BRANCA",
+   "secoes": [
+    {
+     "titulo": "Orientações",
+     "linhas": [
+      [
+       "Orientação",
+       "Festa do Batismo do Senhor, que encerra o Tempo do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Batismo do Senhor (pág. 159). Rito da bênção e aspersão da água (Missal, Apêndice II, pág. 1224) no lugar do Ato Penitencial, recordando o nosso Batismo. Bênção Solene da Epifania do Senhor (pág. 580), própria do Tempo do Natal."
+      ],
+      [
+       "Orientação",
+       "Aspersão: preparar 4 caldeiras e 4 aspersórios. A Ornamentação prepara os 4 aspersórios com fita branca; os MESC preparam as 4 caldeiras, já com água antes do início da Missa, e escolhem 3 ministros (ou 2, quando houver diácono) para auxiliar o sacerdote na aspersão. Ao chegarem ao presbitério, eles pegam as caldeiras e os aspersórios na credência e os levam ao sacerdote para a bênção da água e a aspersão do povo."
+      ],
+      [
+       "Orientação",
+       "Procissão de entrada: cruz processional entre duas velas, diácono com o Evangeliário, coroinhas que servem o altar e sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão."
+      ],
+      [
+       "Orientação",
+       "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."
+      ],
+      [
+       "Orientação",
+       "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."
+      ],
+      [
+       "Orientação",
+       "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITOS INICIAIS",
+     "linhas": [
+      [
+       "Orientação",
+       "Antes do canto de entrada, o comentarista saúda a assembleia:"
+      ],
+      [
+       "Comentarista",
+       "Louvado seja Nosso Senhor Jesus Cristo!"
+      ],
+      [
+       "Todos",
+       "Para sempre seja louvado."
+      ],
+      [
+       "Orientação",
+       "O comentarista apresenta as intenções da Missa."
+      ],
+      [
+       "Orientação",
+       "Missas com transmissão (sábado e domingo, 18h30 – Igreja Matriz):"
+      ],
+      [
+       "Comentarista",
+       "As intenções desta Santa Missa são: (ler as intenções); por todas as intenções deixadas nos comentários das redes sociais e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."
+      ],
+      [
+       "Orientação",
+       "Demais Missas (sem transmissão):"
+      ],
+      [
+       "Comentarista",
+       "As intenções desta Santa Missa são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."
+      ],
+      [
+       "Orientação",
+       "Monição inicial:"
+      ],
+      [
+       "Comentarista",
+       "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! Nesta Missa, encerramos o Tempo do Natal com a festa do Batismo do Senhor. No Jordão, Jesus é batizado e o Pai o proclama seu Filho amado. Nele recebemos a filiação adotiva: somos filhos do mesmo Pai de bondade e infinita misericórdia e, por isso, somos todos irmãos. A bênção e a aspersão da água recordarão o nosso Batismo. Com alegria, acompanhemos a procissão de entrada, cantando."
+      ],
+      [
+       "Cantores",
+       "Canto de Entrada"
+      ],
+      [
+       "Orientação",
+       "Terminado o canto de entrada, o sacerdote beija o altar e vai à cadeira."
+      ],
+      [
+       "Sacerdote",
+       "Em nome do Pai ✠ e do Filho e do Espírito Santo."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."
+      ],
+      [
+       "Todos",
+       "Bendito seja Deus que nos reuniu no amor de Cristo."
+      ],
+      [
+       "Orientação",
+       "RITO DA BÊNÇÃO E ASPERSÃO DA ÁGUA (Missal, Apêndice II, pág. 1224) – substitui o Ato Penitencial. O sacerdote, de pé junto à cadeira, voltado para o povo, tendo diante de si a água que vai ser abençoada, convida o povo a rezar:"
+      ],
+      [
+       "Sacerdote",
+       "Meus irmãos e minhas irmãs, invoquemos o Senhor nosso Deus, para que abençoe esta água que vai ser aspergida sobre nós, recordando o nosso Batismo. Que ele se digne ajudar-nos, para permanecermos fiéis ao Espírito que recebemos."
+      ],
+      [
+       "Orientação",
+       "Após um momento de silêncio, o sacerdote prossegue de mãos unidas:"
+      ],
+      [
+       "Sacerdote",
+       "Deus eterno e todo-poderoso, pela água, fonte de vida e princípio de purificação, quisestes lavar-nos do pecado e dar-nos o prêmio da vida eterna. Neste dia que vos é consagrado, nós vos pedimos que vos digneis abençoar ✠ esta água, para que ela seja sinal da vossa proteção. Renovai em nós a fonte viva da vossa graça, e libertai-nos por ela de todo mal do espírito e do corpo, para que possamos nos aproximar de vós com o coração puro e receber dignamente a vossa salvação. Por Cristo, nosso Senhor."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Orientação",
+       "O sacerdote asperge a si mesmo, os ministros e o povo, percorrendo a igreja, auxiliado pelos MESC com as caldeiras e os aspersórios."
+      ],
+      [
+       "Cantores",
+       "Canto de aspersão"
+      ],
+      [
+       "Orientação",
+       "Retornando à cadeira e terminado o canto, o sacerdote, de pé, voltado para o povo, diz, de mãos unidas:"
+      ],
+      [
+       "Sacerdote",
+       "Deus todo-poderoso nos purifique dos nossos pecados e, pela celebração desta Eucaristia, nos torne dignos da mesa do seu reino."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Orientação",
+       "Seguem-se as invocações Senhor, tende piedade de nós (Kýrie, eléison):"
+      ],
+      [
+       "Sacerdote",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Sacerdote",
+       "Cristo, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Cristo, tende piedade de nós."
+      ],
+      [
+       "Sacerdote",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Cantores e Todos",
+       "“Glória a Deus nas alturas” ."
+      ],
+      [
+       "Sacerdote",
+       "Oremos."
+      ],
+      [
+       "Orientação",
+       "Todos rezam em silêncio por alguns instantes (IGMR 54)."
+      ],
+      [
+       "Sacerdote",
+       "Oração da Coleta (pág. 158)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "LITURGIA DA PALAVRA",
+     "linhas": [
+      [
+       "Leitor",
+       "Is 42,1-4.6-7"
+      ],
+      [
+       "Leitor",
+       "Palavra do Senhor."
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Orientação",
+       "Breve silêncio para meditar a Palavra (IGMR 56)."
+      ],
+      [
+       "Salmista",
+       "Salmo Responsorial Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)"
+      ],
+      [
+       "Leitor",
+       "At 10,34-38"
+      ],
+      [
+       "Leitor",
+       "Palavra do Senhor."
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Cantores e Todos",
+       "Aclamação ao Evangelho ."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "O Senhor esteja convosco."
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Proclamação do Evangelho de Jesus Cristo segundo Marcos."
+      ],
+      [
+       "Todos",
+       "Glória a vós, Senhor."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Mc 1,7-11"
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Palavra da Salvação."
+      ],
+      [
+       "Todos",
+       "Glória a vós, Senhor."
+      ],
+      [
+       "Sacerdote / Diácono",
+       "Homilia."
+      ],
+      [
+       "Sacerdote / Diácono",
+       "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."
+      ],
+      [
+       "Todos",
+       "Para sempre seja louvado."
+      ],
+      [
+       "Orientação",
+       "Breve silêncio depois da homilia (IGMR 66)."
+      ],
+      [
+       "Orientação",
+       "Às palavras «que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria», todos se inclinam."
+      ],
+      [
+       "Sacerdote e Todos",
+       "(Profissão de fé – Símbolo dos Apóstolos; pode ser substituído pelo Símbolo Niceno-Constantinopolitano, próprio do domingo)\nCreio em Deus Pai todo-poderoso, criador do céu e da terra; e em Jesus Cristo, seu único Filho, Nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos; creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."
+      ],
+      [
+       "Sacerdote",
+       "Faz a introdução às preces."
+      ],
+      [
+       "Diácono / Leitor",
+       "Conforme formulário de preces para cada horário."
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "LITURGIA EUCARÍSTICA",
+     "linhas": [
+      [
+       "Comentarista",
+       "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."
+      ],
+      [
+       "Cantores",
+       "Canto das Oferendas"
+      ],
+      [
+       "Sacerdote",
+       "Preparação das oferendas."
+      ],
+      [
+       "Sacerdote",
+       "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."
+      ],
+      [
+       "Todos",
+       "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."
+      ],
+      [
+       "Sacerdote",
+       "Oração sobre as Oferendas (pág. 159)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "O Senhor esteja convosco."
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Sacerdote",
+       "Corações ao alto."
+      ],
+      [
+       "Todos",
+       "O nosso coração está em Deus."
+      ],
+      [
+       "Sacerdote",
+       "Demos graças ao Senhor, nosso Deus."
+      ],
+      [
+       "Todos",
+       "É nosso dever e nossa salvação."
+      ],
+      [
+       "Sacerdote",
+       "Prefácio do Batismo do Senhor (pág. 159)"
+      ],
+      [
+       "Sacerdote",
+       "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso.\nHoje, nas águas do rio Jordão, revelais o novo Batismo com sinais admiráveis: pela voz descida do céu, fazeis o mundo acreditar que vosso Verbo habita entre os seres humanos; e, pelo Espírito Santo, descendo em forma de pomba, fazeis saber que vosso Servo, Jesus Cristo, foi ungido com o óleo da alegria e enviado para evangelizar os pobres.\nPor isso, hoje e sempre, nós nos unimos aos anjos e a todos os santos do céu, e proclamamos na terra a vossa glória, cantando a uma só voz:"
+      ],
+      [
+       "Todos",
+       "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"
+      ],
+      [
+       "Sacerdote",
+       "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."
+      ],
+      [
+       "Todos",
+       "Enviai o vosso Espírito Santo!"
+      ],
+      [
+       "Sacerdote",
+       "Estando para ser entregue e abraçando livremente a paixão, Jesus tomou o pão, pronunciou a bênção de ação de graças, partiu e o deu a seus discípulos, dizendo:\nTOMAI, TODOS E COMEI: ISTO É O MEU CORPO, QUE SERÁ ENTREGUE POR VÓS.\nDo mesmo modo, no fim da Ceia, ele tomou o cálice em suas mãos e, dando graças novamente, o entregou a seus discípulos, dizendo:\nTOMAI, TODOS E BEBEI: ESTE É O CÁLICE DO MEU SANGUE, O SANGUE DA NOVA E ETERNA ALIANÇA, QUE SERÁ DERRAMADO POR VÓS E POR TODOS PARA REMISSÃO DOS PECADOS. FAZEI ISTO EM MEMÓRIA DE MIM.\nMistério da fé e do amor!"
+      ],
+      [
+       "Todos",
+       "Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!"
+      ],
+      [
+       "Sacerdote",
+       "Celebrando, pois, o memorial da morte e ressurreição do vosso Filho, nós vos oferecemos, ó Pai, o Pão da vida e o Cálice da salvação; e vos agradecemos porque nos tornastes dignos de estar aqui na vossa presença e vos servir."
+      ],
+      [
+       "Todos",
+       "Aceitai, ó Senhor, a nossa oferta!"
+      ],
+      [
+       "Sacerdote",
+       "Suplicantes, vos pedimos que, participando do Corpo e Sangue de Cristo, sejamos reunidos pelo Espírito Santo num só corpo."
+      ],
+      [
+       "Todos",
+       "O Espírito nos una num só corpo!"
+      ],
+      [
+       "Sacerdote",
+       "Lembrai-vos, ó Pai, da vossa Igreja que se faz presente pelo mundo inteiro; e aqui convocada no dia em que Cristo venceu a morte e nos fez participantes de sua vida imortal; que ela cresça na caridade, em comunhão com o Papa Leão, com o nosso Bispo Geremias, os bispos do mundo inteiro, os presbíteros, os diáconos e todos os ministros do vosso povo."
+      ],
+      [
+       "Todos",
+       "Lembrai-vos, ó Pai, da vossa Igreja!"
+      ],
+      [
+       "Sacerdote",
+       "Lembrai-vos também, na vossa misericórdia, dos nossos irmãos e irmãs que adormeceram na esperança da ressurreição e de todos os que partiram desta vida; acolhei-os junto a vós na luz da vossa face."
+      ],
+      [
+       "Todos",
+       "Concedei-lhes, ó Senhor, a luz eterna!"
+      ],
+      [
+       "Sacerdote",
+       "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."
+      ],
+      [
+       "Sacerdote",
+       "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITO DA COMUNHÃO",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Obedientes à palavra do Salvador e formados por seu divino ensinamento, ousamos dizer:"
+      ],
+      [
+       "Todos",
+       "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal."
+      ],
+      [
+       "Sacerdote",
+       "Livrai-nos de todos os males, ó Pai, e dai-nos hoje a vossa paz. Ajudados pela vossa misericórdia, sejamos sempre livres do pecado e protegidos de todos os perigos, enquanto aguardamos a feliz esperança e a vinda do nosso Salvador, Jesus Cristo."
+      ],
+      [
+       "Todos",
+       "Vosso é o Reino, o poder e a glória para sempre."
+      ],
+      [
+       "Sacerdote",
+       "Senhor Jesus Cristo, dissestes aos vossos Apóstolos: Eu vos deixo a paz, eu vos dou a minha paz. Não olheis os nossos pecados, mas a fé que anima vossa Igreja; dai-lhe, segundo o vosso desejo, a paz e a unidade. Vós que sois Deus com o Pai e o Espírito Santo."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "A paz do Senhor esteja sempre convosco."
+      ],
+      [
+       "Todos",
+       "O amor de Cristo nos uniu."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "(Opcional – abraço da paz) Irmãos e irmãs, saudai-vos em Cristo Jesus."
+      ],
+      [
+       "Orientação",
+       "Se houver o abraço da paz, cada um saúda sobriamente apenas quem está mais próximo (IGMR 82)."
+      ],
+      [
+       "Orientação",
+       "Fração do pão: enquanto o sacerdote parte o pão, canta-se ou diz-se o Cordeiro de Deus, repetindo-o enquanto durar a fração (IGMR 83)."
+      ],
+      [
+       "Todos",
+       "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus que tirais o pecado do mundo, dai-nos a paz."
+      ],
+      [
+       "Sacerdote",
+       "Felizes os convidados para a Ceia do Senhor. Eis o Cordeiro de Deus, que tira o pecado do mundo."
+      ],
+      [
+       "Todos",
+       "Senhor, eu não sou digno/a de que entreis em minha morada, mas dizei uma palavra e serei salvo/a."
+      ],
+      [
+       "Orientação",
+       "Comunhão do sacerdote (em silêncio)."
+      ],
+      [
+       "Comentarista",
+       "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."
+      ],
+      [
+       "Cantores",
+       "Canto da Comunhão ."
+      ],
+      [
+       "Orientação",
+       "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."
+      ],
+      [
+       "Sacerdote",
+       "Oremos."
+      ],
+      [
+       "Sacerdote",
+       "Oração depois da Comunhão (pág. 160)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITOS DE ENCERRAMENTO",
+     "linhas": [
+      [
+       "Pároco / Diácono / Comentarista",
+       "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."
+      ],
+      [
+       "Sacerdote",
+       "Bênção dos pães (quando houver)."
+      ],
+      [
+       "Sacerdote",
+       "Nossa Senhora Auxiliadora!"
+      ],
+      [
+       "Todos",
+       "Rogai por nós."
+      ],
+      [
+       "Sacerdote",
+       "O Senhor esteja convosco!"
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Orientação",
+       "Bênção Solene:"
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Inclinai-vos para receber a bênção."
+      ],
+      [
+       "Sacerdote",
+       "Bênção Solene – Epifania do Senhor (pág. 580)\nDeus, que vos chamou das trevas à sua luz admirável, derrame benigno sobre vós as suas bênçãos e confirme os vossos corações na fé, na esperança e na caridade."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "Porque seguis confiantes o Cristo, que hoje se manifestou ao mundo como luz que ilumina as trevas, Deus vos torne também uma luz para vossos irmãos e irmãs."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "Terminada a vossa peregrinação, possais chegar ao Cristo Senhor, luz da luz, que os magos procuravam guiados pela estrela e com grande alegria encontraram."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "E a bênção de Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo, desça sobre vós e permaneça para sempre."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Cantores",
+       "Canto Final."
+      ]
+     ]
+    }
+   ],
+   "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
+   "pdfHash": "8ef8dea900b1c07b"
+  },
+  "preces_17": {
+   "tipo": "preces",
+   "titulo": "Preces — Batismo do Senhor",
+   "fonte": "semanas/2027-01-04/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.docx",
+   "cabecalho": "● PRECES – BATISMO DO SENHOR – 9 E 10 JANEIRO 2027",
+   "formularios": [
+    {
+     "titulo": "Data: 09/01/2027 — Horário: Sábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) – I Vésperas",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Oremos a nosso Redentor, que quis ser batizado por João no rio Jordão; e digamos:"
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, servo de Deus, em quem o Pai põe todo o seu agrado, enviai sobre nós o vosso Espírito, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, Eleito de Deus, que não quebrais o caniço rachado nem apagais a mecha que ainda fumega, tende compaixão de todos os que vos procuram de coração sincero, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, Filho de Deus, a quem o Pai escolheu pela Nova Aliança para ser a luz das nações, abri, nas águas do batismo, os olhos dos que ainda não têm fé, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Todos / Telão",
+       "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "Data: 10/01/2027 — Horário: Domingo 09h00 e 11h00 – Laudes",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Oremos a nosso Redentor, que quis ser batizado por João no rio Jordão; e digamos:"
+      ],
+      [
+       "Todos",
+       "R. Senhor, tende piedade de nós."
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, que recebestes o batismo de vosso servo João para nos ensinar o caminho da humildade, concedei-nos o espírito de humildade no serviço para com todos, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, tende piedade de nós."
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, que pelo vosso batismo nos purificastes de todo pecado e nos tornastes filhos de Deus Pai, concedei o espírito de adoção filial a todos os que vos buscam, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, tende piedade de nós."
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, que pelo vosso batismo santificastes a criação inteira e abristes aos batizados as portas da conversão, fazei de nós mensageiros do vosso Evangelho por todo o mundo, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, tende piedade de nós."
+      ],
+      [
+       "Todos / Telão",
+       "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "Data: 10/01/2027 — Horário: Domingo 18h30 – II Vésperas",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Oremos a nosso Redentor, que quis ser batizado por João no rio Jordão; e digamos:"
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, servo de Deus, em quem o Pai põe todo o seu agrado, enviai sobre nós o vosso Espírito, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, Eleito de Deus, que não quebrais o caniço rachado nem apagais a mecha que ainda fumega, tende compaixão de todos os que vos procuram de coração sincero, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Cristo, Filho de Deus, a quem o Pai escolheu pela Nova Aliança para ser a luz das nações, abri, nas águas do batismo, os olhos dos que ainda não têm fé, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, enviai-nos vosso Espírito!"
+      ],
+      [
+       "Todos / Telão",
+       "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    }
+   ],
+   "pdf": "semanas/2027-01-04/pdf/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.pdf",
+   "pdfHash": "0be74117ee4b911d"
+  }
+ }
+}

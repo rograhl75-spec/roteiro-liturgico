@@ -206,5 +206,35 @@ window.antifonasData = {
         "text": "Viemos do Oriente adorar o Rei."
       }
     ]
+  },
+  "antifonas_18": {
+    "title": "Antífonas, Aclamação e Citações para a transmissão — Batismo do Senhor (09 e 10/01/2027)",
+    "items": [
+      {
+        "label": "Antífona de Entrada",
+        "reference": "Missal Romano — Cf. Mt 3,16-17",
+        "text": "Batizado o Senhor, os céus se abriram e, como uma pomba, o Espírito pairou sobre ele. Então a voz do Pai se fez ouvir: Este é o meu Filho dileto, nele está todo o meu amor."
+      },
+      {
+        "label": "Aclamação ao Evangelho",
+        "reference": "cf. Mc 9,7",
+        "text": "R. Aleluia, Aleluia, Aleluia.\nV. Abriram-se os céus e fez-se ouvir a voz do Pai: Eis meu Filho muito amado; escutai-o, todos vós!"
+      },
+      {
+        "label": "Antífona de Comunhão",
+        "options": [
+          {
+            "reference": "Missal Romano — Cf. Jo 1,32-34",
+            "text": "Eis aquele de quem João dizia: Eu vi, e dou testemunho: este é o Filho de Deus!"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "label": "Salmo Responsorial",
+        "text": "Que o Senhor abençoe, com a paz, o seu povo! Filhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento! R. Eis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa. R. Sua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre! R."
+      }
+    ]
   }
 };
