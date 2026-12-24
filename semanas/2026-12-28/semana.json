@@ -1275,7 +1275,6 @@
    "botao": "📖 Roteiro — Santa Maria, Mãe de Deus",
    "fonte": "semanas/2026-12-28/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.docx",
    "pdf": "semanas/2026-12-28/pdf/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.pdf",
-   "pdfHash": "886d58f9583705c0",
    "cabecalho": "● SANTA MARIA, MÃE DE DEUS – SOLENIDADE – 1º DE JANEIRO DE 2027 – OITAVA DO NATAL – COR BRANCA",
    "secoes": [
     {
@@ -1424,7 +1423,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração da Coleta."
       ],
       [
        "Sacerdote",
@@ -1481,7 +1480,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."
       ],
       [
        "Diácono / Sacerdote",
@@ -1578,7 +1577,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."
       ],
       [
        "Sacerdote",
@@ -1611,10 +1610,6 @@
       [
        "Todos",
        "É nosso dever e nossa salvação."
-      ],
-      [
-       "Orientação",
-       "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."
       ],
       [
        "Sacerdote",
@@ -1795,7 +1790,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."
       ],
       [
        "Sacerdote",
@@ -1833,6 +1828,10 @@
       [
        "Todos",
        "Ele está no meio de nós."
+      ],
+      [
+       "Orientação",
+       "Missa solene: fundo musical ao teclado durante a Bênção Solene."
       ],
       [
        "Orientação",
@@ -1888,7 +1887,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "pdfHash": "58662d78f206be61"
   },
   "preces_16_deum": {
    "tipo": "preces",
@@ -2958,7 +2958,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração da Coleta."
       ],
       [
        "Sacerdote",
@@ -3015,7 +3015,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."
       ],
       [
        "Diácono / Sacerdote",
@@ -3124,7 +3124,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."
       ],
       [
        "Sacerdote",
@@ -3157,10 +3157,6 @@
       [
        "Todos",
        "É nosso dever e nossa salvação."
-      ],
-      [
-       "Orientação",
-       "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."
       ],
       [
        "Sacerdote",
@@ -3325,7 +3321,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."
       ],
       [
        "Sacerdote",
@@ -3363,6 +3359,10 @@
       [
        "Todos",
        "Ele está no meio de nós."
+      ],
+      [
+       "Orientação",
+       "Missa solene: fundo musical ao teclado durante a Bênção Solene."
       ],
       [
        "Orientação",
@@ -3419,7 +3419,7 @@
      ]
     }
    ],
-   "pdfHash": "48409494db795d6f"
+   "pdfHash": "8516244e6028f517"
   }
  }
 }
