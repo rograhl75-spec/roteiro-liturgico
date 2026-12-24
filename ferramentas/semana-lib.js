@@ -947,6 +947,18 @@
       const doRoteiro = missalRoteiroPorDia[domingo] || { missal: {}, cor: null };
       const missalSabado = missalRoteiroPorDia[sabado];
       nomeDomingo = nomeCelebracao(infoDomingo.linhaCelebracao);
+      // Botões dos roteiros/preces próprios de um horário do fim de semana: identificam a celebração
+      // (ex.: «📖 Roteiro — Sagrada Família · Domingo 18h30 · Missa solene»).
+      const curto = nomeDomingo.replace(/\s*\([^)]*\)/g, "").trim();
+      for (const [chave, doc] of Object.entries(roteiros)) {
+        if (!chave.startsWith(`roteiro_${legado}_`) && !chave.startsWith(`preces_${legado}_`)) continue;
+        if (!doc.missas || !doc.missas.some((m) => m.data >= sabado) || !doc.botao || doc.botao.includes(curto)) continue;
+        doc.botao = doc.botao.replace(/ — /, ` — ${curto} · `);
+      }
+      for (const b of botoesPorDia[sabado] || []) {
+        const doc = roteiros[`${b.tipo}_${legado}_${b.chave}`];
+        if (doc && doc.missas && b.rotulo && !b.rotulo.includes(curto)) b.rotulo = b.rotulo.replace(/ — /, ` — ${curto} · `);
+      }
       const datas = `${Number(sabado.slice(8))} e ${Number(domingo.slice(8))}`;
       const rotuloDia = `Fim de Semana (${sabado.slice(8)} e ${dataCurta(domingo)}) — ${nomeDomingo}`;
       const missal = { ...doIndice.missal, ...doRoteiro.missal };
@@ -1000,6 +1012,7 @@
       shortTitle: `${periodo} — ${nomeDomingo || 'Programação'}`,
       fullTitle: `Semana de ${periodo} de ${domingo.slice(0, 4)} — ${[...destaques, nomeDomingo].filter(Boolean).join(' e ')}`,
       roteiroLabel: `📖 Roteiro — ${nomeDomingo || 'Domingo'}${roteiros[`roteiro_${legado}`] && roteiros[`roteiro_${legado}`].missas ? ' (demais Missas)' : ''}`,
+      precesLabel: `🙏 Preces — ${nomeDomingo || 'Domingo'}${roteiros[`preces_${legado}`] && roteiros[`preces_${legado}`].missas ? ' (demais Missas)' : ''}`,
       roteiroExtras: extras.roteiro,
       precesExtras: extras.preces,
       nota: `Leituras conforme “${entrada.leituras.nome}”; escala conforme ${escala.origem === "app" ? "o controle de escala da paróquia" : "a planilha de escala da paróquia"}; páginas do Missal conforme os roteiros e o índice do Missal Romano.`,

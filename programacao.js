@@ -263,6 +263,7 @@
       shortTitle: semana.shortTitle,
       fullTitle: semana.fullTitle,
       roteiroLabel: semana.roteiroLabel,
+      precesLabel: semana.precesLabel,
       roteiroExtras: semana.roteiroExtras || [],
       precesExtras: semana.precesExtras || [],
       selecaoLeituras,

@@ -440,6 +440,7 @@ function updateRoteiroButtons(week) {
   }
   const precesButton = document.getElementById('btn-preces-principal');
   if (precesButton) {
+    precesButton.textContent = week.precesLabel || '🙏 Preces';
     precesButton.hidden = !documents[`preces_${week.legacyWeek}`];
   }
   const reflexoesButton = document.getElementById('btn-reflexoes');

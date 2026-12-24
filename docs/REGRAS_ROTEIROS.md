@@ -63,7 +63,8 @@
     - **Publicação**: na ferramenta *Montar a semana*, marcar o arquivo como «Roteiro de outra celebração», escolher o **dia** e digitar o **horário** na coluna «Horário da Missa» (ex.: `18h30`; vários: `18h30 e 19h00`). O roteiro passa a guardar as Missas a que se destina (`"missas": [{ data, hora, local }]`), e a página mostra:
       - na escala do dia, em cada Missa, o botão **«⭐ Roteiro próprio desta Missa»** (amarelo) ou **«📖 Roteiro das demais Missas»** (azul), que abre o roteiro certo;
       - no topo do roteiro, uma **faixa amarela** — «Roteiro próprio desta Missa: Sábado, 05/12 — 18h30 (Igreja Matriz)»; o roteiro principal mostra «Este roteiro vale para as demais Missas» com os horários;
-      - na barra do topo, o botão com o horário — «📖 Roteiro — Sábado 18h30 · ECC» — e o principal como «… (demais Missas)».
+      - na barra do topo, o botão identifica **a celebração** e o horário — «📖 Roteiro — Sagrada Família de Jesus, Maria e José · Domingo 18h30 · Missa solene» — e o principal como «📖 Roteiro — <celebração> (demais Missas)»;
+      - o botão das **preces** do fim de semana também identifica a celebração — «🙏 Preces — <celebração do domingo>» —, como os das solenidades em dia de semana («🙏 Preces — Natal – Missa da Noite»); nunca só «Preces».
 
 15. **Transmissão (redes sociais)**: são transmitidas **somente** as Missas de **sábado às 18h30** e de **domingo às 18h30** (Igreja Matriz), **durante a semana, as solenidades**, e as **Missas dos sacramentos da catequese** (Crisma e Primeira Eucaristia, em qualquer horário — regra 17). Por isso, nas intenções:
     - **solenidade em dia de semana** (ex.: Imaculada Conceição, Natal, Santa Maria Mãe de Deus) e **roteiro próprio** de sábado ou domingo 18h30 (regra 14): somente «Missa com transmissão»;

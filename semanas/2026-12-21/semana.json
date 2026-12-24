@@ -6,6 +6,7 @@
  "shortTitle": "21 a 27 de dezembro — Natal do Senhor e Sagrada Família",
  "fullTitle": "Semana de 21 a 27 de dezembro de 2026 — Natal do Senhor e Sagrada Família de Jesus, Maria e José",
  "roteiroLabel": "📖 Roteiro — Sagrada Família de Jesus, Maria e José (demais Missas)",
+ "precesLabel": "🙏 Preces — Sagrada Família de Jesus, Maria e José",
  "roteiroExtras": [
   "natal_noite",
   "natal_dia",
@@ -3029,7 +3030,11 @@
       ],
       [
        "Orientação",
-       "Todos rezam a Oração do Jubileu de Diamante (telão)."
+       "Todos rezam a Oração do Jubileu de Diamante – 60 anos da Paróquia (também no telão):"
+      ],
+      [
+       "Todos",
+       "Deus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"
       ],
       [
        "Sacerdote",
@@ -3058,13 +3063,13 @@
    "cartao": true,
    "botao": "🕯️ Bênção do presépio e ritos da Noite",
    "pdf": "semanas/2026-12-21/pdf/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.pdf",
-   "pdfHash": "7bbc95391d83fa73"
+   "pdfHash": "c51887cdc3dd6cab"
   },
   "roteiro_15_solene": {
    "tipo": "roteiro",
    "titulo": "Roteiro — Sagrada Família de Jesus, Maria e José — Domingo 18h30 (Missa solene) — 27/12/2026",
    "fonte": "semanas/2026-12-21/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.docx",
-   "botao": "📖 Roteiro — Domingo 18h30 · Missa solene",
+   "botao": "📖 Roteiro — Sagrada Família · Domingo 18h30 · Missa solene",
    "missas": [
     {
      "data": "2026-12-27",
@@ -3072,6 +3077,7 @@
      "local": "Igreja Matriz"
     }
    ],
+   "pdf": "semanas/2026-12-21/pdf/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.pdf",
    "cabecalho": "● SAGRADA FAMÍLIA DE JESUS, MARIA E JOSÉ – FESTA – DOMINGO, 27 DE DEZEMBRO DE 2026 – 18h30 – IGREJA MATRIZ – ANO B – COR BRANCA Roteiro próprio desta Missa: Missa solene",
    "secoes": [
     {
@@ -3079,7 +3085,7 @@
      "linhas": [
       [
        "Orientação",
-       "Missa solene (domingo, 18h30 – Igreja Matriz): fundo musical ao teclado na Oração da Coleta, no início e no final do Evangelho, na Oração sobre as Oferendas, na Oração depois da Comunhão e na Bênção Solene."
+       "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados; fundo musical ao teclado na Oração da Coleta, no início e no final do Evangelho, na Oração sobre as Oferendas, na Oração depois da Comunhão e na Bênção Solene."
       ],
       [
        "Orientação",
@@ -3091,7 +3097,7 @@
       ],
       [
        "Orientação",
-       "Procissão de entrada, nesta ordem: cruz processional entre duas velas; uma família da comunidade levando a imagem da Sagrada Família; diácono com o Evangeliário; coroinhas que servem o altar; sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão."
+       "Procissão de entrada, nesta ordem: turíbulo e naveta; cruz processional entre duas velas; uma família da comunidade levando a imagem da Sagrada Família; diácono com o Evangeliário; coroinhas que servem o altar; sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão. Os cantos de entrada, aclamação ao Evangelho e ofertório são mais prolongados por causa da incensação."
       ],
       [
        "Orientação",
@@ -3149,6 +3155,10 @@
       [
        "Orientação",
        "Durante o canto de entrada, a família coloca a imagem da Sagrada Família no local preparado junto ao ambão, faz uma inclinação e volta ao seu lugar; em seguida, o sacerdote beija o altar."
+      ],
+      [
+       "Orientação",
+       "Incensação da cruz e do altar (IGMR 49 e 276)."
       ],
       [
        "Sacerdote",
@@ -3277,6 +3287,10 @@
       ],
       [
        "Orientação",
+       "Incensação do Evangeliário (IGMR 134)."
+      ],
+      [
+       "Orientação",
        "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."
       ],
       [
@@ -3365,6 +3379,10 @@
        "Preparação das oferendas."
       ],
       [
+       "Orientação",
+       "Incensação das oferendas, da cruz e do altar; depois, do sacerdote e do povo (IGMR 75)."
+      ],
+      [
        "Sacerdote",
        "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."
       ],
@@ -3421,6 +3439,10 @@
        "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"
       ],
       [
+       "Orientação",
+       "Oração Eucarística II. Incensação na apresentação da hóstia e do cálice."
+      ],
+      [
        "Sacerdote",
        "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."
       ],
@@ -3473,12 +3495,16 @@
        "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."
       ],
       [
+       "Orientação",
+       "O sacerdote canta o «Por Cristo» e todos respondem cantando o Amém."
+      ],
+      [
        "Sacerdote",
        "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."
       ],
       [
        "Todos",
-       "Amém."
+       "Amém. (cantado)"
       ]
      ]
     },
@@ -3661,8 +3687,7 @@
      ]
     }
    ],
-   "pdf": "semanas/2026-12-21/pdf/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.pdf",
-   "pdfHash": "a4f22d07a7fcbd87"
+   "pdfHash": "b3ff33e66fae1e12"
   }
  }
 }

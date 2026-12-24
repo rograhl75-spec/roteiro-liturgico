@@ -6,6 +6,7 @@
  "shortTitle": "28 de dezembro a 3 de janeiro — Oitava do Natal, Mãe de Deus e Epifania",
  "fullTitle": "Semana de 28 de dezembro de 2026 a 3 de janeiro de 2027 — Oitava do Natal, Santa Maria, Mãe de Deus, e Epifania do Senhor",
  "roteiroLabel": "📖 Roteiro — Epifania do Senhor (demais Missas)",
+ "precesLabel": "🙏 Preces — Epifania do Senhor",
  "roteiroExtras": [
   "deum",
   "mae_deus",
@@ -410,7 +411,7 @@
    {
     "tipo": "roteiro",
     "chave": "solene",
-    "rotulo": "Roteiro — Domingo 18h30 · Missa solene"
+    "rotulo": "Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene"
    }
   ]
  },
@@ -2808,7 +2809,7 @@
   "roteiro_16_solene": {
    "tipo": "roteiro",
    "titulo": "Roteiro — Epifania do Senhor — Domingo 18h30 (Missa solene) — 03/01/2027",
-   "botao": "📖 Roteiro — Domingo 18h30 · Missa solene",
+   "botao": "📖 Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene",
    "fonte": "semanas/2026-12-28/EPIFANIA DO SENHOR - DOMINGO 18H30 - 3 JANEIRO 2027.docx",
    "missas": [
     {
