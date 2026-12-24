@@ -768,7 +768,7 @@ window.semanasData = [
       [
        "19h00",
        "Capela São Domingos Sávio",
-       "A definir"
+       "Diác. Pedrinho"
       ]
      ]
     },
