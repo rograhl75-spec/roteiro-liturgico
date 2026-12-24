@@ -39,8 +39,8 @@ window.roteirosData = {
           ["Todos", "Amém."],
           ["Sacerdote", "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."],
           ["Todos", "Bendito seja Deus que nos reuniu no amor de Cristo."],
-          ["Orientação", "Anúncio do Natal de Nosso Senhor Jesus Cristo (Missal, págs. 1216-1219) – proclamado ou cantado no ambão, depois da saudação; todos escutam de pé. Se o texto do Missal tiver alguma diferença, seguir o Missal."],
-          ["Diácono / Cantor", "Passados inumeráveis séculos desde a criação do mundo, quando, no princípio, Deus criou o céu e a terra e formou o homem à sua imagem;\ne muitos séculos depois que, após o dilúvio, o Altíssimo fez brilhar entre as nuvens o arco-íris, sinal de aliança e de paz;\nvinte e um séculos depois da partida de Abraão, nosso pai na fé, de Ur dos Caldeus;\ntreze séculos depois da saída do povo de Israel do Egito, sob a guia de Moisés;\ncerca de mil anos depois da unção de Davi como rei;\nna sexagésima quinta semana, segundo a profecia de Daniel;\nna centésima nonagésima quarta Olimpíada;\nno ano setecentos e cinquenta e dois da fundação de Roma;\nno quadragésimo segundo ano do império de César Otaviano Augusto, estando o mundo inteiro em paz,\nJesus Cristo, Deus eterno e Filho do eterno Pai, querendo santificar o mundo com sua piíssima vinda, concebido do Espírito Santo, transcorridos nove meses depois da sua concepção, nasce em Belém de Judá, da Virgem Maria, feito homem:\nNATAL DE NOSSO SENHOR JESUS CRISTO SEGUNDO A CARNE."],
+          ["Orientação", "Anúncio do Natal (Missal, págs. 1216-1219) – a ser proclamado nesta primeira Missa do Natal, nos ritos iniciais: depois do Sinal da Cruz e da saudação, cantado ou recitado do ambão. Todos escutam de pé."],
+          ["Diácono / Cantor", "(Oitavo dia antes das Calendas de janeiro. Lua décima sexta.)\nTranscorridos muitos séculos desde a criação do mundo\nquando no princípio Deus criou o céu e a terra\ne formou o homem à sua imagem;\ndepois de muitos séculos desde que, após o dilúvio\no Altíssimo pusera entre as nuvens o arco\nsinal de aliança e de paz;\nvinte e um séculos depois que Abraão, nosso pai na fé,\nmigrou da terra de Ur dos Caldeus;\ntreze séculos depois da saída\ndo povo de Israel do Egito, conduzido por Moisés;\ncerca de mil anos depois a unção real de Davi;\nna sexagésima quinta semana segundo a profecia de Daniel;\ndurante a Olimpíada centésima nonagésima quarta;\nno ano setecentos e cinquenta e dois da fundação de Roma;\nno quadragésimo segundo ano do império de César Otaviano Augusto,\nquando a paz reinava em toda a terra,\nJesus Cristo, Deus eterno e Filho do eterno Pai,\nquerendo santificar o mundo com o seu piíssimo advento,\nconcebido pelo Espírito Santo,\ndecorridos nove meses após a sua concepção,\nnasceu em Belém de Judá,\nda Virgem Maria, feito homem:\nNatividade de Nosso Senhor Jesus Cristo segundo a carne."],
           ["Sacerdote", "Irmãos e irmãs, reconheçamos os nossos pecados, para celebrarmos dignamente os santos mistérios."],
           ["Cantores", "Ato Penitencial"],
           ["Sacerdote", "(segue-se a absolvição sacerdotal)\nDeus todo-poderoso tenha compaixão de nós, perdoe os nossos pecados e nos conduza à vida eterna."],
@@ -203,7 +203,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "9bde017c053a435b"
+    "pdfHash": "1820736cc4e5ec15"
   },
   "roteiro_15_natal_dia": {
     "tipo": "roteiro",
@@ -1153,13 +1153,12 @@ window.roteirosData = {
       }
     ],
     "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.pdf",
-    "pdfHash": "579600875a05c05c",
     "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – 2 E 3 DE JANEIRO DE 2027 – COR BRANCA Demais Missas: sábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · domingo 9h00 e 11h00 (Igreja Matriz)",
     "secoes": [
       {
         "titulo": "Orientações",
         "linhas": [
-          ["Orientação", "procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Solenidades Móveis de 2027 (Missal, págs. 1219-1223)."],
+          ["Orientação", "procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
           ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
@@ -1220,8 +1219,8 @@ window.roteirosData = {
           ["Diácono / Sacerdote", "Mt 2,1-12"],
           ["Diácono / Sacerdote", "Palavra da Salvação."],
           ["Todos", "Glória a vós, Senhor."],
-          ["Orientação", "Anúncio da Páscoa e das Solenidades Móveis de 2027 – feito do ambão pelo diácono (ou pelo sacerdote ou cantor), em todas as Missas do fim de semana."],
-          ["Diácono / Sacerdote", "Sabei, irmãos caríssimos, que, pela misericórdia de Deus, assim como nos alegramos com o Nascimento de nosso Senhor Jesus Cristo, também vos anunciamos a alegria da Ressurreição do mesmo Jesus, nosso Salvador. No dia dez de fevereiro será o dia das Cinzas e o início do jejum da santíssima Quaresma. No dia vinte e oito de março celebraremos com alegria a santa Páscoa de nosso Senhor Jesus Cristo. No dia nove de maio, a Ascensão de nosso Senhor Jesus Cristo. No dia dezesseis de maio, a festa de Pentecostes. No dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo. No dia vinte e oito de novembro, o primeiro domingo do Advento de nosso Senhor Jesus Cristo. A ele a honra e a glória pelos séculos dos séculos."],
+          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o cantor o proclama do ambão, em todas as Missas do fim de semana."],
+          ["Diácono / Cantor", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
           ["Todos", "Amém."],
           ["Sacerdote / Diácono", "Homilia."],
           ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
@@ -1321,7 +1320,8 @@ window.roteirosData = {
           ["Cantores", "Canto Final."]
         ]
       }
-    ]
+    ],
+    "pdfHash": "21740c15acb05e55"
   },
   "preces_16": {
     "tipo": "preces",
@@ -1414,14 +1414,13 @@ window.roteirosData = {
       }
     ],
     "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - DOMINGO 18H30 - 3 JANEIRO 2027.pdf",
-    "pdfHash": "a79588d462576de7",
     "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – DOMINGO, 3 DE JANEIRO DE 2027 – 18h30 – IGREJA MATRIZ – COR BRANCA Roteiro próprio desta Missa: Missa solene",
     "secoes": [
       {
         "titulo": "Orientações",
         "linhas": [
           ["Orientação", "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados."],
-          ["Orientação", "procissão de entrada com turíbulo, cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados por causa da incensação. Depois do Evangelho, o Anúncio da Páscoa e das Solenidades Móveis de 2027 (Missal, págs. 1219-1223)."],
+          ["Orientação", "procissão de entrada com turíbulo, cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados por causa da incensação. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
           ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
@@ -1484,8 +1483,8 @@ window.roteirosData = {
           ["Diácono / Sacerdote", "Mt 2,1-12"],
           ["Diácono / Sacerdote", "Palavra da Salvação."],
           ["Todos", "Glória a vós, Senhor."],
-          ["Orientação", "Anúncio da Páscoa e das Solenidades Móveis de 2027 – feito do ambão pelo diácono (ou pelo sacerdote ou cantor), em todas as Missas do fim de semana."],
-          ["Diácono / Sacerdote", "Sabei, irmãos caríssimos, que, pela misericórdia de Deus, assim como nos alegramos com o Nascimento de nosso Senhor Jesus Cristo, também vos anunciamos a alegria da Ressurreição do mesmo Jesus, nosso Salvador. No dia dez de fevereiro será o dia das Cinzas e o início do jejum da santíssima Quaresma. No dia vinte e oito de março celebraremos com alegria a santa Páscoa de nosso Senhor Jesus Cristo. No dia nove de maio, a Ascensão de nosso Senhor Jesus Cristo. No dia dezesseis de maio, a festa de Pentecostes. No dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo. No dia vinte e oito de novembro, o primeiro domingo do Advento de nosso Senhor Jesus Cristo. A ele a honra e a glória pelos séculos dos séculos."],
+          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o cantor o proclama do ambão, em todas as Missas do fim de semana."],
+          ["Diácono / Cantor", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
           ["Todos", "Amém."],
           ["Sacerdote / Diácono", "Homilia."],
           ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
@@ -1590,6 +1589,7 @@ window.roteirosData = {
           ["Cantores", "Canto Final."]
         ]
       }
-    ]
+    ],
+    "pdfHash": "48409494db795d6f"
   }
 };

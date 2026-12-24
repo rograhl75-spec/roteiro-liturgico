@@ -833,7 +833,7 @@ window.semanasData = [
     "bencao": "145 (Epifania do Senhor)"
    },
    "antifonas": "antifonas_17",
-   "nota": "Incenso somente na Missa de domingo às 18h30. Anúncio da Páscoa e das Solenidades Móveis de 2027 depois do Evangelho, em todas as Missas.",
+   "nota": "Incenso somente na Missa de domingo às 18h30. Anúncio da Páscoa e das Festas Móveis de 2027 depois do Evangelho, em todas as Missas.",
    "botoes": [
     {
      "tipo": "roteiro",
