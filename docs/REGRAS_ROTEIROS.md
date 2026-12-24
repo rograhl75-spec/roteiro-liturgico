@@ -33,12 +33,12 @@
    de rito, nas rubricas «canta-se…», «durante o canto…». Respostas faladas («Glória a vós, Senhor») não levam. O **Cordeiro de Deus não é cantado** na paróquia: não leva símbolo.
    Na página e no PDF aparece ♫ verde. Ferramenta: ferramentas/docx/musica.py (regra igual em lecionario.js → Musica.cantado).
 5d. **Leituras na página e no PDF**: formato do Lecionário (rubrica e referência em vermelho, abertura, versículos, ℟), **sem a frase-título** em vermelho, que não se lê e confundia os leitores.
-6. **Natal – Missa da Noite**: as preces são as próprias da bênção do presépio (seguidas da Oração do Jubileu), e a oração de bênção do presépio conclui a oração dos fiéis.
+6. **Natal – Missa da Noite**: as preces são as próprias do Natal, diante do presépio (seguidas da Oração do Jubileu), e terminam com a oração conclusiva do sacerdote; a bênção do presépio é feita depois do Evangelho, no Rito da Luz (incensação, oração de bênção e aspersão).
 7. **Aprovação**: nada é publicado sem aprovação no painel do Drive (ver `APROVACAO.md`).
 8. **Locais (nomes padronizados)**: Missas e casamentos: «Igreja Matriz», «Capela de Pedra» (mesmo endereço) e «Capela São Domingos Sávio» (nunca «Paróquia…»/«Templo» como local). A «Igreja Velha» **não** é a Capela de Pedra: escrever sempre «Igreja Velha». **Confissões e direção espiritual: sempre na «Secretaria»**, exceto na 1ª sexta-feira do mês, das 11h30 às 13h00, na «Igreja Matriz». O importador da escala aplica isso sozinho (semana-lib.js → localPadrao/localConfissao).
 9. **Privacidade**: celulares e espórtulas nunca entram na página nem no repositório.
 
-9. **Cores (economia de tinta, como nos roteiros do Diácono Rogério)**: sem fundos coloridos nas células e títulos; texto em preto; rubricas em vermelho; **marca-texto amarelo** no texto do Comentarista e em **todas as respostas de «Todos»** (o comentarista também responde), incluindo o rótulo da linha — as rubricas vermelhas dentro dessas linhas ficam sem amarelo. Aplicar com `python3 ferramentas/docx/cores.py <roteiro/preces>.docx` antes de `gerar-pdfs.py`.
+9b. **Cores (economia de tinta, como nos roteiros do Diácono Rogério)**: sem fundos coloridos nas células e títulos; texto em preto; rubricas em vermelho; **marca-texto amarelo** no texto do Comentarista e em **todas as respostas de «Todos»** (o comentarista também responde), incluindo o rótulo da linha — as rubricas vermelhas dentro dessas linhas ficam sem amarelo. Aplicar com `python3 ferramentas/docx/cores.py <roteiro/preces>.docx` antes de `gerar-pdfs.py`.
 
 10. **Fonte litúrgica e tamanhos (todos os documentos)**: Garamond (a fonte serifada dos livros litúrgicos) em roteiros, preces, leituras, escala, antífonas e cartões. Como a Garamond tem letra menor que a Abadi, os tamanhos sobem 1–2 pt:
     - roteiros: texto 13–14 pt, rubricas e rótulos 11–12 pt;

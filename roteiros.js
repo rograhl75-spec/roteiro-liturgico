@@ -940,12 +940,12 @@ window.roteirosData = {
     "botao": "📖 Roteiro — 31/12 – Te Deum",
     "fonte": "semanas/2026-12-28/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.docx",
     "pdf": "semanas/2026-12-28/pdf/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.pdf",
-    "pdfHash": "df3957955d67c02a",
     "cabecalho": "● MISSA – QUINTA-FEIRA, 31 DE DEZEMBRO DE 2026 – 7º DIA NA OITAVA DO NATAL – COR BRANCA",
     "secoes": [
       {
         "titulo": "Orientações",
         "linhas": [
+          ["Orientação", "7º dia na Oitava do Natal (quinta-feira, 31/12, 19h00 – Igreja Matriz): Glória; não se diz o Creio. Oração Eucarística II. Prefácio do Natal (págs. 455-457). Antes da bênção final, canta-se o Te Deum em ação de graças pelo ano que termina. Missa sem transmissão (regra 15)."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "Manter aberta a Igreja Velha para acolher a comunidade e prever os demais recursos (acolhida, liturgia, MESC)."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
@@ -1093,7 +1093,8 @@ window.roteirosData = {
           ["Cantores", "Canto Final."]
         ]
       }
-    ]
+    ],
+    "pdfHash": "aad4cba8e1f3d323"
   },
   "roteiro_16_mae_deus": {
     "tipo": "roteiro",
@@ -1107,7 +1108,7 @@ window.roteirosData = {
         "titulo": "Orientações",
         "linhas": [
           ["Orientação", "Solenidade em dia de semana (sexta-feira, 1º de janeiro, 19h00 – Igreja Matriz): Missa solene, com incenso, «Por Cristo» e Amém cantados. Glória e Creio. Oração Eucarística I (Cânon Romano), com o «Em comunhão» do Natal. Prefácio da Bem-aventurada Virgem Maria I, «na maternidade» (pág. 493). Dia Mundial da Paz."],
-          ["Orientação", "manter aberta a Igreja Velha para acolher a comunidade e prever os demais recursos (acolhida, liturgia, MESC); ornamentar com a imagem de Santa Maria, Mãe de Deus; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados para a incensação."],
+          ["Orientação", "Manter aberta a Igreja Velha para acolher a comunidade e prever os demais recursos (acolhida, liturgia, MESC); ornamentar com a imagem de Santa Maria, Mãe de Deus; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados para a incensação."],
           ["Orientação", "Procissão de entrada: turíbulo e naveta, cruz, velas, diácono com o Evangeliário, coroinhas que servirão ao altar e sacerdote. Ministros leitores, MESC e coroinhas (comunhão) já em seus lugares desde o início."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
@@ -1279,7 +1280,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "58662d78f206be61"
+    "pdfHash": "ad91ac7642492375"
   },
   "preces_16_deum": {
     "tipo": "preces",
@@ -1367,7 +1368,7 @@ window.roteirosData = {
       {
         "titulo": "Orientações",
         "linhas": [
-          ["Orientação", "procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
+          ["Orientação", "Epifania do Senhor (Solenidade) – demais Missas: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio da Epifania do Senhor (pág. 458). Procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
           ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
@@ -1530,7 +1531,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "21740c15acb05e55"
+    "pdfHash": "50018680dab9b3e8"
   },
   "preces_16": {
     "tipo": "preces",
@@ -1628,8 +1629,8 @@ window.roteirosData = {
       {
         "titulo": "Orientações",
         "linhas": [
-          ["Orientação", "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados."],
-          ["Orientação", "procissão de entrada com turíbulo, cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados por causa da incensação. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
+          ["Orientação", "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados. Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio da Epifania do Senhor (pág. 458)."],
+          ["Orientação", "Procissão de entrada com turíbulo, cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote; os cantos de entrada, aclamação ao Evangelho e ofertório mais prolongados por causa da incensação. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
           ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
@@ -1799,6 +1800,6 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "8516244e6028f517"
+    "pdfHash": "8746a93c1d4a6904"
   }
 };
