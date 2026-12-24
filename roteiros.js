@@ -80,7 +80,7 @@ window.roteirosData = {
           ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Lucas."],
           ["Todos", "Glória a vós, Senhor."],
           ["Diácono / Sacerdote", "Lc 2,1-14"],
-          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. No mesmo momento, no Espaço Dom Bosco, um ministro designado pela equipe de liturgia leva a imagem do Menino Jesus, apresenta-a à assembleia e a coloca no presépio. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
+          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. No mesmo momento, no Espaço Dom Bosco, um coroinha leva a imagem do Menino Jesus, apresenta-a à assembleia e a coloca no presépio. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
           ["Diácono / Sacerdote", "Palavra da Salvação."],
           ["Todos", "Glória a vós, Senhor."],
           ["Orientação", "RITO DA LUZ – canta-se «Vinde, Cristãos», enquanto o sacerdote incensa o presépio e a imagem do Menino Jesus."],
@@ -202,7 +202,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "eb482c1594161530"
+    "pdfHash": "e615235f97c1c59d"
   },
   "roteiro_15_natal_dia": {
     "tipo": "roteiro",
@@ -691,7 +691,7 @@ window.roteirosData = {
           ["Orientação", "Momento: Três momentos dentro da Missa (indicados abaixo)."],
           ["Orientação", "1. RITO DA LUZ E BÊNÇÃO DO PRESÉPIO – Liturgia da Palavra (aclamação e Evangelho)"],
           ["Orientação", "RITO DA LUZ – o datashow mostra: «Nesta Noite Santa, a Palavra se faz Vida. Silêncio… O Salvador chegou.» A música faz um fundo do «Aleluia» enquanto se acendem as velas; terminado o acendimento, o responsável pelo som dá o sinal para a aclamação. Iniciada a aclamação, os coroinhas apresentam o incenso ao sacerdote; o diácono pede a bênção e vai ao ambão."],
-          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. No mesmo momento, no Espaço Dom Bosco, um ministro designado pela equipe de liturgia leva a imagem do Menino Jesus, apresenta-a à assembleia e a coloca no presépio. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
+          ["Orientação", "RITO DA LUZ – no versículo 7 («e Maria deu à luz o seu filho primogênito»), o diácono interrompe a proclamação: pelo corredor central entram quatro anjos iluminando um anjo com a imagem do Menino Jesus, ao fundo musical de «Verbum Panis»; os coroinhas retiram a Bíblia da manjedoura; o anjo sobe ao presbitério, apresenta a imagem à assembleia e a coloca no presépio, e acende-se o foco da manjedoura. No mesmo momento, no Espaço Dom Bosco, um coroinha leva a imagem do Menino Jesus, apresenta-a à assembleia e a coloca no presépio. Terminado o fundo musical, o diácono retoma e conclui o Evangelho."],
           ["Orientação", "RITO DA LUZ – canta-se «Vinde, Cristãos», enquanto o sacerdote incensa o presépio e a imagem do Menino Jesus."],
           ["Orientação", "BÊNÇÃO DO PRESÉPIO – terminada a incensação, o sacerdote, diante do presépio, de mãos estendidas, diz a oração de bênção:"],
           ["Sacerdote", "Deus eterno e todo-poderoso, nós vos bendizemos pelo vosso grande amor: enviastes ao mundo o vosso Filho, nascido da Virgem Maria, para nos salvar e nos conduzir de volta a vós.\nAbençoai ✠ todos os que contemplarem este presépio. Que, ao verem a pobreza da manjedoura, recordem o humilde nascimento de Jesus e o reconheçam como Deus-conosco e Salvador do mundo. E que, acolhendo-o no coração, levem sua luz e sua paz a todos os irmãos.\nPor Cristo, nosso Senhor."],
@@ -722,7 +722,7 @@ window.roteirosData = {
     "cartao": true,
     "botao": "🕯️ Bênção do presépio e ritos da Noite",
     "pdf": "semanas/2026-12-21/pdf/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.pdf",
-    "pdfHash": "ea17b91bcabe51d4"
+    "pdfHash": "7bbc95391d83fa73"
   },
   "roteiro_16_deum": {
     "tipo": "roteiro",
