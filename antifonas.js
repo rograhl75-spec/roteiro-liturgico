@@ -236,5 +236,39 @@ window.antifonasData = {
         "text": "Que o Senhor abençoe, com a paz, o seu povo! Filhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento! R. Eis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa. R. Sua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre! R."
       }
     ]
+  },
+  "antifonas_19": {
+    "title": "Antífonas, Aclamação e Citações para a transmissão — 2º Domingo do Tempo Comum (16 e 17/01/2027)",
+    "items": [
+      {
+        "label": "Antífona de Entrada",
+        "reference": "Missal Romano — Cf. Sl 65,4",
+        "text": "Toda a terra vos adore com respeito, e proclame o louvor do vosso nome, ó Altíssimo."
+      },
+      {
+        "label": "Aclamação ao Evangelho",
+        "reference": "Jo 1,41.17b",
+        "text": "R. Aleluia, Aleluia, Aleluia.\nV. Encontramos o Messias, Jesus Cristo, de graça e verdade ele é pleno; de sua imensa riqueza graças, sem fim, recebemos."
+      },
+      {
+        "label": "Antífona de Comunhão",
+        "options": [
+          {
+            "reference": "Missal Romano — Cf. Sl 22,5",
+            "text": "Preparastes à minha frente uma mesa, o meu cálice transborda!"
+          },
+          {
+            "reference": "1)0 4,16",
+            "text": "Nós conhecemos o amor que Deus tem para conosco e acreditamos nele."
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "label": "Salmo Responsorial",
+        "text": "Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade. Esperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. Canto novo ele pôs em meus lábios, um poema em louvor ao Senhor. R. Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados. R. E então eu vos disse: “Eis que venho!” Sobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!” R. Boas-novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios R."
+      }
+    ]
   }
 };

@@ -1,0 +1,1308 @@
+{
+ "formato": 1,
+ "legacyWeek": 18,
+ "id": "2027-01-11",
+ "periodo": "11 a 17 de janeiro",
+ "shortTitle": "11 a 17 de janeiro — 2º Domingo do Tempo Comum",
+ "fullTitle": "Semana de 11 a 17 de janeiro de 2027 — 2º Domingo do Tempo Comum",
+ "roteiroLabel": "📖 Roteiro — 2º Domingo do Tempo Comum",
+ "precesLabel": "🙏 Preces — 2º Domingo do Tempo Comum",
+ "roteiroExtras": [],
+ "precesExtras": [],
+ "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Dias de semana: féria da 1ª Semana do Tempo Comum, Ano Ímpar (I), com a OE V (memória facultativa de Santo Hilário, 13/1, não celebrada — regra da paróquia).",
+ "dias": [
+  {
+   "data": "2027-01-11",
+   "titulo": "Segunda-feira, 11 de Janeiro de 2027",
+   "dia": "Segunda",
+   "cor": "verde",
+   "grau": "Féria",
+   "celebracao": "Segunda-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+   "selecaoTitulo": "Segunda-feira — 11/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Laurindo"
+    ],
+    [
+     "14h00–17h30",
+     "Secretaria",
+     "Pe. Laurindo",
+     "confissao",
+     "Confissões e Direção Espiritual"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "Hb 1,1-6",
+     "s19_seg_l1",
+     "II / 393"
+    ],
+    [
+     "Salmo",
+     "Sl 96(97),1.2b.6.7c.9 (R. cf. 7c)",
+     "s19_seg_sal",
+     ""
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "Mc 1,15",
+     "s19_seg_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 1,14-20",
+     "s19_seg_ev",
+     "II / 396"
+    ]
+   ],
+   "missal": {
+    "coleta": "383",
+    "oferendas": "383",
+    "comunhao": "383",
+    "prefacio": "564 (próprio da OE V)",
+    "eucaristica": "565 (OE V)"
+   }
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "Terça-feira, 12 de Janeiro de 2027",
+   "dia": "Terça",
+   "cor": "verde",
+   "grau": "Féria",
+   "celebracao": "Terça-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+   "selecaoTitulo": "Terça-feira — 12/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Afonso"
+    ],
+    [
+     "14h30–17h30",
+     "Secretaria",
+     "Pe. Afonso",
+     "confissao",
+     "Direção Espiritual — Padre de Schoenstatt"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "Hb 2,5-12",
+     "s19_ter_l1",
+     "II / 396"
+    ],
+    [
+     "Salmo",
+     "Sl 8,2a.5.6-7.8-9 (R. cf. 7)",
+     "s19_ter_sal",
+     "II / 397"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "cf. 1Ts 2,13",
+     "s19_ter_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 1,21b-28",
+     "s19_ter_ev",
+     "II / 400"
+    ]
+   ],
+   "missal": {
+    "coleta": "383",
+    "oferendas": "383",
+    "comunhao": "383",
+    "prefacio": "564 (próprio da OE V)",
+    "eucaristica": "565 (OE V)"
+   }
+  },
+  {
+   "data": "2027-01-13",
+   "titulo": "Quarta-feira, 13 de Janeiro de 2027",
+   "dia": "Quarta",
+   "cor": "verde",
+   "grau": "Féria",
+   "celebracao": "Quarta-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+   "selecaoTitulo": "Quarta-feira — 13/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Heriberto"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "Hb 2,14-18",
+     "s19_qua_l1",
+     "II / 401"
+    ],
+    [
+     "Salmo",
+     "Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a)",
+     "s19_qua_sal",
+     "II / 401"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "Jo 10,27",
+     "s19_qua_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 1,29-39",
+     "s19_qua_ev",
+     "II / 404"
+    ]
+   ],
+   "missal": {
+    "coleta": "383",
+    "oferendas": "383",
+    "comunhao": "383",
+    "prefacio": "564 (próprio da OE V)",
+    "eucaristica": "565 (OE V)"
+   }
+  },
+  {
+   "data": "2027-01-14",
+   "titulo": "Quinta-feira, 14 de Janeiro de 2027",
+   "dia": "Quinta",
+   "cor": "verde",
+   "grau": "Féria",
+   "celebracao": "Quinta-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+   "selecaoTitulo": "Quinta-feira — 14/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Laurindo"
+    ],
+    [
+     "14h00–17h30",
+     "Secretaria",
+     "Pe. Laurindo",
+     "confissao",
+     "Atendimentos (com agendamento)"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "Hb 3,7-14",
+     "s19_qui_l1",
+     "II / 405"
+    ],
+    [
+     "Salmo",
+     "Sl 94(95),6-7.8-9.10-11 (R. 8)",
+     "s19_qui_sal",
+     "II / 405"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "cf. Mt 4,23",
+     "s19_qui_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 1,40-45",
+     "s19_qui_ev",
+     "II / 408"
+    ]
+   ],
+   "missal": {
+    "coleta": "383",
+    "oferendas": "383",
+    "comunhao": "383",
+    "prefacio": "564 (próprio da OE V)",
+    "eucaristica": "565 (OE V)"
+   }
+  },
+  {
+   "data": "2027-01-15",
+   "titulo": "Sexta-feira, 15 de Janeiro de 2027",
+   "dia": "Sexta",
+   "cor": "verde",
+   "grau": "Féria",
+   "celebracao": "Sexta-feira da 1ª Semana do Tempo Comum — Féria do Tempo Comum",
+   "selecaoTitulo": "Sexta-feira — 15/01",
+   "escala": [
+    [
+     "19h00",
+     "Igreja Matriz",
+     "Pe. Heriberto"
+    ],
+    [
+     "20h00",
+     "Igreja Matriz",
+     "Diác. Pedrinho",
+     "casamento",
+     "Matrimônio — Hélio e Cintia"
+    ]
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "Hb 4,1-5.11",
+     "s19_sex_l1",
+     "II / 409"
+    ],
+    [
+     "Salmo",
+     "Sl 77(78),3.4bc.6c-7.8 (R. cf. 7c)",
+     "s19_sex_sal",
+     "II / 409"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "Lc 7,16",
+     "s19_sex_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 2,1-12",
+     "s19_sex_ev",
+     "II / 412"
+    ]
+   ],
+   "missal": {
+    "coleta": "383",
+    "oferendas": "383",
+    "comunhao": "383",
+    "prefacio": "564 (próprio da OE V)",
+    "eucaristica": "565 (OE V)"
+   }
+  }
+ ],
+ "fimDeSemana": {
+  "titulo": "Fim de semana: 16 e 17 de Janeiro de 2027",
+  "dia": "Sábado",
+  "cor": "verde",
+  "grau": "Domingo",
+  "celebracao": "2º Domingo do Tempo Comum, Ano B — sábado vespertino e domingo",
+  "selecaoTitulo": "Fim de semana — 16 e 17/01 — 2º Domingo do Tempo Comum",
+  "dias": [
+   {
+    "data": "2027-01-16",
+    "dia": "Sábado",
+    "escala": [
+     [
+      "18h30",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ],
+     [
+      "19h00",
+      "Capela São Domingos Sávio",
+      "Pe. Afonso"
+     ],
+     [
+      "11h00",
+      "Capela de Pedra",
+      "Diác. Pedrinho",
+      "casamento",
+      "Matrimônio — Pedro e Larissa"
+     ],
+     [
+      "20h00",
+      "Igreja Matriz",
+      "Diác. Pedrinho",
+      "casamento",
+      "Matrimônio — João e Amanda"
+     ]
+    ]
+   },
+   {
+    "data": "2027-01-17",
+    "dia": "Domingo",
+    "escala": [
+     [
+      "09h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ],
+     [
+      "11h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ],
+     [
+      "18h30",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ]
+    ]
+   }
+  ],
+  "leituras": [
+   [
+    "1ª Leitura",
+    "1Sm 3,3b-10.19",
+    "s19_dom_l1",
+    "I / 567"
+   ],
+   [
+    "Salmo",
+    "Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)",
+    "s19_dom_sal",
+    "I / 568"
+   ],
+   [
+    "2ª Leitura",
+    "1Cor 6,13c-15a.17-20",
+    "s19_dom_l2",
+    "I / 568"
+   ],
+   [
+    "Aclamação ao Evangelho",
+    "Jo 1,41.17b",
+    "s19_dom_acl",
+    ""
+   ],
+   [
+    "Evangelho",
+    "Jo 1,35-42",
+    "s19_dom_ev",
+    "I / 569"
+   ]
+  ],
+  "missal": {
+   "coleta": "384",
+   "oferendas": "384",
+   "comunhao": "384",
+   "eucaristica": "537 (OE II)",
+   "gloria": "Cantado (pág. 442)",
+   "creio": "Rezado (página omitida)",
+   "prefacio": "474 (Domingos do Tempo Comum I)"
+  },
+  "antifonas": "antifonas_19"
+ },
+ "documentos": [
+  "semanas/2027-01-11/Leituras 11 a 17 janeiro 2027.docx",
+  "semanas/2027-01-11/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.docx",
+  "semanas/2027-01-11/PRECES - 2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027.docx"
+ ],
+ "leituras": {
+  "s19_seg_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "Hb 1,1-6",
+   "day": "Segunda-feira (11/01)",
+   "text": "PRIMEIRA LEITURA\nInício da Carta aos Hebreus 1,1-6\n1\nMuitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas;\n2\nnestes dias, que são os últimos, ele nos falou por meio do Filho, a quem ele constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo.\n3\nEste é o esplendor da glória do Pai, a expressão do seu ser. Ele sustenta o universo com o poder de sua palavra. Tendo feito a purificação dos pecados, ele sentou-se à direita da majestade divina, nas alturas.\n4\nEle foi colocado tanto acima dos anjos quanto o nome que ele herdou supera o nome deles.\n5\nDe fato, a qual dos anjos Deus disse alguma vez: “Tu és o meu Filho, eu hoje te gerei”? Ou ainda: “Eu serei para ele um Pai e ele será para mim um filho”?\n6\nMas, quando faz entrar o Primogênito no mundo, Deus diz: “Todos os anjos devem adorá-lo!”\nPalavra do Senhor.",
+   "title": "1ª Leitura — Hb 1,1-6 (Lecionário II, pág. 393)"
+  },
+  "s19_seg_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 96(97),1.2b.6.7c.9 (R. cf. 7c)",
+   "day": "Segunda-feira (11/01)",
+   "text": "Salmo responsorial\nSl 96(97),1.2b.6.7c.9 (R. cf. 7c)\nR. Adorai o Senhor Deus, vós anjos todos!\nDeus é Rei! Exulte a terra de alegria, e as ilhas numerosas rejubilem! Treva e nuvem o rodeiam no seu trono, que se apoia na justiça e no direito. R.\nE assim proclama o céu sua justiça, todos os povos podem ver a sua glória. Aos pés de Deus vêm se prostrar todos os deuses! R.\nPorque vós sois o Altíssimo, Senhor, muito acima do universo que criastes, e de muito superais todos os deuses. R.",
+   "title": "Salmo Responsorial — Sl 96(97),1.2b.6.7c.9 (R. cf. 7c)"
+  },
+  "s19_seg_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "Mc 1,15",
+   "day": "Segunda-feira (11/01)",
+   "text": "Aclamação ao Evangelho\nMc 1,15\nR. Aleluia, Aleluia, Aleluia.\nV. O Reino do céu está perto! Convertei-vos, irmãos, e crede no Evangelho!",
+   "title": "Aclamação ao Evangelho — Mc 1,15"
+  },
+  "s19_seg_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 1,14-20",
+   "day": "Segunda-feira (11/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 1,14-20\nDepois que João Batista foi preso, Jesus foi para a Galileia, pregando o Evangelho de Deus e dizendo:\n15\n“O tempo já se completou e o Reino de Deus está próximo. Convertei-vos e crede no Evangelho!”\n16\nE, passando à beira do mar da Galileia, Jesus viu Simão e André, seu irmão, que lançavam a rede ao mar, pois eram pescadores.\n17\nJesus lhes disse: “Segui-me e eu farei de vós pescadores de homens”.\n18\nE eles, deixando imediatamente as redes, seguiram a Jesus.\n19\nCaminhando mais um pouco, viu também Tiago e João, filhos de Zebedeu. Estavam na barca, consertando as redes;\n20\ne logo os chamou. Eles deixaram seu pai Zebedeu na barca com os empregados, e partiram, seguindo Jesus.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 1,14-20 (Lecionário II, pág. 396)"
+  },
+  "s19_ter_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "Hb 2,5-12",
+   "day": "Terça-feira (12/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Carta aos Hebreus 2,5-12\n5\nNão foi aos anjos que Deus submeteu o mundo futuro, do qual estamos falando.\n6\nA este respeito, porém, houve quem afirmasse: “O que é o homem, para dele te lembrares, ou o filho do homem, para com ele te ocupares?\n7\nTu o fizeste um pouco menor que os anjos, de glória e honra o coroaste,\n8\ne todas as coisas puseste debaixo de seus pés”. Se Deus lhe submeteu todas as coisas, nada deixou que não lhe fosse submisso. Atualmente, porém, ainda não vemos que tudo lhe esteja submisso.\n9\nJesus, a quem Deus fez pouco menor do que os anjos, nós o vemos coroado de glória e honra, por ter sofrido a morte. Sim, pela graça de Deus em favor de todos, ele provou a morte.\n10\nConvinha de fato que aquele, por quem e para quem todas as coisas existem, e que desejou conduzir muitos filhos à glória, levasse o iniciador da salvação deles à consumação, por meio de sofrimentos.\n11\nPois tanto Jesus, o Santificador, quanto os santificados, são descendentes do mesmo ancestral; por esta razão, ele não se envergonha de os chamar irmãos,\n12\ndizendo: “Anunciarei o teu nome a meus irmãos; e no meio da assembleia te louvarei”.\nPalavra do Senhor.",
+   "title": "1ª Leitura — Hb 2,5-12 (Lecionário II, pág. 396)"
+  },
+  "s19_ter_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 8,2a.5.6-7.8-9 (R. cf. 7)",
+   "day": "Terça-feira (12/01)",
+   "text": "Salmo responsorial\nSl 8,2a.5.6-7.8-9 (R. cf. 7)\nR. Destes domínio ao vosso Filho sobre tudo o que criastes.\nÓ Senhor, nosso Deus, como é grande vosso nome por todo o universo! Perguntamos: “Senhor, que é o homem, para dele assim vos lembrardes e o tratardes com tanto carinho?” R.\nPouco abaixo de Deus o fizestes, coroando-o de glória e esplendor; vós lhe destes poder sobre tudo, vossas obras aos pés lhe pusestes: R.\nas ovelhas, os bois, os rebanhos, todo o gado e as feras da mata; passarinhos e peixes dos mares, todo ser que se move nas águas. R.",
+   "title": "Salmo Responsorial — Sl 8,2a.5.6-7.8-9 (R. cf. 7) (Lecionário II, pág. 397)"
+  },
+  "s19_ter_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "cf. 1Ts 2,13",
+   "day": "Terça-feira (12/01)",
+   "text": "Aclamação ao Evangelho\ncf. 1Ts 2,13\nR. Aleluia, Aleluia, Aleluia.\nV. Recebei a palavra de Deus, não como palavra humana, mas como palavra de Deus, o que ela é em verdade!",
+   "title": "Aclamação ao Evangelho — cf. 1Ts 2,13"
+  },
+  "s19_ter_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 1,21b-28",
+   "day": "Terça-feira (12/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 1,21b-28\n21b\nEstando com seus discípulos em Cafarnaum, Jesus, num dia de sábado, entrou na sinagoga e começou a ensinar.\n22\nTodos ficavam admirados com o seu ensinamento, pois ensinava como quem tem autoridade, não como os mestres da Lei.\n23\nEstava então na sinagoga um homem possuído por um espírito mau. Ele gritou:\n24\n“Que queres de nós, Jesus Nazareno? Vieste para nos destruir? Eu sei quem tu és: tu és o Santo de Deus”.\n25\nJesus o intimou: “Cala-te e sai dele”!\n26\nEntão o espírito mau sacudiu o homem com violência, deu um grande grito e saiu.\n27\nE todos ficaram muito espantados e perguntavam uns aos outros: “O que é isto? Um ensinamento novo dado com autoridade: Ele manda até nos espíritos maus, e eles obedecem!”\n28\nE a fama de Jesus logo se espalhou por toda parte, em toda a região da Galileia.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 1,21b-28 (Lecionário II, pág. 400)"
+  },
+  "s19_qua_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "Hb 2,14-18",
+   "day": "Quarta-feira (13/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Carta aos Hebreus 2,14-18\n14\nVisto que os filhos têm em comum a carne e o sangue, também Jesus participou da mesma condição, para assim destruir, com a sua morte, aquele que tinha o poder da morte, isto é, o diabo,\n15\ne libertar os que, por medo da morte, estavam a vida toda sujeitos à escravidão.\n16\nPois, afinal, não veio ocupar-se com os anjos, mas com a descendência de Abraão.\n17\nPor isso devia fazer-se em tudo semelhante aos irmãos, para se tornar um sumo-sacerdote misericordioso e digno de confiança nas coisas referentes a Deus, a fim de expiar os pecados do povo.\n18\nPois, tendo ele próprio sofrido ao ser tentado, é capaz de socorrer os que agora sofrem a tentação.\nPalavra do Senhor.",
+   "title": "1ª Leitura — Hb 2,14-18 (Lecionário II, pág. 401)"
+  },
+  "s19_qua_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a)",
+   "day": "Quarta-feira (13/01)",
+   "text": "Salmo responsorial\nSl 104(105),1-2.3-4.6-7.8-9 (R. 8a)\nR. O Senhor se lembra sempre da Aliança.\nDai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos! Cantai, entoai salmos para ele, publicai todas as suas maravilhas! R.\nGloriai-vos em seu nome que é santo, exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face! R.\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra. R.\nEle sempre se recorda da Aliança, promulgada a incontáveis gerações; da Aliança que ele fez com Abraão, e do seu santo juramento a Isaac. R.",
+   "title": "Salmo Responsorial — Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a) (Lecionário II, pág. 401)"
+  },
+  "s19_qua_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "Jo 10,27",
+   "day": "Quarta-feira (13/01)",
+   "text": "Aclamação ao Evangelho\nJo 10,27\nR. Aleluia, Aleluia, Aleluia.\nV. As minhas ovelhas escutam a minha voz, minha voz estão elas a escutar; eu conheço, então, minhas ovelhas, que me seguem comigo a caminhar!",
+   "title": "Aclamação ao Evangelho — Jo 10,27"
+  },
+  "s19_qua_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 1,29-39",
+   "day": "Quarta-feira (13/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 1,29-39\nNaquele tempo,\n29\nJesus saiu da sinagoga e foi, com Tiago e João, para a casa de Simão e André.\n30\nA sogra de Simão estava de cama, com febre, e eles logo contaram a Jesus.\n31\nE ele se aproximou, segurou sua mão e ajudou-a a levantar-se. Então, a febre desapareceu; e ela começou a servi-los.\n32\nÀ tarde, depois do pôr do sol, levaram a Jesus todos os doentes e os possuídos pelo demônio.\n33\nA cidade inteira se reuniu em frente da casa.\n34\nJesus curou muitas pessoas de diversas doenças e expulsou muitos demônios. E não deixava que os demônios falassem, pois sabiam quem ele era.\n35\nDe madrugada, quando ainda estava escuro, Jesus se levantou e foi rezar num lugar deserto.\n36\nSimão e seus companheiros foram à procura de Jesus.\n37\nQuando o encontraram, disseram: “Todos estão te procurando”.\n38\nJesus respondeu: “Vamos a outros lugares, às aldeias da redondeza! Devo pregar também ali, pois foi para isso que eu vim”.\n39\nE andava por toda a Galileia, pregando em suas sinagogas e expulsando os demônios.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 1,29-39 (Lecionário II, pág. 404)"
+  },
+  "s19_qui_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "Hb 3,7-14",
+   "day": "Quinta-feira (14/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Carta aos Hebreus 3,7-14\nIrmãos,\n7\nescutai o que declara o Espírito Santo: “Hoje, se ouvirdes a sua voz,\n8\nnão endureçais os vossos corações, como aconteceu na provocação, no dia da tentação, no deserto,\n9\nonde vossos pais me tentaram, colocando-me à prova,\n10\nembora vissem as minhas obras, durante quarenta anos. Por isso me irritei com essa geração e afirmei: sempre se enganam no coração e desconhecem os meus caminhos.\n11\nAssim jurei em minha ira: não entrarão no meu repouso”.\n12\nCuidai, irmãos, que não se ache em algum de vós um coração transviado pela incredulidade, levando-o a afastar-se do Deus vivo.\n13\nAntes, animai-vos uns aos outros, dia após dia, enquanto ainda se disser “hoje”, para que nenhum de vós se endureça pela sedução do pecado\n14\npois tornamo-nos companheiros de Cristo, contanto que mantenhamos firme até ao fim a nossa confiança inicial.\nPalavra do Senhor.",
+   "title": "1ª Leitura — Hb 3,7-14 (Lecionário II, pág. 405)"
+  },
+  "s19_qui_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 94(95),6-7.8-9.10-11 (R. 8)",
+   "day": "Quinta-feira (14/01)",
+   "text": "Salmo responsorial\nSl 94(95),6-7.8-9.10-11 (R. 8)\nR. Oxalá ouvísseis hoje a sua voz: não fecheis os vossos corações.\nVinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão. R.\nOxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”. R.\nQuarenta anos desgostou-me aquela raça e eu disse: “Eis um povo transviado, seu coração não conheceu os meus caminhos!” E por isso lhes jurei na minha ira: “Não entrarão no meu repouso prometido!” R.",
+   "title": "Salmo Responsorial — Sl 94(95),6-7.8-9.10-11 (R. 8) (Lecionário II, pág. 405)"
+  },
+  "s19_qui_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "cf. Mt 4,23",
+   "day": "Quinta-feira (14/01)",
+   "text": "Aclamação ao Evangelho\ncf. Mt 4,23\nR. Aleluia, Aleluia, Aleluia.\nV. Jesus Cristo pregava o Evangelho, a boa notícia do Reino e curava seu povo doente de todos os males, sua gente!",
+   "title": "Aclamação ao Evangelho — cf. Mt 4,23"
+  },
+  "s19_qui_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 1,40-45",
+   "day": "Quinta-feira (14/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 1,40-45\nNaquele tempo,\n40\num leproso chegou perto de Jesus, e de joelhos pediu: “Se queres, tens o poder de curar-me”.\n41\nJesus, cheio de compaixão, estendeu a mão, tocou nele, e disse: “Eu quero: fica curado!”\n42\nNo mesmo instante a lepra desapareceu e ele ficou curado.\n43\nEntão Jesus o mandou logo embora,\n44\nfalando com firmeza: “Não contes nada disso a ninguém! Vai, mostra-te ao sacerdote e oferece, pela tua purificação, o que Moisés ordenou, como prova para eles!”\n45\nEle foi e começou a contar e a divulgar muito o fato. Por isso Jesus não podia mais entrar publicamente numa cidade: ficava fora, em lugares desertos. E de toda parte vinham procurá-lo.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 1,40-45 (Lecionário II, pág. 408)"
+  },
+  "s19_sex_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "Hb 4,1-5.11",
+   "day": "Sexta-feira (15/01)",
+   "text": "PRIMEIRA LEITURA\nLeitura da Carta aos Hebreus 4,1-5.11\nIrmãos,\n1\ntenhamos cuidado, enquanto nos é oferecida a oportunidade de entrar no repouso de Deus, não aconteça que alguém de vós fique para trás.\n2\nTambém nós, como eles, recebemos uma boa-nova. Mas a proclamação da palavra de nada lhes adiantou, por não ter sido acompanhada da fé naqueles que a tinham ouvido,\n3\nenquanto nós, que acreditamos, entramos no seu repouso. É assim como ele falou: “Por isso jurei na minha ira: jamais entrarão no meu repouso”. Isso, não obstante as obras de Deus estarem terminadas desde a criação do mundo.\n4\nPois, em certos lugares, assim falou do sétimo dia: “E Deus repousou no sétimo dia de todas as suas obras”,\n5\ne ainda novamente: “Não entrarão no meu repouso”.\n11\nEsforcemo-nos, portanto, por entrar neste repouso, para que ninguém repita o acima referido exemplo de desobediência.\nPalavra do Senhor.",
+   "title": "1ª Leitura — Hb 4,1-5.11 (Lecionário II, pág. 409)"
+  },
+  "s19_sex_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 77(78),3.4bc.6c-7.8 (R. cf. 7c)",
+   "day": "Sexta-feira (15/01)",
+   "text": "Salmo responsorial\nSl 77(78),3.4bc.6c-7.8 (R. cf. 7c)\nR. Não vos esqueçais das obras do Senhor!\nTudo aquilo que ouvimos e aprendemos, e transmitiram para nós os nossos pais, à nova geração nós contaremos: As grandezas do Senhor e seu poder. R.\nLevantem-se e as contem a seus filhos, para que ponham no Senhor sua esperança; das obras do Senhor não se esqueçam, e observem fielmente os seus preceitos. R.\nNem se tornem, a exemplo de seus pais, rebelde e obstinada geração, uma raça de inconstante coração, infiel ao Senhor Deus, em seu espírito. R.",
+   "title": "Salmo Responsorial — Sl 77(78),3.4bc.6c-7.8 (R. cf. 7c) (Lecionário II, pág. 409)"
+  },
+  "s19_sex_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "Lc 7,16",
+   "day": "Sexta-feira (15/01)",
+   "text": "Aclamação ao Evangelho\nLc 7,16\nR. Aleluia, Aleluia, Aleluia.\nV. Um grande profeta surgiu, surgiu e entre nós se mostrou; é Deus que seu povo visita, seu povo, meu Deus visitou!",
+   "title": "Aclamação ao Evangelho — Lc 7,16"
+  },
+  "s19_sex_ev": {
+   "momento": "Evangelho",
+   "referencia": "Mc 2,1-12",
+   "day": "Sexta-feira (15/01)",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo Marcos 2,1-12\n1\nAlguns dias depois, Jesus entrou de novo em Cafarnaum. Logo se espalhou a notícia de que ele estava em casa.\n2\nE reuniram-se ali tantas pessoas, que já não havia lugar, nem mesmo diante da porta. E Jesus anunciava-lhes a Palavra.\n3\nTrouxeram-lhe, então, um paralítico, carregado por quatro homens.\n4\nMas não conseguindo chegar até Jesus, por causa da multidão, abriram então o teto, bem em cima do lugar onde ele se encontrava. Por essa abertura desceram a cama em que o paralítico estava deitado.\n5\nQuando viu a fé daqueles homens, Jesus disse ao paralítico: “Filho, os teus pecados estão perdoados”.\n6\nOra, alguns mestres da Lei, que estavam ali sentados, refletiam em seus corações:\n7\n“Como este homem pode falar assim? Ele está blasfemando: ninguém pode perdoar pecados, a não ser Deus”.\n8\nJesus percebeu logo o que eles estavam pensando no seu íntimo, e disse: “Por que pensais assim em vossos corações?\n9\nO que é mais fácil: dizer ao paralítico: ‘Os teus pecados estão perdoados’, ou dizer: ‘Levanta-te, pega a tua cama e anda’?\n10\nPois bem, para que saibais que o Filho do Homem tem, na terra, poder de perdoar pecados, – disse ele ao paralítico: –\n11\neu te ordeno: levanta-te, pega tua cama, e vai para tua casa!”\n12\nO paralítico então se levantou e, carregando a sua cama, saiu diante de todos. E ficaram todos admirados e louvavam a Deus, dizendo: “Nunca vimos uma coisa assim”.\nPalavra da Salvação.",
+   "title": "Evangelho — Mc 2,1-12 (Lecionário II, pág. 412)"
+  },
+  "s19_dom_l1": {
+   "momento": "1ª Leitura",
+   "referencia": "1Sm 3,3b-10.19",
+   "day": "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+   "text": "PRIMEIRA LEITURA\nLeitura do Primeiro Livro de Samuel 3,3b-10.19\nNaqueles dias,\n3b\nSamuel estava dormindo no templo do Senhor, onde se encontrava a arca de Deus.\n4\nEntão o Senhor chamou: “Samuel, Samuel!” Ele respondeu: “Estou aqui”.\n5\nE correu para junto de Eli e disse: “Tu me chamaste, aqui estou”. Eli respondeu: “Eu não te chamei. Volta a dormir!” E ele foi deitar-se.\n6\nO Senhor chamou de novo: “Samuel, Samuel!” E Samuel levantou-se, foi ter com Eli e disse: “Tu me chamaste, aqui estou”. Ele respondeu: “Não te chamei, meu filho. Volta a dormir!”\n7\nSamuel ainda não conhecia o Senhor, pois, até então, a palavra do Senhor não se lhe tinha manifestado.\n8\nO Senhor chamou pela terceira vez: “Samuel, Samuel!” Ele levantou-se, foi para junto de Eli e disse: “Tu me chamaste, aqui estou”. Eli compreendeu que era o Senhor que estava chamando o menino.\n9\nEntão disse a Samuel: “Volta a deitar-te e, se alguém te chamar, responderás: ‘Senhor, fala, que teu servo escuta!’” E Samuel voltou ao seu lugar para dormir.\n10\nO Senhor veio, pôs-se junto dele e chamou-o como das outras vezes: “Samuel! Samuel!” E ele respondeu: “Fala, que teu servo escuta”.\n19\nSamuel crescia, e o Senhor estava com ele. E não deixava cair por terra nenhuma de suas palavras.\nPalavra do Senhor.",
+   "title": "1ª Leitura — 1Sm 3,3b-10.19 (Lecionário I, pág. 567)"
+  },
+  "s19_dom_sal": {
+   "momento": "Salmo Responsorial",
+   "referencia": "Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)",
+   "day": "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+   "text": "Salmo responsorial\nSl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)\nR. Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade.\nEsperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. Canto novo ele pôs em meus lábios, um poema em louvor ao Senhor. R.\nSacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados. R.\nE então eu vos disse: “Eis que venho!” Sobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!” R.\nBoas-novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios R.",
+   "title": "Salmo Responsorial — Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a) (Lecionário I, pág. 568)"
+  },
+  "s19_dom_l2": {
+   "momento": "2ª Leitura",
+   "referencia": "1Cor 6,13c-15a.17-20",
+   "day": "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+   "text": "SEGUNDA LEITURA\nLeitura da Primeira Carta de São Paulo aos Coríntios 6,13c-15a.17-20\nIrmãos:\n13c\nO corpo não é para a imoralidade, mas para o Senhor, e o Senhor é para o corpo;\n14\ne Deus, que ressuscitou o Senhor, nos ressuscitará também a nós, pelo seu poder.\n15a\nPorventura ignorais que vossos corpos são membros de Cristo?\n17\nQuem adere ao Senhor torna-se com ele um só espírito.\n18\nFugi da imoralidade. Em geral, qualquer pecado que uma pessoa venha a cometer fica fora do seu corpo. Mas o fornicador peca contra o seu próprio corpo.\n19\nOu ignorais que o vosso corpo é santuário do Espírito Santo, que mora em vós e que vos é dado por Deus? E, portanto, ignorais também que vós não pertenceis a vós mesmos?\n20\nDe fato, fostes comprados, e por preço muito alto. Então, glorificai a Deus com o vosso corpo.\nPalavra do Senhor.",
+   "title": "2ª Leitura — 1Cor 6,13c-15a.17-20 (Lecionário I, pág. 568)"
+  },
+  "s19_dom_acl": {
+   "momento": "Aclamação ao Evangelho",
+   "referencia": "Jo 1,41.17b",
+   "day": "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+   "text": "Aclamação ao Evangelho\nJo 1,41.17b\nR. Aleluia, Aleluia, Aleluia.\nV. Encontramos o Messias, Jesus Cristo, de graça e verdade ele é pleno; de sua imensa riqueza graças, sem fim, recebemos.",
+   "title": "Aclamação ao Evangelho — Jo 1,41.17b"
+  },
+  "s19_dom_ev": {
+   "momento": "Evangelho",
+   "referencia": "Jo 1,35-42",
+   "day": "Fim de Semana (16 e 17/01) — 2º Domingo do Tempo Comum",
+   "text": "EVANGELHO\nProclamação do Evangelho de Jesus Cristo segundo João 1,35-42\nNaquele tempo,\n35\nJoão estava de novo com dois de seus discípulos\n36\ne, vendo Jesus passar, disse: “Eis o Cordeiro de Deus!”\n37\nOuvindo essas palavras, os dois discípulos seguiram Jesus.\n38\nVoltando-se para eles e vendo que o estavam seguindo, Jesus perguntou: “O que estais procurando?” Eles disseram: “Rabi (que quer dizer: Mestre), onde moras?”\n39\nJesus respondeu: “Vinde ver”. Foram pois ver onde ele morava e, nesse dia, permaneceram com ele. Era por volta das quatro da tarde.\n40\nAndré, irmão de Simão Pedro, era um dos dois que ouviram as palavras de João e seguiram Jesus.\n41\nEle foi encontrar primeiro seu irmão Simão e lhe disse: “Encontramos o Messias” (que quer dizer: Cristo).\n42\nEntão André conduziu Simão a Jesus. Jesus olhou bem para ele e disse: “Tu és Simão, filho de João; tu serás chamado Cefas” (que quer dizer: Pedra).\nPalavra da Salvação.",
+   "title": "Evangelho — Jo 1,35-42 (Lecionário I, pág. 569)"
+  }
+ },
+ "antifonas": {
+  "antifonas_19": {
+   "title": "Antífonas, Aclamação e Citações para a transmissão — 2º Domingo do Tempo Comum (16 e 17/01/2027)",
+   "items": [
+    {
+     "label": "Antífona de Entrada",
+     "reference": "Missal Romano — Cf. Sl 65,4",
+     "text": "Toda a terra vos adore com respeito, e proclame o louvor do vosso nome, ó Altíssimo."
+    },
+    {
+     "label": "Aclamação ao Evangelho",
+     "reference": "Jo 1,41.17b",
+     "text": "R. Aleluia, Aleluia, Aleluia.\nV. Encontramos o Messias, Jesus Cristo, de graça e verdade ele é pleno; de sua imensa riqueza graças, sem fim, recebemos."
+    },
+    {
+     "label": "Antífona de Comunhão",
+     "options": [
+      {
+       "reference": "Missal Romano — Cf. Sl 22,5",
+       "text": "Preparastes à minha frente uma mesa, o meu cálice transborda!"
+      },
+      {
+       "reference": "1)0 4,16",
+       "text": "Nós conhecemos o amor que Deus tem para conosco e acreditamos nele."
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "label": "Salmo Responsorial",
+     "text": "Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade. Esperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. Canto novo ele pôs em meus lábios, um poema em louvor ao Senhor. R. Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados. R. E então eu vos disse: “Eis que venho!” Sobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!” R. Boas-novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios R."
+    }
+   ]
+  }
+ },
+ "roteiros": {
+  "roteiro_18": {
+   "tipo": "roteiro",
+   "titulo": "Roteiro — 2º Domingo do Tempo Comum — 16 e 17/01/2027",
+   "fonte": "semanas/2027-01-11/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.docx",
+   "cabecalho": "● 2º DOMINGO DO TEMPO COMUM – 16 E 17 JANEIRO 2027 – ANO B – COR VERDE",
+   "secoes": [
+    {
+     "titulo": "Orientações",
+     "linhas": [
+      [
+       "Orientação",
+       "2º Domingo do Tempo Comum: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio dos Domingos do Tempo Comum I (pág. 474). Terminado o Tempo do Natal, volta-se à aclamação «Mistério da fé!» depois da consagração (regra 18). Bênção final simples."
+      ],
+      [
+       "Orientação",
+       "Procissão de entrada: cruz processional entre duas velas, diácono com o Evangeliário, coroinhas que servem o altar e sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão."
+      ],
+      [
+       "Orientação",
+       "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."
+      ],
+      [
+       "Orientação",
+       "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."
+      ],
+      [
+       "Orientação",
+       "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITOS INICIAIS",
+     "linhas": [
+      [
+       "Orientação",
+       "Antes do canto de entrada, o comentarista saúda a assembleia:"
+      ],
+      [
+       "Comentarista",
+       "Louvado seja Nosso Senhor Jesus Cristo!"
+      ],
+      [
+       "Todos",
+       "Para sempre seja louvado."
+      ],
+      [
+       "Orientação",
+       "O comentarista apresenta as intenções da Missa."
+      ],
+      [
+       "Orientação",
+       "Missas com transmissão (sábado e domingo, 18h30 – Igreja Matriz):"
+      ],
+      [
+       "Comentarista",
+       "As intenções desta Santa Missa são: (ler as intenções); por todas as intenções deixadas nos comentários das redes sociais e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."
+      ],
+      [
+       "Orientação",
+       "Demais Missas (sem transmissão):"
+      ],
+      [
+       "Comentarista",
+       "As intenções desta Santa Missa são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."
+      ],
+      [
+       "Orientação",
+       "Monição inicial:"
+      ],
+      [
+       "Comentarista",
+       "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! Neste 2º Domingo do Tempo Comum, a Palavra de Deus nos fala do chamado do Senhor: o jovem Samuel responde «Fala, Senhor, que teu servo escuta», e os primeiros discípulos, convidados por Jesus a «vir e ver», permanecem com ele. Que esta Eucaristia renove em nós a alegria de escutar e seguir o Senhor. Com alegria, acompanhemos a procissão de entrada, cantando."
+      ],
+      [
+       "Cantores",
+       "Canto de Entrada"
+      ],
+      [
+       "Sacerdote",
+       "Em nome do Pai ✠ e do Filho e do Espírito Santo."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."
+      ],
+      [
+       "Todos",
+       "Bendito seja Deus que nos reuniu no amor de Cristo."
+      ],
+      [
+       "Sacerdote",
+       "Irmãos e irmãs, reconheçamos os nossos pecados, para celebrarmos dignamente os santos mistérios."
+      ],
+      [
+       "Cantores",
+       "Ato Penitencial"
+      ],
+      [
+       "Sacerdote",
+       "(segue-se a absolvição sacerdotal)\nDeus todo-poderoso tenha compaixão de nós, perdoe os nossos pecados e nos conduza à vida eterna."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Orientação",
+       "Seguem-se as invocações Senhor, tende piedade de nós (Kýrie, eléison), caso já não tenham ocorrido no ato penitencial:"
+      ],
+      [
+       "Sacerdote",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Sacerdote",
+       "Cristo, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Cristo, tende piedade de nós."
+      ],
+      [
+       "Sacerdote",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Cantores e Todos",
+       "“Glória a Deus nas alturas” ."
+      ],
+      [
+       "Sacerdote",
+       "Oremos."
+      ],
+      [
+       "Orientação",
+       "Todos rezam em silêncio por alguns instantes (IGMR 54)."
+      ],
+      [
+       "Sacerdote",
+       "Oração da Coleta (pág. 384)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "LITURGIA DA PALAVRA",
+     "linhas": [
+      [
+       "Leitor",
+       "1Sm 3,3b-10.19"
+      ],
+      [
+       "Leitor",
+       "Palavra do Senhor."
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Orientação",
+       "Breve silêncio para meditar a Palavra (IGMR 56)."
+      ],
+      [
+       "Salmista",
+       "Salmo Responsorial Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)"
+      ],
+      [
+       "Leitor",
+       "1Cor 6,13c-15a.17-20"
+      ],
+      [
+       "Leitor",
+       "Palavra do Senhor."
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Cantores e Todos",
+       "Aclamação ao Evangelho ."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "O Senhor esteja convosco."
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Proclamação do Evangelho de Jesus Cristo segundo João."
+      ],
+      [
+       "Todos",
+       "Glória a vós, Senhor."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Jo 1,35-42"
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Palavra da Salvação."
+      ],
+      [
+       "Todos",
+       "Glória a vós, Senhor."
+      ],
+      [
+       "Sacerdote / Diácono",
+       "Homilia."
+      ],
+      [
+       "Sacerdote / Diácono",
+       "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."
+      ],
+      [
+       "Todos",
+       "Para sempre seja louvado."
+      ],
+      [
+       "Orientação",
+       "Breve silêncio depois da homilia (IGMR 66)."
+      ],
+      [
+       "Orientação",
+       "Às palavras «que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria», todos se inclinam."
+      ],
+      [
+       "Sacerdote e Todos",
+       "(Profissão de fé – Símbolo dos Apóstolos; pode ser substituído pelo Símbolo Niceno-Constantinopolitano, próprio do domingo)\nCreio em Deus Pai todo-poderoso, criador do céu e da terra; e em Jesus Cristo, seu único Filho, Nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos; creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."
+      ],
+      [
+       "Sacerdote",
+       "Faz a introdução às preces."
+      ],
+      [
+       "Diácono / Leitor",
+       "Conforme formulário de preces para cada horário."
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "LITURGIA EUCARÍSTICA",
+     "linhas": [
+      [
+       "Comentarista",
+       "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."
+      ],
+      [
+       "Cantores",
+       "Canto das Oferendas"
+      ],
+      [
+       "Sacerdote",
+       "Preparação das oferendas."
+      ],
+      [
+       "Sacerdote",
+       "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."
+      ],
+      [
+       "Todos",
+       "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."
+      ],
+      [
+       "Sacerdote",
+       "Oração sobre as Oferendas (pág. 384)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "O Senhor esteja convosco."
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Sacerdote",
+       "Corações ao alto."
+      ],
+      [
+       "Todos",
+       "O nosso coração está em Deus."
+      ],
+      [
+       "Sacerdote",
+       "Demos graças ao Senhor, nosso Deus."
+      ],
+      [
+       "Todos",
+       "É nosso dever e nossa salvação."
+      ],
+      [
+       "Sacerdote",
+       "Prefácio dos Domingos do Tempo Comum I – O mistério pascal e o povo de Deus (pág. 474)"
+      ],
+      [
+       "Sacerdote",
+       "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso, por Cristo, Senhor nosso.\nPor seu mistério pascal ele realizou a obra admirável de nos chamar do pecado e da escravidão da morte à glória de sermos agora raça escolhida, sacerdócio régio, nação santa e povo que vos pertence, para anunciarmos por toda parte os vossos grandes feitos, ó Pai, que nos chamastes das trevas à vossa luz maravilhosa.\nPor isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes, entoamos o hino da vossa glória, cantando a uma só voz:"
+      ],
+      [
+       "Todos",
+       "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"
+      ],
+      [
+       "Sacerdote",
+       "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."
+      ],
+      [
+       "Todos",
+       "Enviai o vosso Espírito Santo!"
+      ],
+      [
+       "Sacerdote",
+       "Estando para ser entregue e abraçando livremente a paixão, Jesus tomou o pão, pronunciou a bênção de ação de graças, partiu e o deu a seus discípulos, dizendo:\nTOMAI, TODOS E COMEI: ISTO É O MEU CORPO, QUE SERÁ ENTREGUE POR VÓS.\nDo mesmo modo, no fim da Ceia, ele tomou o cálice em suas mãos e, dando graças novamente, o entregou a seus discípulos, dizendo:\nTOMAI, TODOS E BEBEI: ESTE É O CÁLICE DO MEU SANGUE, O SANGUE DA NOVA E ETERNA ALIANÇA, QUE SERÁ DERRAMADO POR VÓS E POR TODOS PARA REMISSÃO DOS PECADOS. FAZEI ISTO EM MEMÓRIA DE MIM.\nMistério da fé!"
+      ],
+      [
+       "Todos",
+       "Anunciamos, Senhor, a vossa morte e proclamamos a vossa ressurreição. Vinde, Senhor Jesus!"
+      ],
+      [
+       "Sacerdote",
+       "Celebrando, pois, o memorial da morte e ressurreição do vosso Filho, nós vos oferecemos, ó Pai, o Pão da vida e o Cálice da salvação; e vos agradecemos porque nos tornastes dignos de estar aqui na vossa presença e vos servir."
+      ],
+      [
+       "Todos",
+       "Aceitai, ó Senhor, a nossa oferta!"
+      ],
+      [
+       "Sacerdote",
+       "Suplicantes, vos pedimos que, participando do Corpo e Sangue de Cristo, sejamos reunidos pelo Espírito Santo num só corpo."
+      ],
+      [
+       "Todos",
+       "O Espírito nos una num só corpo!"
+      ],
+      [
+       "Sacerdote",
+       "Lembrai-vos, ó Pai, da vossa Igreja que se faz presente pelo mundo inteiro; e aqui convocada no dia em que Cristo venceu a morte e nos fez participantes de sua vida imortal; que ela cresça na caridade, em comunhão com o Papa Leão, com o nosso Bispo Geremias, os bispos do mundo inteiro, os presbíteros, os diáconos e todos os ministros do vosso povo."
+      ],
+      [
+       "Todos",
+       "Lembrai-vos, ó Pai, da vossa Igreja!"
+      ],
+      [
+       "Sacerdote",
+       "Lembrai-vos também, na vossa misericórdia, dos nossos irmãos e irmãs que adormeceram na esperança da ressurreição e de todos os que partiram desta vida; acolhei-os junto a vós na luz da vossa face."
+      ],
+      [
+       "Todos",
+       "Concedei-lhes, ó Senhor, a luz eterna!"
+      ],
+      [
+       "Sacerdote",
+       "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."
+      ],
+      [
+       "Sacerdote",
+       "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITO DA COMUNHÃO",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Obedientes à palavra do Salvador e formados por seu divino ensinamento, ousamos dizer:"
+      ],
+      [
+       "Todos",
+       "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal."
+      ],
+      [
+       "Sacerdote",
+       "Livrai-nos de todos os males, ó Pai, e dai-nos hoje a vossa paz. Ajudados pela vossa misericórdia, sejamos sempre livres do pecado e protegidos de todos os perigos, enquanto aguardamos a feliz esperança e a vinda do nosso Salvador, Jesus Cristo."
+      ],
+      [
+       "Todos",
+       "Vosso é o Reino, o poder e a glória para sempre."
+      ],
+      [
+       "Sacerdote",
+       "Senhor Jesus Cristo, dissestes aos vossos Apóstolos: Eu vos deixo a paz, eu vos dou a minha paz. Não olheis os nossos pecados, mas a fé que anima vossa Igreja; dai-lhe, segundo o vosso desejo, a paz e a unidade. Vós que sois Deus com o Pai e o Espírito Santo."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "A paz do Senhor esteja sempre convosco."
+      ],
+      [
+       "Todos",
+       "O amor de Cristo nos uniu."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "(Opcional – abraço da paz) Irmãos e irmãs, saudai-vos em Cristo Jesus."
+      ],
+      [
+       "Orientação",
+       "Se houver o abraço da paz, cada um saúda sobriamente apenas quem está mais próximo (IGMR 82)."
+      ],
+      [
+       "Orientação",
+       "Fração do pão: enquanto o sacerdote parte o pão, canta-se ou diz-se o Cordeiro de Deus, repetindo-o enquanto durar a fração (IGMR 83)."
+      ],
+      [
+       "Todos",
+       "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus que tirais o pecado do mundo, dai-nos a paz."
+      ],
+      [
+       "Sacerdote",
+       "Felizes os convidados para a Ceia do Senhor. Eis o Cordeiro de Deus, que tira o pecado do mundo."
+      ],
+      [
+       "Todos",
+       "Senhor, eu não sou digno/a de que entreis em minha morada, mas dizei uma palavra e serei salvo/a."
+      ],
+      [
+       "Orientação",
+       "Comunhão do sacerdote (em silêncio)."
+      ],
+      [
+       "Comentarista",
+       "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."
+      ],
+      [
+       "Cantores",
+       "Canto da Comunhão ."
+      ],
+      [
+       "Orientação",
+       "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."
+      ],
+      [
+       "Sacerdote",
+       "Oremos."
+      ],
+      [
+       "Sacerdote",
+       "Oração depois da Comunhão (pág. 384)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITOS DE ENCERRAMENTO",
+     "linhas": [
+      [
+       "Pároco / Diácono / Comentarista",
+       "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."
+      ],
+      [
+       "Sacerdote",
+       "Bênção dos pães (quando houver)."
+      ],
+      [
+       "Sacerdote",
+       "Nossa Senhora Auxiliadora!"
+      ],
+      [
+       "Todos",
+       "Rogai por nós."
+      ],
+      [
+       "Sacerdote",
+       "O Senhor esteja convosco!"
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Sacerdote",
+       "Abençoe-vos Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Cantores",
+       "Canto Final."
+      ]
+     ]
+    }
+   ],
+   "pdf": "semanas/2027-01-11/pdf/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.pdf",
+   "pdfHash": "e36fef1dc83a58d8"
+  },
+  "preces_18": {
+   "tipo": "preces",
+   "titulo": "Preces — 2º Domingo do Tempo Comum",
+   "fonte": "semanas/2027-01-11/PRECES - 2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027.docx",
+   "cabecalho": "● PRECES – 2º DOMINGO DO TEMPO COMUM – 16 E 17 JANEIRO 2027",
+   "formularios": [
+    {
+     "titulo": "Data: 16/01/2027 — Horário: Sábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio)",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Demos graças a Deus que auxilia e protege o povo que escolheu como sua herança para que viva feliz. Recordando seu amor, aclamemos dizendo:"
+      ],
+      [
+       "Todos",
+       "R. Senhor, nós confiamos em vós!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Deus de bondade, nós vos pedimos pelo nosso Papa Leão e pelo nosso bispo Geremias; protegei-os com o vosso poder e santificai-os com a vossa graça, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, nós confiamos em vós!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Confortai os doentes e tornai-os participantes da paixão de Cristo por seus sofrimentos, para que sintam continuamente a sua consolação, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, nós confiamos em vós!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Envolvei com vossa misericórdia os que morreram, e dai-lhes um lugar no céu, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Senhor, nós confiamos em vós!"
+      ],
+      [
+       "Todos / Telão",
+       "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "Data: 17/01/2027 — Horário: Domingo 09h00 e 11h00",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Demos graças a nosso Salvador, que veio a este mundo para ser Deus-conosco; e o aclamemos, dizendo:"
+      ],
+      [
+       "Todos",
+       "R. Cristo, rei da glória, sede nossa luz e alegria!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Senhor Jesus Cristo, luz que vem do alto e primícias da ressurreição futura, dai-nos a graça de vos seguirmos, para que, livres das sombras da morte, caminhemos sempre na luz da vida, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Cristo, rei da glória, sede nossa luz e alegria!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Mostrai-nos vossa bondade, refletida em todas as criaturas, para contemplarmos em todas elas a vossa glória, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Cristo, rei da glória, sede nossa luz e alegria!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Não permitais, Senhor, que hoje sejamos vencidos pelo mal, mas tornai-nos vencedores do mal pelo bem, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Cristo, rei da glória, sede nossa luz e alegria!"
+      ],
+      [
+       "Todos / Telão",
+       "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "Data: 17/01/2027 — Horário: Domingo 18h30",
+     "linhas": [
+      [
+       "Sacerdote",
+       "Louvor e honra a Cristo que vive eternamente para interceder por nós, e que dá a salvação àqueles que, por seu intermédio, se aproximam de Deus. Firmes nesta fé, imploremos:"
+      ],
+      [
+       "Todos",
+       "R. Lembrai-vos, Senhor, do vosso povo!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Conservai a aliança que selastes com o vosso sangue, e santificai a vossa Igreja, para que seja imaculada, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Lembrai-vos, Senhor, do vosso povo!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Senhor, do lugar em que habitais, lembrai-vos desta vossa comunidade, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Lembrai-vos, Senhor, do vosso povo!"
+      ],
+      [
+       "Diácono / Leitor",
+       "Recebei, Senhor, as almas dos nossos irmãos e irmãs que morreram, e concedei-lhes vosso perdão e a glória eterna, nós vos pedimos."
+      ],
+      [
+       "Todos",
+       "R. Lembrai-vos, Senhor, do vosso povo!"
+      ],
+      [
+       "Todos / Telão",
+       "Oração do Jubileu de Diamante – 60 anos da Paróquia\nDeus de infinita bondade, nós Vos bendizemos pelo Jubileu de Diamante da nossa Paróquia Nossa Senhora Auxiliadora. Damos-Vos graças por estes 60 anos, edificados pelo suor, pela força e pelo trabalho incansável da nossa comunidade.\nNós Vos suplicamos: inflamai em nós um coração sempre acolhedor e missionário, cheio de amor pelas nossas famílias e pelos jovens. Ensinai-nos a transformar o nosso esforço de cada dia em verdadeira oração e serviço aos irmãos.\nConfiantes na Virgem Maria, com a certeza inabalável de que a Mãe de Deus nos conduz e tudo providencia, pedimos que a Auxiliadora dos Cristãos seja o amparo de nossas famílias e a nossa eterna defensora.\nPor Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém!"
+      ],
+      [
+       "Sacerdote",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    }
+   ],
+   "pdf": "semanas/2027-01-11/pdf/PRECES - 2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027.pdf",
+   "pdfHash": "e6f412b3b6e3252c"
+  }
+ }
+}

@@ -77,7 +77,12 @@ const ASSETS = [
   "./semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
   "./semanas/2027-01-04/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.docx",
   "./semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
-  "./semanas/2027-01-04/pdf/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.pdf"
+  "./semanas/2027-01-04/pdf/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.pdf",
+  "./semanas/2027-01-11/Leituras 11 a 17 janeiro 2027.docx",
+  "./semanas/2027-01-11/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.docx",
+  "./semanas/2027-01-11/PRECES - 2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027.docx",
+  "./semanas/2027-01-11/pdf/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.pdf",
+  "./semanas/2027-01-11/pdf/PRECES - 2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027.pdf"
 ];
 const clientVersions = new Map();
 let preparing;
