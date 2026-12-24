@@ -11,7 +11,8 @@
   "deum",
   "mae_deus",
   "rito",
-  "solene"
+  "solene",
+  "palavra"
  ],
  "precesExtras": [
   "deum",
@@ -410,6 +411,11 @@
   "botoes": [
    {
     "tipo": "roteiro",
+    "chave": "palavra",
+    "rotulo": "Roteiro — Epifania do Senhor · Sábado 19h00 (Capela) · Celebração da Palavra"
+   },
+   {
+    "tipo": "roteiro",
     "chave": "solene",
     "rotulo": "Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene"
    }
@@ -419,6 +425,7 @@
   "semanas/2026-12-28/Leituras 28 dezembro 2026 a 3 janeiro 2027.docx",
   "semanas/2026-12-28/EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.docx",
   "semanas/2026-12-28/EPIFANIA DO SENHOR - DOMINGO 18H30 - 3 JANEIRO 2027.docx",
+  "semanas/2026-12-28/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.docx",
   "semanas/2026-12-28/PRECES - EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.docx",
   "semanas/2026-12-28/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.docx",
   "semanas/2026-12-28/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.docx",
@@ -2026,11 +2033,6 @@
      "local": "Igreja Matriz"
     },
     {
-     "data": "2027-01-02",
-     "hora": "19h00",
-     "local": "Capela São Domingos Sávio"
-    },
-    {
      "data": "2027-01-03",
      "hora": "09h00",
      "local": "Igreja Matriz"
@@ -2042,7 +2044,7 @@
     }
    ],
    "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.pdf",
-   "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – 2 E 3 DE JANEIRO DE 2027 – COR BRANCA Demais Missas: sábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · domingo 9h00 e 11h00 (Igreja Matriz)",
+   "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – 2 E 3 DE JANEIRO DE 2027 – COR BRANCA Demais Missas: sábado 18h30 · domingo 9h00 e 11h00 (Igreja Matriz)",
    "secoes": [
     {
      "titulo": "Orientações",
@@ -2615,7 +2617,7 @@
      ]
     }
    ],
-   "pdfHash": "50018680dab9b3e8"
+   "pdfHash": "4bf984f9476a67ca"
   },
   "preces_16": {
    "tipo": "preces",
@@ -3425,6 +3427,450 @@
     }
    ],
    "pdfHash": "8746a93c1d4a6904"
+  },
+  "roteiro_16_palavra": {
+   "tipo": "roteiro",
+   "titulo": "Roteiro — Epifania do Senhor — Sábado 19h00 (Capela São Domingos Sávio) — Celebração da Palavra — 02/01/2027",
+   "botao": "📖 Roteiro — Epifania do Senhor · Sábado 19h00 (Capela) · Celebração da Palavra",
+   "fonte": "semanas/2026-12-28/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.docx",
+   "missas": [
+    {
+     "data": "2027-01-02",
+     "hora": "19h00",
+     "local": "Capela São Domingos Sávio"
+    }
+   ],
+   "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – CELEBRAÇÃO DA PALAVRA COM A DISTRIBUIÇÃO DA EUCARISTIA – SÁBADO, 2 DE JANEIRO DE 2027 – COR BRANCA Roteiro próprio: sábado 19h00 – Capela São Domingos Sávio – preside o diácono",
+   "secoes": [
+    {
+     "titulo": "Orientações",
+     "linhas": [
+      [
+       "Orientação",
+       "Epifania do Senhor (Solenidade) – Celebração da Palavra com a distribuição da Eucaristia, presidida pelo diácono (sábado, 19h00 – Capela São Domingos Sávio; sem transmissão). Glória e Creio. Não há Liturgia Eucarística: depois das preces, coleta fraterna e louvor e ação de graças; em seguida, o Rito da Comunhão com a Eucaristia já consagrada, guardada no sacrário. Oração da Coleta e Oração depois da Comunhão do Missal (pág. 144). Anúncio da Páscoa e das Festas Móveis depois do Evangelho, como nas Missas da Epifania."
+      ],
+      [
+       "Orientação",
+       "O comentarista, 10 minutos antes de iniciar a celebração, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."
+      ],
+      [
+       "Orientação",
+       "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a celebração."
+      ],
+      [
+       "Orientação",
+       "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."
+      ],
+      [
+       "Orientação",
+       "Antes da celebração, o diácono e os MESC conferem a quantidade de hóstias consagradas no sacrário da capela e deixam o corporal sobre o altar. Não há cálice, patena com hóstias para consagrar, galhetas nem lavabo."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITOS INICIAIS",
+     "linhas": [
+      [
+       "Orientação",
+       "Antes do canto de entrada, o comentarista saúda a assembleia:"
+      ],
+      [
+       "Comentarista",
+       "Louvado seja Nosso Senhor Jesus Cristo!"
+      ],
+      [
+       "Todos",
+       "Para sempre seja louvado."
+      ],
+      [
+       "Orientação",
+       "O comentarista apresenta as intenções da celebração (sem transmissão):"
+      ],
+      [
+       "Comentarista",
+       "As intenções desta celebração são: (ler as intenções); e as que trazemos em nossos corações, as quais serão apresentadas ao Senhor."
+      ],
+      [
+       "Orientação",
+       "Monição inicial:"
+      ],
+      [
+       "Comentarista",
+       "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! É uma alegria acolher cada um de vocês, as famílias e os visitantes. Com alegria, acompanhemos a procissão de entrada, cantando."
+      ],
+      [
+       "Cantores",
+       "Canto de Entrada"
+      ],
+      [
+       "Diácono",
+       "Em nome do Pai ✠ e do Filho e do Espírito Santo."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Diácono",
+       "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."
+      ],
+      [
+       "Todos",
+       "Bendito seja Deus que nos reuniu no amor de Cristo."
+      ],
+      [
+       "Diácono",
+       "Irmãos e irmãs, reconheçamos os nossos pecados, para celebrarmos dignamente os santos mistérios."
+      ],
+      [
+       "Cantores",
+       "Ato Penitencial"
+      ],
+      [
+       "Diácono",
+       "Deus todo-poderoso tenha compaixão de nós, perdoe os nossos pecados e nos conduza à vida eterna."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Orientação",
+       "Seguem-se as invocações Senhor, tende piedade de nós (Kýrie, eléison), caso já não tenham ocorrido no ato penitencial:"
+      ],
+      [
+       "Diácono",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Diácono",
+       "Cristo, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Cristo, tende piedade de nós."
+      ],
+      [
+       "Diácono",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Todos",
+       "Senhor, tende piedade de nós."
+      ],
+      [
+       "Cantores e Todos",
+       "“Glória a Deus nas alturas” (sempre nas solenidades) ."
+      ],
+      [
+       "Diácono",
+       "Oremos."
+      ],
+      [
+       "Orientação",
+       "Todos rezam em silêncio por alguns instantes."
+      ],
+      [
+       "Diácono",
+       "Oração da Coleta (pág. 144)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "LITURGIA DA PALAVRA",
+     "linhas": [
+      [
+       "Leitor",
+       "Is 60,1-6"
+      ],
+      [
+       "Leitor",
+       "Palavra do Senhor."
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Orientação",
+       "Breve silêncio para meditar a Palavra."
+      ],
+      [
+       "Salmista",
+       "Salmo Responsorial Sl 71(72),1-2.7-8.10-11.12-13 (R. cf. 11)"
+      ],
+      [
+       "Leitor",
+       "Ef 3,2-3a.5-6"
+      ],
+      [
+       "Leitor",
+       "Palavra do Senhor."
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Cantores e Todos",
+       "Aclamação ao Evangelho ."
+      ],
+      [
+       "Diácono",
+       "O Senhor esteja convosco."
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Diácono",
+       "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
+      ],
+      [
+       "Todos",
+       "Glória a vós, Senhor."
+      ],
+      [
+       "Diácono",
+       "Mt 2,1-12"
+      ],
+      [
+       "Diácono",
+       "Palavra da Salvação."
+      ],
+      [
+       "Todos",
+       "Glória a vós, Senhor."
+      ],
+      [
+       "Orientação",
+       "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono (ou um cantor) o proclama do ambão, em todas as Missas do fim de semana."
+      ],
+      [
+       "Diácono / Cantor",
+       "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Diácono",
+       "Homilia."
+      ],
+      [
+       "Diácono",
+       "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."
+      ],
+      [
+       "Todos",
+       "Para sempre seja louvado."
+      ],
+      [
+       "Orientação",
+       "Breve silêncio depois da homilia."
+      ],
+      [
+       "Diácono e Todos",
+       "(Profissão de fé – Símbolo Niceno-Constantinopolitano) Creio em um só Deus, Pai todo-poderoso, criador do céu e da terra, de todas as coisas visíveis e invisíveis. Creio em um só Senhor, Jesus Cristo, Filho Unigênito de Deus, nascido do Pai antes de todos os séculos: Deus de Deus, luz da luz, Deus verdadeiro de Deus verdadeiro, gerado, não criado, consubstancial ao Pai. Por ele todas as coisas foram feitas. E por nós, homens, e para nossa salvação, desceu dos céus (todos se inclinam) e se encarnou pelo Espírito Santo, no seio da Virgem Maria, e se fez homem. Também por nós foi crucificado sob Pôncio Pilatos; padeceu e foi sepultado. Ressuscitou ao terceiro dia, conforme as Escrituras, e subiu aos céus, onde está sentado à direita do Pai. E de novo há de vir, em sua glória, para julgar os vivos e os mortos; e o seu reino não terá fim. Creio no Espírito Santo, Senhor que dá a vida, e procede do Pai e do Filho; e com o Pai e o Filho é adorado e glorificado: ele que falou pelos profetas. Creio na Igreja, una, santa, católica e apostólica. Professo um só Batismo para a remissão dos pecados. E espero a ressurreição dos mortos e a vida do mundo que há de vir. Amém."
+      ],
+      [
+       "Diácono",
+       "Faz a introdução às preces."
+      ],
+      [
+       "Leitor",
+       "Conforme o formulário de preces de sábado (19h00)."
+      ],
+      [
+       "Diácono",
+       "Finaliza as preces."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "COLETA FRATERNA E LOUVOR",
+     "linhas": [
+      [
+       "Comentarista",
+       "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."
+      ],
+      [
+       "Cantores",
+       "Canto da coleta fraterna (canto de partilha, e não de apresentação das oferendas)"
+      ],
+      [
+       "Orientação",
+       "Não há apresentação das oferendas nem oração sobre as oferendas. Terminada a coleta, faz-se o louvor e ação de graças: bendiz-se a Deus pela sua glória e pela salvação realizada em Cristo (não se usa prefácio nem oração eucarística)."
+      ],
+      [
+       "Diácono",
+       "Irmãos e irmãs, bendigamos a Deus, que manifestou o seu Filho a todos os povos, e digamos juntos:"
+      ],
+      [
+       "Todos",
+       "Bendito sejais, Senhor, para sempre!"
+      ],
+      [
+       "Diácono",
+       "Pai santo, nós vos bendizemos porque, em Cristo, luz dos povos, revelastes a todas as nações o mistério da nossa salvação."
+      ],
+      [
+       "Todos",
+       "Bendito sejais, Senhor, para sempre!"
+      ],
+      [
+       "Diácono",
+       "Nós vos bendizemos pela estrela que guiou os magos até o Menino e pela fé que nos conduz até vós."
+      ],
+      [
+       "Todos",
+       "Bendito sejais, Senhor, para sempre!"
+      ],
+      [
+       "Diácono",
+       "Nós vos bendizemos pela vossa Palavra, que hoje ouvimos, e pelo Pão da vida, que vamos receber."
+      ],
+      [
+       "Todos",
+       "Bendito sejais, Senhor, para sempre!"
+      ],
+      [
+       "Diácono",
+       "Nós vos bendizemos pelos 60 anos da nossa Paróquia Nossa Senhora Auxiliadora e por esta comunidade da Capela São Domingos Sávio."
+      ],
+      [
+       "Todos",
+       "Bendito sejais, Senhor, para sempre!"
+      ]
+     ]
+    },
+    {
+     "titulo": "RITO DA COMUNHÃO",
+     "linhas": [
+      [
+       "Orientação",
+       "O diácono (ou um MESC) vai ao sacrário, traz a âmbula com a Eucaristia e a coloca sobre o corporal, no altar; faz genuflexão."
+      ],
+      [
+       "Diácono",
+       "Obedientes à palavra do Salvador e formados por seu divino ensinamento, ousamos dizer:"
+      ],
+      [
+       "Todos",
+       "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal."
+      ],
+      [
+       "Diácono",
+       "(Opcional – abraço da paz) Irmãos e irmãs, saudai-vos em Cristo Jesus."
+      ],
+      [
+       "Orientação",
+       "Se houver o abraço da paz, cada um saúda sobriamente apenas quem está mais próximo."
+      ],
+      [
+       "Diácono",
+       "Felizes os convidados para a Ceia do Senhor. Eis o Cordeiro de Deus, que tira o pecado do mundo."
+      ],
+      [
+       "Todos",
+       "Senhor, eu não sou digno/a de que entreis em minha morada, mas dizei uma palavra e serei salvo/a."
+      ],
+      [
+       "Orientação",
+       "O diácono comunga em silêncio e, com os MESC, distribui a Comunhão aos fiéis."
+      ],
+      [
+       "Comentarista",
+       "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."
+      ],
+      [
+       "Cantores",
+       "Canto da Comunhão ."
+      ],
+      [
+       "Orientação",
+       "Terminada a distribuição da Comunhão, o diácono (ou o MESC) leva a âmbula de volta ao sacrário; guarda-se um tempo de silêncio sagrado."
+      ],
+      [
+       "Diácono",
+       "Oremos."
+      ],
+      [
+       "Diácono",
+       "Oração depois da Comunhão (pág. 144)"
+      ],
+      [
+       "Todos",
+       "Amém."
+      ]
+     ]
+    },
+    {
+     "titulo": "RITOS DE ENCERRAMENTO",
+     "linhas": [
+      [
+       "Diácono / Comentarista",
+       "Avisos paroquiais e aniversariantes (breves comunicações)."
+      ],
+      [
+       "Diácono",
+       "Consagração a Nossa Senhora (na intenção dos aniversariantes, dos falecidos etc.)."
+      ],
+      [
+       "Diácono",
+       "Nossa Senhora Auxiliadora!"
+      ],
+      [
+       "Todos",
+       "Rogai por nós."
+      ],
+      [
+       "Diácono",
+       "O Senhor esteja convosco!"
+      ],
+      [
+       "Todos",
+       "Ele está no meio de nós."
+      ],
+      [
+       "Diácono",
+       "Abençoe-vos Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Diácono",
+       "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"
+      ],
+      [
+       "Todos",
+       "Graças a Deus."
+      ],
+      [
+       "Cantores",
+       "Canto Final."
+      ]
+     ]
+    }
+   ],
+   "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.pdf",
+   "pdfHash": "344c75ea1c6f11c4"
   }
  }
 }

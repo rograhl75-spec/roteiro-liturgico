@@ -1040,6 +1040,18 @@
       roteiros
     };
     finalizarSemana(semana);
+    // Regra 20: celebração (sem padre — presidida pelo diácono ou por ministro) sempre tem roteiro próprio.
+    const comRoteiroProprio = new Set(Object.entries(roteiros).filter(([k, r]) => r.tipo === 'roteiro' && r.missas && k !== `roteiro_${legado}`)
+      .flatMap(([, r]) => r.missas.map((m) => `${m.data} ${normalizarHora(m.hora)}`)));
+    for (const [data, linhas] of Object.entries(escala.porDia || {})) {
+      if (data < segunda || data > domingo) continue;
+      for (const [hora, local, responsavel, tipo] of linhas) {
+        if ((tipo || 'missa') !== 'missa' || !/^(di[áa]c|ministr|mesc)/i.test(String(responsavel || ''))) continue;
+        if (!comRoteiroProprio.has(`${data} ${normalizarHora(hora)}`)) {
+          avisos.push(`${dataCurta(data)} ${hora} (${local}): ${responsavel} preside — é Celebração da Palavra e precisa de roteiro próprio (regra 20; modelo em semanas/2026-12-28, «… CELEBRAÇÃO DA PALAVRA …»).`);
+        }
+      }
+    }
     return { semana, avisos: [...new Set(avisos)] };
   }
 

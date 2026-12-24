@@ -38,22 +38,28 @@
   /* Roteiros próprios de um horário (regra 14 de docs/REGRAS_ROTEIROS.md): cada Missa da escala
      ganha o botão do roteiro que vale para ela. "missas": [{ data, hora, local }] no roteiro. */
   let roteiroDaMissa = {};
+  let celebracaoDaPalavra = {};
   const horaChave = (hora) => String(hora).toLowerCase().replace(/\s/g, '').replace(/^(\d)h/, '0$1h');
   function mapearRoteirosPorMissa(semana) {
     roteiroDaMissa = {};
+    celebracaoDaPalavra = {};
     const documentos = window.roteirosData || {};
     const prefixo = `roteiro_${semana.legacyWeek}`;
     for (const [chave, doc] of Object.entries(documentos)) {
       if (chave !== prefixo && !chave.startsWith(`${prefixo}_`)) continue;
       const extra = chave === prefixo ? '' : chave.slice(prefixo.length + 1);
-      for (const missa of doc.missas || []) roteiroDaMissa[`${missa.data} ${horaChave(missa.hora)}`] = extra;
+      const palavra = /celebra[çc][ãa]o da palavra/i.test(`${doc.titulo || ''} ${doc.botao || ''}`);
+      for (const missa of doc.missas || []) {
+        roteiroDaMissa[`${missa.data} ${horaChave(missa.hora)}`] = extra;
+        if (palavra) celebracaoDaPalavra[`${missa.data} ${horaChave(missa.hora)}`] = true;
+      }
     }
   }
   function botaoRoteiroDaMissa(data, hora) {
     const extra = roteiroDaMissa[`${data} ${horaChave(hora)}`];
     if (extra === undefined) return '';
     return extra
-      ? `<button type="button" class="missa-roteiro missa-roteiro-proprio" data-action="open-active-roteiro" data-roteiro-key="${extra}">⭐ Roteiro próprio desta Missa</button>`
+      ? `<button type="button" class="missa-roteiro missa-roteiro-proprio" data-action="open-active-roteiro" data-roteiro-key="${extra}">⭐ Roteiro próprio desta ${celebracaoDaPalavra[`${data} ${horaChave(hora)}`] ? 'celebração' : 'Missa'}</button>`
       : '<button type="button" class="missa-roteiro" data-action="open-active-roteiro">📖 Roteiro das demais Missas</button>';
   }
 
