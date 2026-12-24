@@ -442,7 +442,8 @@ window.semanasData = [
    "deum",
    "mae_deus",
    "rito",
-   "solene"
+   "solene",
+   "palavra"
   ],
   "precesExtras": [
    "deum",
@@ -841,6 +842,11 @@ window.semanasData = [
    "botoes": [
     {
      "tipo": "roteiro",
+     "chave": "palavra",
+     "rotulo": "Roteiro — Epifania do Senhor · Sábado 19h00 (Capela) · Celebração da Palavra"
+    },
+    {
+     "tipo": "roteiro",
      "chave": "solene",
      "rotulo": "Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene"
     }
@@ -850,6 +856,7 @@ window.semanasData = [
    "semanas/2026-12-28/Leituras 28 dezembro 2026 a 3 janeiro 2027.docx",
    "semanas/2026-12-28/EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.docx",
    "semanas/2026-12-28/EPIFANIA DO SENHOR - DOMINGO 18H30 - 3 JANEIRO 2027.docx",
+   "semanas/2026-12-28/EPIFANIA DO SENHOR - CELEBRAÇÃO DA PALAVRA - SÁBADO 19H00 CAPELA - 2 JANEIRO 2027.docx",
    "semanas/2026-12-28/PRECES - EPIFANIA DO SENHOR - 2 E 3 JANEIRO 2027.docx",
    "semanas/2026-12-28/7º DIA NA OITAVA DO NATAL - TE DEUM - 31 DEZEMBRO 2026.docx",
    "semanas/2026-12-28/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.docx",
