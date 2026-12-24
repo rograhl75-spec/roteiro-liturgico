@@ -857,6 +857,359 @@ window.semanasData = [
    "semanas/2026-12-28/PRECES - SANTA MARIA MÃE DE DEUS - 1 JANEIRO 2027.docx",
    "semanas/2026-12-28/RITO - TE DEUM - 31 DEZEMBRO 2026.docx"
   ]
+ },
+ {
+  "legacyWeek": 17,
+  "id": "2027-01-04",
+  "periodo": "4 a 10 de janeiro",
+  "shortTitle": "4 a 10 de janeiro — Batismo do Senhor",
+  "fullTitle": "Semana de 4 a 10 de janeiro de 2027 — Batismo do Senhor",
+  "roteiroLabel": "📖 Roteiro — Batismo do Senhor",
+  "precesLabel": "🙏 Preces — Batismo do Senhor",
+  "roteiroExtras": [],
+  "precesExtras": [],
+  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Dias de semana: féria do Tempo do Natal depois da Epifania (memória facultativa de São Raimundo, 7/1, não celebrada — regra da paróquia).",
+  "dias": [
+   {
+    "data": "2027-01-04",
+    "titulo": "Segunda-feira, 4 de Janeiro de 2027",
+    "dia": "Segunda",
+    "cor": "branco",
+    "grau": "Féria",
+    "celebracao": "Segunda-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+    "selecaoTitulo": "Segunda-feira — 04/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Laurindo"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "1Jo 3,22-4,6",
+      "s18_seg_l1",
+      "II / 136"
+     ],
+     [
+      "Salmo",
+      "Sl 2,7-8.10-11 (R. 8a)",
+      "s18_seg_sal",
+      "II / 137"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "cf. Mt 4,23",
+      "s18_seg_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mt 4,12-17.23-25",
+      "s18_seg_ev",
+      "II / 138"
+     ]
+    ],
+    "missal": {
+     "coleta": "146",
+     "oferendas": "147",
+     "comunhao": "147",
+     "eucaristica": "537 (OE II)",
+     "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+    }
+   },
+   {
+    "data": "2027-01-05",
+    "titulo": "Terça-feira, 5 de Janeiro de 2027",
+    "dia": "Terça",
+    "cor": "branco",
+    "grau": "Féria",
+    "celebracao": "Terça-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+    "selecaoTitulo": "Terça-feira — 05/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "1Jo 4,7-10",
+      "s18_ter_l1",
+      "II / 139"
+     ],
+     [
+      "Salmo",
+      "Sl 71(72),1-2.3-4ab.7-8 (R. cf. 11)",
+      "s18_ter_sal",
+      "II / 139"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "Lc 4,18",
+      "s18_ter_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mc 6,34-44",
+      "s18_ter_ev",
+      "II / 140"
+     ]
+    ],
+    "missal": {
+     "coleta": "148",
+     "oferendas": "148",
+     "comunhao": "149",
+     "eucaristica": "537 (OE II)",
+     "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+    }
+   },
+   {
+    "data": "2027-01-06",
+    "titulo": "Quarta-feira, 6 de Janeiro de 2027",
+    "dia": "Quarta",
+    "cor": "branco",
+    "grau": "Féria",
+    "celebracao": "Quarta-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+    "selecaoTitulo": "Quarta-feira — 06/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "1Jo 4,11-18",
+      "s18_qua_l1",
+      "II / 141"
+     ],
+     [
+      "Salmo",
+      "Sl 71(72),1-2.10-11.12-13 (R. cf. 11)",
+      "s18_qua_sal",
+      "II / 142"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "cf. 1Tm 3,16",
+      "s18_qua_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Mc 6,45-52",
+      "s18_qua_ev",
+      "II / 142"
+     ]
+    ],
+    "missal": {
+     "coleta": "150",
+     "oferendas": "150",
+     "comunhao": "151",
+     "eucaristica": "537 (OE II)",
+     "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+    }
+   },
+   {
+    "data": "2027-01-07",
+    "titulo": "Quinta-feira, 7 de Janeiro de 2027",
+    "dia": "Quinta",
+    "cor": "branco",
+    "grau": "Féria",
+    "celebracao": "Quinta-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+    "selecaoTitulo": "Quinta-feira — 07/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Laurindo"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "1Jo 4,19–5,4",
+      "s18_qui_l1",
+      "II / 143"
+     ],
+     [
+      "Salmo",
+      "Sl 71(72),1-2.14.15bc.17 (R. cf. 11)",
+      "s18_qui_sal",
+      "II / 144"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "Lc 4,18",
+      "s18_qui_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Lc 4,14-22a",
+      "s18_qui_ev",
+      "II / 144"
+     ]
+    ],
+    "missal": {
+     "coleta": "152",
+     "oferendas": "152",
+     "comunhao": "153",
+     "eucaristica": "537 (OE II)",
+     "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+    }
+   },
+   {
+    "data": "2027-01-08",
+    "titulo": "Sexta-feira, 8 de Janeiro de 2027",
+    "dia": "Sexta",
+    "cor": "branco",
+    "grau": "Féria",
+    "celebracao": "Sexta-feira do Tempo do Natal depois da Epifania — Féria do Tempo do Natal",
+    "selecaoTitulo": "Sexta-feira — 08/01",
+    "escala": [
+     [
+      "19h00",
+      "Igreja Matriz",
+      "Pe. Heriberto"
+     ]
+    ],
+    "leituras": [
+     [
+      "1ª Leitura",
+      "1Jo 5,5-13",
+      "s18_sex_l1",
+      "II / 145"
+     ],
+     [
+      "Salmo",
+      "Sl 147(147B),12-13.14-15.19-20 (R. 12a)",
+      "s18_sex_sal",
+      "II / 146"
+     ],
+     [
+      "Aclamação ao Evangelho",
+      "cf. Mt 4,23",
+      "s18_sex_acl",
+      ""
+     ],
+     [
+      "Evangelho",
+      "Lc 5,12-16",
+      "s18_sex_ev",
+      "II / 147"
+     ]
+    ],
+    "missal": {
+     "coleta": "154",
+     "oferendas": "154",
+     "comunhao": "155",
+     "eucaristica": "537 (OE II)",
+     "prefacio": "458 (Epifania do Senhor; ou do Natal, 455-457)"
+    }
+   }
+  ],
+  "fimDeSemana": {
+   "titulo": "Fim de semana: 9 e 10 de Janeiro de 2027",
+   "dia": "Sábado",
+   "cor": "branco",
+   "grau": "Festa",
+   "celebracao": "Batismo do Senhor (Festa) — sábado vespertino e domingo",
+   "selecaoTitulo": "Fim de semana — 09 e 10/01 — Batismo do Senhor",
+   "dias": [
+    {
+     "data": "2027-01-09",
+     "dia": "Sábado",
+     "escala": [
+      [
+       "18h30",
+       "Igreja Matriz",
+       "A definir"
+      ],
+      [
+       "19h00",
+       "Capela São Domingos Sávio",
+       "Pe. Heriberto"
+      ]
+     ]
+    },
+    {
+     "data": "2027-01-10",
+     "dia": "Domingo",
+     "escala": [
+      [
+       "09h00",
+       "Igreja Matriz",
+       "Pe. Heriberto"
+      ],
+      [
+       "11h00",
+       "Igreja Matriz",
+       "Pe. Heriberto"
+      ],
+      [
+       "18h30",
+       "Igreja Matriz",
+       "Pe. Heriberto"
+      ]
+     ]
+    }
+   ],
+   "leituras": [
+    [
+     "1ª Leitura",
+     "Is 42,1-4.6-7",
+     "s18_dom_l1",
+     "I / 418"
+    ],
+    [
+     "Salmo",
+     "Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)",
+     "s18_dom_sal",
+     "I / 418"
+    ],
+    [
+     "2ª Leitura",
+     "At 10,34-38",
+     "s18_dom_l2",
+     "I / 419"
+    ],
+    [
+     "Aclamação ao Evangelho",
+     "cf. Mc 9,7",
+     "s18_dom_acl",
+     ""
+    ],
+    [
+     "Evangelho",
+     "Mc 1,7-11",
+     "s18_dom_ev",
+     "I / 420"
+    ]
+   ],
+   "missal": {
+    "coleta": "158",
+    "oferendas": "159",
+    "comunhao": "160",
+    "eucaristica": "537 (OE II)",
+    "prefacio": "159 (Batismo do Senhor)",
+    "gloria": "Cantado (pág. 442)",
+    "creio": "Rezado (página omitida)"
+   },
+   "antifonas": "antifonas_18"
+  },
+  "documentos": [
+   "semanas/2027-01-04/Leituras 4 a 10 janeiro 2027.docx",
+   "semanas/2027-01-04/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.docx",
+   "semanas/2027-01-04/PRECES - BATISMO DO SENHOR - 9 E 10 JANEIRO 2027.docx"
+  ]
  }
 ];
 window.sacramentosData = [

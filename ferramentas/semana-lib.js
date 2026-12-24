@@ -605,6 +605,11 @@
   function chaveTemporal(info) {
     const texto = semAcento(`${info.linhaCelebracao} ${info.linhaSemana}`);
     const dow = diaDaSemana(info.data);
+    const mmddNatal = info.data.slice(5);
+    // Dias de semana do Tempo do Natal entre 2 de janeiro e a festa do Batismo (antes ou depois da Epifania):
+    // «Segunda-feira do Tempo do Natal depois da Epifania» é féria, não a Solenidade da Epifania.
+    if (dow !== 0 && mmddNatal >= '01-02' && mmddNatal <= '01-13' && /tempo do natal|epifania/.test(texto) &&
+        !/solenidade|festa|batismo do senhor/.test(texto)) return `NAT-JAN-${dow}`;
     for (const [rx, chave] of PALAVRAS_SOLENIDADES) if (rx.test(texto)) return chave;
     let m;
     if ((m = texto.match(/(\d+)º? domingo do tempo comum/))) return `TC-${m[1]}`;
@@ -669,8 +674,9 @@
     const grauLinha = grauDaLinha(info.linhaCelebracao);
     const temporalNaLinha = /semana d|domingo d/i.test(info.linhaCelebracao) && !grauLinha;
     const chave = chaveTemporal(info);
-    const solenidadeTemporal = chave && !/^(TC|ADV|QUA|PAS|DEZ)-/.test(chave);
-    let santo = !temporalNaLinha && !solenidadeTemporal ? indice.santos.find((s) => s.data === info.data.slice(5)) : null;
+    const solenidadeTemporal = chave && !/^(TC|ADV|QUA|PAS|DEZ|NAT-JAN)-/.test(chave);
+    // Féria do Tempo do Natal em janeiro: memória facultativa não é celebrada (regra da paróquia).
+    let santo = !temporalNaLinha && !solenidadeTemporal && !/^NAT-JAN-/.test(chave || '') ? indice.santos.find((s) => s.data === info.data.slice(5)) : null;
     const mmdd = info.data.slice(5);
     // Advento, de 17 a 24 de dezembro: as memórias cedem lugar à féria privilegiada.
     if (santo && mmdd >= '12-17' && mmdd <= '12-24' && !/festa|solenidade/i.test(`${grauLinha} ${santo.grau || ''}`)) santo = null;
@@ -721,6 +727,16 @@
           missal.creio = 'Rezado (página omitida)';
         }
         grau = grau || (dow === 0 ? 'Domingo' : solenidadeTemporal ? 'Solenidade' : 'Féria');
+        // Tempo do Natal (dias de semana de janeiro): Prefácio do Natal antes da Epifania;
+        // depois dela, Prefácio da Epifania ou do Natal (Missal, págs. 146-157).
+        if (/^NAT-JAN-/.test(chave)) {
+          const domAnterior = somarDias(info.data, -dow);
+          const depoisEpifania = /depois da epifania/.test(semAcento(info.linhaCelebracao)) ||
+            (domAnterior.slice(0, 4) === info.data.slice(0, 4) && domAnterior.slice(5) >= '01-02');
+          missal.prefacio = depoisEpifania ? '458 (Epifania do Senhor; ou do Natal, 455-457)' : '455 (Natal; ou 456, 457)';
+          delete missal.gloria;
+          grau = 'Féria';
+        }
         // Advento (dias de semana): OE II com o Prefácio do Advento I (até 16/12) ou II (17 a 24/12).
         if (/^(ADV|DEZ)-/.test(chave) && dow !== 0) {
           const nomePref = mmdd <= '12-16' ? 'Do Advento I' : 'Do Advento II';
