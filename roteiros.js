@@ -450,32 +450,10 @@ window.roteirosData = {
   },
   "roteiro_15": {
     "tipo": "roteiro",
-    "titulo": "Roteiro — Sagrada Família de Jesus, Maria e José — 26 e 27/12/2026 — demais Missas",
+    "titulo": "Roteiro — Sagrada Família de Jesus, Maria e José — 26 e 27/12/2026",
     "fonte": "semanas/2026-12-21/SAGRADA FAMÍLIA - 26 E 27 DEZEMBRO 2026 - ANO B.docx",
-    "missas": [
-      {
-        "data": "2026-12-26",
-        "hora": "18h30",
-        "local": "Igreja Matriz"
-      },
-      {
-        "data": "2026-12-26",
-        "hora": "19h00",
-        "local": "Capela São Domingos Sávio"
-      },
-      {
-        "data": "2026-12-27",
-        "hora": "09h00",
-        "local": "Igreja Matriz"
-      },
-      {
-        "data": "2026-12-27",
-        "hora": "11h00",
-        "local": "Igreja Matriz"
-      }
-    ],
     "pdf": "semanas/2026-12-21/pdf/SAGRADA FAMÍLIA - 26 E 27 DEZEMBRO 2026 - ANO B.pdf",
-    "cabecalho": "● SAGRADA FAMÍLIA DE JESUS, MARIA E JOSÉ – FESTA – 26 E 27 DEZEMBRO 2026 – ANO B – COR BRANCA Demais Missas: sábado 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · domingo 9h00 e 11h00 (Igreja Matriz)",
+    "cabecalho": "● SAGRADA FAMÍLIA DE JESUS, MARIA E JOSÉ – FESTA – 26 E 27 DEZEMBRO 2026 – ANO B – COR BRANCA",
     "secoes": [
       {
         "titulo": "Orientações",
@@ -643,7 +621,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "855ba3103d72676d"
+    "pdfHash": "2327d391ef9bdc48"
   },
   "preces_15": {
     "tipo": "preces",
@@ -747,198 +725,6 @@ window.roteirosData = {
     "botao": "🕯️ Bênção do presépio e ritos da Noite",
     "pdf": "semanas/2026-12-21/pdf/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.pdf",
     "pdfHash": "89d7d99b100487d3"
-  },
-  "roteiro_15_solene": {
-    "tipo": "roteiro",
-    "titulo": "Roteiro — Sagrada Família de Jesus, Maria e José — Domingo 18h30 (Missa solene) — 27/12/2026",
-    "fonte": "semanas/2026-12-21/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.docx",
-    "botao": "📖 Roteiro — Sagrada Família · Domingo 18h30 · Missa solene",
-    "missas": [
-      {
-        "data": "2026-12-27",
-        "hora": "18h30",
-        "local": "Igreja Matriz"
-      }
-    ],
-    "pdf": "semanas/2026-12-21/pdf/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.pdf",
-    "cabecalho": "● SAGRADA FAMÍLIA DE JESUS, MARIA E JOSÉ – FESTA – DOMINGO, 27 DE DEZEMBRO DE 2026 – 18h30 – IGREJA MATRIZ – ANO B – COR BRANCA Roteiro próprio desta Missa: Missa solene",
-    "secoes": [
-      {
-        "titulo": "Orientações",
-        "linhas": [
-          ["Orientação", "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados; fundo musical ao teclado na Oração da Coleta, no início e no final do Evangelho, na Oração sobre as Oferendas, na Oração depois da Comunhão e na Bênção Solene."],
-          ["Orientação", "Festa da Sagrada Família no domingo da Oitava do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Natal I (pág. 455; pode-se usar o II ou o III). Leituras: Eclo 3 e Cl 3 (opção da paróquia); Evangelho na forma longa ou breve. Pode-se usar a Bênção Solene do Natal (pág. 579), dizendo «este dia santíssimo»."],
-          ["Orientação", "Preparar, antes da Missa, um local próximo ao ambão para receber a imagem da Sagrada Família (mesa ou suporte firme, com toalha e flores, bem visível à assembleia). A imagem, já ornamentada, fica no fundo da igreja, com a família que vai levá-la, para entrar na procissão."],
-          ["Orientação", "Procissão de entrada, nesta ordem: turíbulo e naveta; cruz processional entre duas velas; uma família da comunidade levando a imagem da Sagrada Família; diácono com o Evangeliário; coroinhas que servem o altar; sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão. Os cantos de entrada, aclamação ao Evangelho e ofertório são mais prolongados por causa da incensação."],
-          ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
-          ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
-          ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
-        ]
-      },
-      {
-        "titulo": "RITOS INICIAIS",
-        "linhas": [
-          ["Orientação", "Antes do canto de entrada, o comentarista saúda a assembleia:"],
-          ["Comentarista", "Louvado seja Nosso Senhor Jesus Cristo!"],
-          ["Todos", "Para sempre seja louvado."],
-          ["Orientação", "O comentarista apresenta as intenções da Missa."],
-          ["Orientação", "Missa com transmissão (domingo, 18h30 – Igreja Matriz):"],
-          ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); por todas as intenções deixadas nos comentários das redes sociais e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
-          ["Orientação", "Monição inicial:"],
-          ["Comentarista", "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! É uma alegria acolher cada um de vocês, as famílias e os visitantes. Com alegria, acompanhemos a procissão de entrada, cantando."],
-          ["Cantores", "Canto de Entrada"],
-          ["Orientação", "Durante o canto de entrada, a família coloca a imagem da Sagrada Família no local preparado junto ao ambão, faz uma inclinação e volta ao seu lugar; em seguida, o sacerdote beija o altar."],
-          ["Orientação", "Incensação da cruz e do altar (IGMR 49 e 276)."],
-          ["Sacerdote", "Em nome do Pai ✠ e do Filho e do Espírito Santo."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."],
-          ["Todos", "Bendito seja Deus que nos reuniu no amor de Cristo."],
-          ["Sacerdote", "Irmãos e irmãs, reconheçamos os nossos pecados, para celebrarmos dignamente os santos mistérios."],
-          ["Cantores", "Ato Penitencial"],
-          ["Sacerdote", "(segue-se a absolvição sacerdotal)\nDeus todo-poderoso tenha compaixão de nós, perdoe os nossos pecados e nos conduza à vida eterna."],
-          ["Todos", "Amém."],
-          ["Orientação", "Seguem-se as invocações Senhor, tende piedade de nós (Kýrie, eléison), caso já não tenham ocorrido no ato penitencial:"],
-          ["Sacerdote", "Senhor, tende piedade de nós."],
-          ["Todos", "Senhor, tende piedade de nós."],
-          ["Sacerdote", "Cristo, tende piedade de nós."],
-          ["Todos", "Cristo, tende piedade de nós."],
-          ["Sacerdote", "Senhor, tende piedade de nós."],
-          ["Todos", "Senhor, tende piedade de nós."],
-          ["Cantores e Todos", "“Glória a Deus nas alturas” ."],
-          ["Sacerdote", "Oremos."],
-          ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta."],
-          ["Sacerdote", "Oração da Coleta (pág. 134)"],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "LITURGIA DA PALAVRA",
-        "linhas": [
-          ["Leitor", "Eclo 3,3-7.14-17a"],
-          ["Leitor", "Palavra do Senhor."],
-          ["Todos", "Graças a Deus."],
-          ["Orientação", "Breve silêncio para meditar a Palavra (IGMR 56)."],
-          ["Salmista", "Salmo Responsorial Sl 127(128),1-2.3.4-5 (R. cf. 1)"],
-          ["Leitor", "Cl 3,12-21"],
-          ["Leitor", "Palavra do Senhor."],
-          ["Todos", "Graças a Deus."],
-          ["Cantores e Todos", "Aclamação ao Evangelho ."],
-          ["Orientação", "Incensação do Evangeliário (IGMR 134)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."],
-          ["Diácono / Sacerdote", "O Senhor esteja convosco."],
-          ["Todos", "Ele está no meio de nós."],
-          ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Lucas."],
-          ["Todos", "Glória a vós, Senhor."],
-          ["Diácono / Sacerdote", "Lc 2,22-40 (ou, mais breve, Lc 2,22.39-40)"],
-          ["Diácono / Sacerdote", "Palavra da Salvação."],
-          ["Todos", "Glória a vós, Senhor."],
-          ["Sacerdote / Diácono", "Homilia."],
-          ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
-          ["Todos", "Para sempre seja louvado."],
-          ["Orientação", "Breve silêncio depois da homilia (IGMR 66)."],
-          ["Orientação", "Às palavras «E se encarnou pelo Espírito Santo, no seio da Virgem Maria, e se fez homem», todos se ajoelham."],
-          ["Sacerdote e Todos", "(Profissão de fé – Símbolo dos Apóstolos; pode ser substituído pelo Símbolo Niceno-Constantinopolitano, próprio do domingo)\nCreio em Deus Pai todo-poderoso, criador do céu e da terra; e em Jesus Cristo, seu único Filho, Nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos; creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."],
-          ["Sacerdote", "Faz a introdução às preces."],
-          ["Diácono / Leitor", "Conforme formulário de preces para cada horário."],
-          ["Sacerdote", "Finaliza as preces."],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "LITURGIA EUCARÍSTICA",
-        "linhas": [
-          ["Comentarista", "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."],
-          ["Cantores", "Canto das Oferendas"],
-          ["Sacerdote", "Preparação das oferendas."],
-          ["Orientação", "Incensação das oferendas, da cruz e do altar; depois, do sacerdote e do povo (IGMR 75)."],
-          ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
-          ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."],
-          ["Sacerdote", "Oração sobre as Oferendas (pág. 134)"],
-          ["Todos", "Amém."],
-          ["Sacerdote", "O Senhor esteja convosco."],
-          ["Todos", "Ele está no meio de nós."],
-          ["Sacerdote", "Corações ao alto."],
-          ["Todos", "O nosso coração está em Deus."],
-          ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
-          ["Todos", "É nosso dever e nossa salvação."],
-          ["Sacerdote", "Prefácio do Natal do Senhor I – Cristo, luz (pág. 455)"],
-          ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso.\nNo mistério da encarnação de vosso Filho, nova luz da vossa glória brilhou para nós. E, reconhecendo a Jesus como Deus visível a nossos olhos, aprendemos a amar nele a divindade que não vemos.\nPor isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes, entoamos o hino da vossa glória, cantando a uma só voz:"],
-          ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
-          ["Orientação", "Oração Eucarística II. Incensação na apresentação da hóstia e do cálice."],
-          ["Sacerdote", "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."],
-          ["Todos", "Enviai o vosso Espírito Santo!"],
-          ["Sacerdote", "Estando para ser entregue e abraçando livremente a paixão, Jesus tomou o pão, pronunciou a bênção de ação de graças, partiu e o deu a seus discípulos, dizendo:\nTOMAI, TODOS E COMEI: ISTO É O MEU CORPO, QUE SERÁ ENTREGUE POR VÓS.\nDo mesmo modo, no fim da Ceia, ele tomou o cálice em suas mãos e, dando graças novamente, o entregou a seus discípulos, dizendo:\nTOMAI, TODOS E BEBEI: ESTE É O CÁLICE DO MEU SANGUE, O SANGUE DA NOVA E ETERNA ALIANÇA, QUE SERÁ DERRAMADO POR VÓS E POR TODOS PARA REMISSÃO DOS PECADOS. FAZEI ISTO EM MEMÓRIA DE MIM.\nMistério da fé e do amor!"],
-          ["Todos", "Todas as vezes que comemos deste pão e bebemos deste cálice, anunciamos, Senhor, a vossa morte, enquanto esperamos a vossa vinda!"],
-          ["Sacerdote", "Celebrando, pois, o memorial da morte e ressurreição do vosso Filho, nós vos oferecemos, ó Pai, o Pão da vida e o Cálice da salvação; e vos agradecemos porque nos tornastes dignos de estar aqui na vossa presença e vos servir."],
-          ["Todos", "Aceitai, ó Senhor, a nossa oferta!"],
-          ["Sacerdote", "Suplicantes, vos pedimos que, participando do Corpo e Sangue de Cristo, sejamos reunidos pelo Espírito Santo num só corpo."],
-          ["Todos", "O Espírito nos una num só corpo!"],
-          ["Sacerdote", "Lembrai-vos, ó Pai, da vossa Igreja que se faz presente pelo mundo inteiro; e aqui convocada no dia em que Cristo venceu a morte e nos fez participantes de sua vida imortal; que ela cresça na caridade, em comunhão com o Papa Leão, com o nosso Bispo Geremias, os bispos do mundo inteiro, os presbíteros, os diáconos e todos os ministros do vosso povo."],
-          ["Todos", "Lembrai-vos, ó Pai, da vossa Igreja!"],
-          ["Sacerdote", "Lembrai-vos também, na vossa misericórdia, dos nossos irmãos e irmãs que adormeceram na esperança da ressurreição e de todos os que partiram desta vida; acolhei-os junto a vós na luz da vossa face."],
-          ["Todos", "Concedei-lhes, ó Senhor, a luz eterna!"],
-          ["Sacerdote", "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."],
-          ["Orientação", "O sacerdote canta o «Por Cristo» e todos respondem cantando o Amém."],
-          ["Sacerdote", "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."],
-          ["Todos", "Amém. (cantado)"]
-        ]
-      },
-      {
-        "titulo": "RITO DA COMUNHÃO",
-        "linhas": [
-          ["Sacerdote", "Obedientes à palavra do Salvador e formados por seu divino ensinamento, ousamos dizer:"],
-          ["Todos", "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal."],
-          ["Sacerdote", "Livrai-nos de todos os males, ó Pai, e dai-nos hoje a vossa paz. Ajudados pela vossa misericórdia, sejamos sempre livres do pecado e protegidos de todos os perigos, enquanto aguardamos a feliz esperança e a vinda do nosso Salvador, Jesus Cristo."],
-          ["Todos", "Vosso é o Reino, o poder e a glória para sempre."],
-          ["Sacerdote", "Senhor Jesus Cristo, dissestes aos vossos Apóstolos: Eu vos deixo a paz, eu vos dou a minha paz. Não olheis os nossos pecados, mas a fé que anima vossa Igreja; dai-lhe, segundo o vosso desejo, a paz e a unidade. Vós que sois Deus com o Pai e o Espírito Santo."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "A paz do Senhor esteja sempre convosco."],
-          ["Todos", "O amor de Cristo nos uniu."],
-          ["Diácono / Sacerdote", "(Opcional – abraço da paz) Irmãos e irmãs, saudai-vos em Cristo Jesus."],
-          ["Orientação", "Se houver o abraço da paz, cada um saúda sobriamente apenas quem está mais próximo (IGMR 82)."],
-          ["Orientação", "Fração do pão: enquanto o sacerdote parte o pão, canta-se ou diz-se o Cordeiro de Deus, repetindo-o enquanto durar a fração (IGMR 83)."],
-          ["Todos", "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós. Cordeiro de Deus que tirais o pecado do mundo, dai-nos a paz."],
-          ["Sacerdote", "Felizes os convidados para a Ceia do Senhor. Eis o Cordeiro de Deus, que tira o pecado do mundo."],
-          ["Todos", "Senhor, eu não sou digno/a de que entreis em minha morada, mas dizei uma palavra e serei salvo/a."],
-          ["Orientação", "Comunhão do sacerdote (em silêncio)."],
-          ["Comentarista", "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."],
-          ["Cantores", "Canto da Comunhão ."],
-          ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
-          ["Sacerdote", "Oremos."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."],
-          ["Sacerdote", "Oração depois da Comunhão (pág. 134)"],
-          ["Todos", "Amém."]
-        ]
-      },
-      {
-        "titulo": "RITOS DE ENCERRAMENTO",
-        "linhas": [
-          ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
-          ["Sacerdote", "Bênção dos pães (quando houver)."],
-          ["Sacerdote", "Nossa Senhora Auxiliadora!"],
-          ["Todos", "Rogai por nós."],
-          ["Sacerdote", "O Senhor esteja convosco!"],
-          ["Todos", "Ele está no meio de nós."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Bênção Solene."],
-          ["Orientação", "Bênção Solene:"],
-          ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
-          ["Sacerdote", "Bênção Solene – Natal do Senhor (pág. 579)\nO Deus de infinita bondade, que, pela encarnação do seu Filho, dissipou as trevas do mundo e, com seu glorioso nascimento, inundou de luz este dia santíssimo, expulse dos vossos corações as trevas dos vícios e vos ilumine com a luz das virtudes."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "Aquele que anunciou aos pastores pelo anjo a grande alegria do nascimento do Salvador, faça transbordar de alegria vossos corações e vos torne mensageiros do seu Evangelho."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "Aquele que, pela encarnação de seu Filho, uniu a terra ao céu, vos cumule com os dons da sua paz e da sua benevolência e vos torne participantes da Igreja celeste."],
-          ["Todos", "Amém."],
-          ["Sacerdote", "E a bênção de Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo, desça sobre vós e permaneça para sempre."],
-          ["Todos", "Amém."],
-          ["Diácono / Sacerdote", "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"],
-          ["Todos", "Graças a Deus."],
-          ["Cantores", "Canto Final."]
-        ]
-      }
-    ],
-    "pdfHash": "8707c6730c2d1eef"
   },
   "roteiro_16_deum": {
     "tipo": "roteiro",
@@ -2350,7 +2136,9 @@ window.roteirosData = {
           ["Cantores", "Canto Final."]
         ]
       }
-    ]
+    ],
+    "pdf": "semanas/2027-01-11/pdf/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.pdf",
+    "pdfHash": "e36fef1dc83a58d8"
   },
   "preces_18": {
     "tipo": "preces",
@@ -2406,6 +2194,8 @@ window.roteirosData = {
           ["Todos", "Amém."]
         ]
       }
-    ]
+    ],
+    "pdf": "semanas/2027-01-11/pdf/PRECES - 2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027.pdf",
+    "pdfHash": "e6f412b3b6e3252c"
   }
 };

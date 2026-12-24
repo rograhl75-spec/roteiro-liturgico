@@ -7,13 +7,12 @@ window.semanasData = [
   "periodo": "21 a 27 de dezembro",
   "shortTitle": "21 a 27 de dezembro — Natal do Senhor e Sagrada Família",
   "fullTitle": "Semana de 21 a 27 de dezembro de 2026 — Natal do Senhor e Sagrada Família de Jesus, Maria e José",
-  "roteiroLabel": "📖 Roteiro — Sagrada Família de Jesus, Maria e José (demais Missas)",
+  "roteiroLabel": "📖 Roteiro — Sagrada Família de Jesus, Maria e José",
   "precesLabel": "🙏 Preces — Sagrada Família de Jesus, Maria e José",
   "roteiroExtras": [
    "natal_noite",
    "natal_dia",
-   "rito",
-   "solene"
+   "rito"
   ],
   "precesExtras": [
    "natal_noite",
@@ -421,7 +420,6 @@ window.semanasData = [
   "documentos": [
    "semanas/2026-12-21/Leituras 21 a 27 dezembro 2026.docx",
    "semanas/2026-12-21/SAGRADA FAMÍLIA - 26 E 27 DEZEMBRO 2026 - ANO B.docx",
-   "semanas/2026-12-21/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.docx",
    "semanas/2026-12-21/PRECES - SAGRADA FAMÍLIA - 26 E 27 DEZEMBRO 2026.docx",
    "semanas/2026-12-21/NATAL DO SENHOR - MISSA DA NOITE - 24 DEZEMBRO 2026.docx",
    "semanas/2026-12-21/NATAL DO SENHOR - MISSA DO DIA - 25 DEZEMBRO 2026.docx",
