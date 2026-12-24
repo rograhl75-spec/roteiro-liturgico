@@ -1201,7 +1201,8 @@ window.semanasData = [
     "eucaristica": "537 (OE II)",
     "prefacio": "159 (Batismo do Senhor)",
     "gloria": "Cantado (pág. 442)",
-    "creio": "Rezado (página omitida)"
+    "creio": "Rezado (página omitida)",
+    "bencao": "580 (da Epifania do Senhor)"
    },
    "antifonas": "antifonas_18"
   },

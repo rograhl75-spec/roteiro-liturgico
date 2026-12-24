@@ -342,7 +342,8 @@
    "eucaristica": "537 (OE II)",
    "prefacio": "159 (Batismo do Senhor)",
    "gloria": "Cantado (pág. 442)",
-   "creio": "Rezado (página omitida)"
+   "creio": "Rezado (página omitida)",
+   "bencao": "580 (da Epifania do Senhor)"
   },
   "antifonas": "antifonas_18"
  },
@@ -572,11 +573,11 @@
      "linhas": [
       [
        "Orientação",
-       "Festa do Batismo do Senhor, que encerra o Tempo do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Batismo do Senhor (pág. 159). Rito da bênção e aspersão da água (Missal, Apêndice II, pág. 1224) no lugar do Ato Penitencial, recordando o nosso Batismo."
+       "Festa do Batismo do Senhor, que encerra o Tempo do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Batismo do Senhor (pág. 159). Rito da bênção e aspersão da água (Missal, Apêndice II, pág. 1224) no lugar do Ato Penitencial, recordando o nosso Batismo. Bênção Solene da Epifania do Senhor (pág. 580), própria do Tempo do Natal."
       ],
       [
        "Orientação",
-       "Ornamentação: preparar 4 aspersórios com fita branca. MESC: preparar 4 caldeirinhas, já com água antes do início da Missa, e escolher 3 ministros (ou 2, quando houver diácono) para auxiliar o sacerdote na aspersão; ao chegarem ao presbitério, eles pegam as caldeirinhas na credência e as levam ao sacerdote para a bênção da água e a aspersão do povo."
+       "Aspersão: preparar 4 caldeiras e 4 aspersórios. A Ornamentação prepara os 4 aspersórios com fita branca; os MESC preparam as 4 caldeiras, já com água antes do início da Missa, e escolhem 3 ministros (ou 2, quando houver diácono) para auxiliar o sacerdote na aspersão. Ao chegarem ao presbitério, eles pegam as caldeiras e os aspersórios na credência e os levam ao sacerdote para a bênção da água e a aspersão do povo."
       ],
       [
        "Orientação",
@@ -685,7 +686,7 @@
       ],
       [
        "Orientação",
-       "O sacerdote asperge a si mesmo, os ministros e o povo, percorrendo a igreja, auxiliado pelos MESC com as caldeirinhas."
+       "O sacerdote asperge a si mesmo, os ministros e o povo, percorrendo a igreja, auxiliado pelos MESC com as caldeiras e os aspersórios."
       ],
       [
        "Cantores",
@@ -1108,8 +1109,40 @@
        "Ele está no meio de nós."
       ],
       [
+       "Orientação",
+       "Bênção Solene:"
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Inclinai-vos para receber a bênção."
+      ],
+      [
        "Sacerdote",
-       "Abençoe-vos Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo."
+       "Bênção Solene – Epifania do Senhor (pág. 580)\nDeus, que vos chamou das trevas à sua luz admirável, derrame benigno sobre vós as suas bênçãos e confirme os vossos corações na fé, na esperança e na caridade."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "Porque seguis confiantes o Cristo, que hoje se manifestou ao mundo como luz que ilumina as trevas, Deus vos torne também uma luz para vossos irmãos e irmãs."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "Terminada a vossa peregrinação, possais chegar ao Cristo Senhor, luz da luz, que os magos procuravam guiados pela estrela e com grande alegria encontraram."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Sacerdote",
+       "E a bênção de Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo, desça sobre vós e permaneça para sempre."
       ],
       [
        "Todos",
@@ -1131,7 +1164,7 @@
     }
    ],
    "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
-   "pdfHash": "de0e311aae7d04f9"
+   "pdfHash": "8ef8dea900b1c07b"
   },
   "preces_17": {
    "tipo": "preces",

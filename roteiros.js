@@ -1817,8 +1817,8 @@ window.roteirosData = {
       {
         "titulo": "Orientações",
         "linhas": [
-          ["Orientação", "Festa do Batismo do Senhor, que encerra o Tempo do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Batismo do Senhor (pág. 159). Rito da bênção e aspersão da água (Missal, Apêndice II, pág. 1224) no lugar do Ato Penitencial, recordando o nosso Batismo."],
-          ["Orientação", "Ornamentação: preparar 4 aspersórios com fita branca. MESC: preparar 4 caldeirinhas, já com água antes do início da Missa, e escolher 3 ministros (ou 2, quando houver diácono) para auxiliar o sacerdote na aspersão; ao chegarem ao presbitério, eles pegam as caldeirinhas na credência e as levam ao sacerdote para a bênção da água e a aspersão do povo."],
+          ["Orientação", "Festa do Batismo do Senhor, que encerra o Tempo do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Batismo do Senhor (pág. 159). Rito da bênção e aspersão da água (Missal, Apêndice II, pág. 1224) no lugar do Ato Penitencial, recordando o nosso Batismo. Bênção Solene da Epifania do Senhor (pág. 580), própria do Tempo do Natal."],
+          ["Orientação", "Aspersão: preparar 4 caldeiras e 4 aspersórios. A Ornamentação prepara os 4 aspersórios com fita branca; os MESC preparam as 4 caldeiras, já com água antes do início da Missa, e escolhem 3 ministros (ou 2, quando houver diácono) para auxiliar o sacerdote na aspersão. Ao chegarem ao presbitério, eles pegam as caldeiras e os aspersórios na credência e os levam ao sacerdote para a bênção da água e a aspersão do povo."],
           ["Orientação", "Procissão de entrada: cruz processional entre duas velas, diácono com o Evangeliário, coroinhas que servem o altar e sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
@@ -1849,7 +1849,7 @@ window.roteirosData = {
           ["Orientação", "Após um momento de silêncio, o sacerdote prossegue de mãos unidas:"],
           ["Sacerdote", "Deus eterno e todo-poderoso, pela água, fonte de vida e princípio de purificação, quisestes lavar-nos do pecado e dar-nos o prêmio da vida eterna. Neste dia que vos é consagrado, nós vos pedimos que vos digneis abençoar ✠ esta água, para que ela seja sinal da vossa proteção. Renovai em nós a fonte viva da vossa graça, e libertai-nos por ela de todo mal do espírito e do corpo, para que possamos nos aproximar de vós com o coração puro e receber dignamente a vossa salvação. Por Cristo, nosso Senhor."],
           ["Todos", "Amém."],
-          ["Orientação", "O sacerdote asperge a si mesmo, os ministros e o povo, percorrendo a igreja, auxiliado pelos MESC com as caldeirinhas."],
+          ["Orientação", "O sacerdote asperge a si mesmo, os ministros e o povo, percorrendo a igreja, auxiliado pelos MESC com as caldeiras e os aspersórios."],
           ["Cantores", "Canto de aspersão"],
           ["Orientação", "Retornando à cadeira e terminado o canto, o sacerdote, de pé, voltado para o povo, diz, de mãos unidas:"],
           ["Sacerdote", "Deus todo-poderoso nos purifique dos nossos pecados e, pela celebração desta Eucaristia, nos torne dignos da mesa do seu reino."],
@@ -1970,7 +1970,15 @@ window.roteirosData = {
           ["Todos", "Rogai por nós."],
           ["Sacerdote", "O Senhor esteja convosco!"],
           ["Todos", "Ele está no meio de nós."],
-          ["Sacerdote", "Abençoe-vos Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo."],
+          ["Orientação", "Bênção Solene:"],
+          ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
+          ["Sacerdote", "Bênção Solene – Epifania do Senhor (pág. 580)\nDeus, que vos chamou das trevas à sua luz admirável, derrame benigno sobre vós as suas bênçãos e confirme os vossos corações na fé, na esperança e na caridade."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "Porque seguis confiantes o Cristo, que hoje se manifestou ao mundo como luz que ilumina as trevas, Deus vos torne também uma luz para vossos irmãos e irmãs."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "Terminada a vossa peregrinação, possais chegar ao Cristo Senhor, luz da luz, que os magos procuravam guiados pela estrela e com grande alegria encontraram."],
+          ["Todos", "Amém."],
+          ["Sacerdote", "E a bênção de Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo, desça sobre vós e permaneça para sempre."],
           ["Todos", "Amém."],
           ["Diácono / Sacerdote", "Ide em paz, e o Senhor vos acompanhe.\n(Ou: Ide em paz, e anunciai o Evangelho do Senhor. / Ide em paz, e glorificai o Senhor com vossa vida. / Em nome do Senhor, ide em paz e o Senhor vos acompanhe.)"],
           ["Todos", "Graças a Deus."],
@@ -1979,7 +1987,7 @@ window.roteirosData = {
       }
     ],
     "pdf": "semanas/2027-01-04/pdf/BATISMO DO SENHOR - 9 E 10 JANEIRO 2027 - ANO B.pdf",
-    "pdfHash": "de0e311aae7d04f9"
+    "pdfHash": "8ef8dea900b1c07b"
   },
   "preces_17": {
     "tipo": "preces",
