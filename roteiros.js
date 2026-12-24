@@ -759,15 +759,16 @@ window.roteirosData = {
         "local": "Igreja Matriz"
       }
     ],
+    "pdf": "semanas/2026-12-21/pdf/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.pdf",
     "cabecalho": "● SAGRADA FAMÍLIA DE JESUS, MARIA E JOSÉ – FESTA – DOMINGO, 27 DE DEZEMBRO DE 2026 – 18h30 – IGREJA MATRIZ – ANO B – COR BRANCA Roteiro próprio desta Missa: Missa solene",
     "secoes": [
       {
         "titulo": "Orientações",
         "linhas": [
-          ["Orientação", "Missa solene (domingo, 18h30 – Igreja Matriz): fundo musical ao teclado na Oração da Coleta, no início e no final do Evangelho, na Oração sobre as Oferendas, na Oração depois da Comunhão e na Bênção Solene."],
+          ["Orientação", "Missa solene (domingo, 18h30 – Igreja Matriz): com incenso, «Por Cristo» e Amém cantados; fundo musical ao teclado na Oração da Coleta, no início e no final do Evangelho, na Oração sobre as Oferendas, na Oração depois da Comunhão e na Bênção Solene."],
           ["Orientação", "Festa da Sagrada Família no domingo da Oitava do Natal: Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio do Natal I (pág. 455; pode-se usar o II ou o III). Leituras: Eclo 3 e Cl 3 (opção da paróquia); Evangelho na forma longa ou breve. Pode-se usar a Bênção Solene do Natal (pág. 579), dizendo «este dia santíssimo»."],
           ["Orientação", "Preparar, antes da Missa, um local próximo ao ambão para receber a imagem da Sagrada Família (mesa ou suporte firme, com toalha e flores, bem visível à assembleia). A imagem, já ornamentada, fica no fundo da igreja, com a família que vai levá-la, para entrar na procissão."],
-          ["Orientação", "Procissão de entrada, nesta ordem: cruz processional entre duas velas; uma família da comunidade levando a imagem da Sagrada Família; diácono com o Evangeliário; coroinhas que servem o altar; sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão."],
+          ["Orientação", "Procissão de entrada, nesta ordem: turíbulo e naveta; cruz processional entre duas velas; uma família da comunidade levando a imagem da Sagrada Família; diácono com o Evangeliário; coroinhas que servem o altar; sacerdote. Leitores, MESC e coroinhas da comunhão já ficam em seus lugares e não participam da procissão. Os cantos de entrada, aclamação ao Evangelho e ofertório são mais prolongados por causa da incensação."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
           ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
@@ -786,6 +787,7 @@ window.roteirosData = {
           ["Comentarista", "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! É uma alegria acolher cada um de vocês, as famílias e os visitantes. Com alegria, acompanhemos a procissão de entrada, cantando."],
           ["Cantores", "Canto de Entrada"],
           ["Orientação", "Durante o canto de entrada, a família coloca a imagem da Sagrada Família no local preparado junto ao ambão, faz uma inclinação e volta ao seu lugar; em seguida, o sacerdote beija o altar."],
+          ["Orientação", "Incensação da cruz e do altar (IGMR 49 e 276)."],
           ["Sacerdote", "Em nome do Pai ✠ e do Filho e do Espírito Santo."],
           ["Todos", "Amém."],
           ["Sacerdote", "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco."],
@@ -821,6 +823,7 @@ window.roteirosData = {
           ["Leitor", "Palavra do Senhor."],
           ["Todos", "Graças a Deus."],
           ["Cantores e Todos", "Aclamação ao Evangelho ."],
+          ["Orientação", "Incensação do Evangeliário (IGMR 134)."],
           ["Orientação", "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."],
           ["Diácono / Sacerdote", "O Senhor esteja convosco."],
           ["Todos", "Ele está no meio de nós."],
@@ -847,6 +850,7 @@ window.roteirosData = {
           ["Comentarista", "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."],
           ["Cantores", "Canto das Oferendas"],
           ["Sacerdote", "Preparação das oferendas."],
+          ["Orientação", "Incensação das oferendas, da cruz e do altar; depois, do sacerdote e do povo (IGMR 75)."],
           ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
           ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
           ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."],
@@ -861,6 +865,7 @@ window.roteirosData = {
           ["Sacerdote", "Prefácio do Natal do Senhor I – Cristo, luz (pág. 455)"],
           ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso.\nNo mistério da encarnação de vosso Filho, nova luz da vossa glória brilhou para nós. E, reconhecendo a Jesus como Deus visível a nossos olhos, aprendemos a amar nele a divindade que não vemos.\nPor isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes, entoamos o hino da vossa glória, cantando a uma só voz:"],
           ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
+          ["Orientação", "Oração Eucarística II. Incensação na apresentação da hóstia e do cálice."],
           ["Sacerdote", "(ORAÇÃO EUCARÍSTICA II – pág. 537) Na verdade, ó Pai, vós sois Santo, fonte de toda santidade. Santificai, pois, estes dons, derramando sobre eles o vosso Espírito, a fim de que se tornem para nós o Corpo e ✠ o Sangue de nosso Senhor Jesus Cristo."],
           ["Todos", "Enviai o vosso Espírito Santo!"],
           ["Sacerdote", "Estando para ser entregue e abraçando livremente a paixão, Jesus tomou o pão, pronunciou a bênção de ação de graças, partiu e o deu a seus discípulos, dizendo:\nTOMAI, TODOS E COMEI: ISTO É O MEU CORPO, QUE SERÁ ENTREGUE POR VÓS.\nDo mesmo modo, no fim da Ceia, ele tomou o cálice em suas mãos e, dando graças novamente, o entregou a seus discípulos, dizendo:\nTOMAI, TODOS E BEBEI: ESTE É O CÁLICE DO MEU SANGUE, O SANGUE DA NOVA E ETERNA ALIANÇA, QUE SERÁ DERRAMADO POR VÓS E POR TODOS PARA REMISSÃO DOS PECADOS. FAZEI ISTO EM MEMÓRIA DE MIM.\nMistério da fé e do amor!"],
@@ -874,8 +879,9 @@ window.roteirosData = {
           ["Sacerdote", "Lembrai-vos também, na vossa misericórdia, dos nossos irmãos e irmãs que adormeceram na esperança da ressurreição e de todos os que partiram desta vida; acolhei-os junto a vós na luz da vossa face."],
           ["Todos", "Concedei-lhes, ó Senhor, a luz eterna!"],
           ["Sacerdote", "Enfim, nós vos pedimos, tende piedade de todos nós e dai-nos participar da vida eterna, com a Virgem Maria, Mãe de Deus, São José, seu esposo, os Apóstolos, e todos os Santos que neste mundo viveram na vossa amizade, a fim de vos louvarmos e glorificarmos por Jesus Cristo, vosso Filho."],
+          ["Orientação", "O sacerdote canta o «Por Cristo» e todos respondem cantando o Amém."],
           ["Sacerdote", "Por Cristo, com Cristo, em Cristo, a vós, Deus Pai todo-poderoso, na unidade do Espírito Santo, toda honra e toda glória, por todos os séculos dos séculos."],
-          ["Todos", "Amém."]
+          ["Todos", "Amém. (cantado)"]
         ]
       },
       {
@@ -931,8 +937,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdf": "semanas/2026-12-21/pdf/SAGRADA FAMÍLIA - DOMINGO 18H30 - 27 DEZEMBRO 2026 - ANO B.pdf",
-    "pdfHash": "a4f22d07a7fcbd87"
+    "pdfHash": "b3ff33e66fae1e12"
   },
   "roteiro_16_deum": {
     "tipo": "roteiro",
