@@ -55,7 +55,7 @@ window.roteirosData = {
           ["Cantores e Todos", "“Glória a Deus nas alturas” (sempre nas solenidades) ."],
           ["Sacerdote", "Oremos."],
           ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta."],
           ["Sacerdote", "Oração da Coleta (pág. 128)"],
           ["Todos", "Amém."]
         ]
@@ -75,7 +75,7 @@ window.roteirosData = {
           ["Orientação", "RITO DA LUZ – o datashow mostra: «Nesta Noite Santa, a Palavra se faz Vida. Silêncio… O Salvador chegou.» A música faz um fundo do «Aleluia» enquanto se acendem as velas; terminado o acendimento, o responsável pelo som dá o sinal para a aclamação. Iniciada a aclamação, os coroinhas apresentam o incenso ao sacerdote; o diácono pede a bênção e vai ao ambão."],
           ["Cantores e Todos", "Aclamação ao Evangelho ."],
           ["Orientação", "Missa solene: incensação do Evangeliário (IGMR 134)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."],
           ["Diácono / Sacerdote", "O Senhor esteja convosco."],
           ["Todos", "Ele está no meio de nós."],
           ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Lucas."],
@@ -113,7 +113,7 @@ window.roteirosData = {
           ["Orientação", "Missa solene: incensação das oferendas, da cruz e do altar; depois, do sacerdote e do povo (IGMR 75)."],
           ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
           ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."],
           ["Sacerdote", "Oração sobre as Oferendas (pág. 128)"],
           ["Todos", "Amém."],
           ["Sacerdote", "O Senhor esteja convosco."],
@@ -122,7 +122,6 @@ window.roteirosData = {
           ["Todos", "O nosso coração está em Deus."],
           ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
           ["Todos", "É nosso dever e nossa salvação."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."],
           ["Sacerdote", "Prefácio do Natal do Senhor I – Cristo, luz (pág. 455)"],
           ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso.\nNo mistério da encarnação de vosso Filho, nova luz da vossa glória brilhou para nós. E, reconhecendo a Jesus como Deus visível a nossos olhos, aprendemos a amar nele a divindade que não vemos.\nPor isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes, entoamos o hino da vossa glória, cantando a uma só voz:"],
           ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
@@ -171,7 +170,7 @@ window.roteirosData = {
           ["Cantores", "Canto da Comunhão ."],
           ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
           ["Sacerdote", "Oremos."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."],
           ["Sacerdote", "Oração depois da Comunhão (pág. 129)"],
           ["Todos", "Amém."]
         ]
@@ -187,6 +186,7 @@ window.roteirosData = {
           ["Todos", "Ele está no meio de nós."],
           ["Comentarista", "Irmãos e irmãs, o mistério do Natal não termina aqui; ele segue conosco. Neste momento, vamos acender nossas velas. (Pausa breve enquanto o fogo começa a passar.) Vejam como a luz se espalha e vence a escuridão! Esta chama representa o próprio Jesus, a Luz que nenhuma treva pode apagar. Ao som desta canção que atravessa gerações, convidamos cada família a erguer sua luz. Que o brilho que nasce no presépio ilumine agora os seus lares, trazendo paz, reconciliação e esperança. Cantemos, unidos numa só fé, a doçura desta Noite Feliz."],
           ["Orientação", "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Bênção Solene."],
           ["Orientação", "Bênção Solene:"],
           ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
           ["Sacerdote", "Bênção Solene – Natal do Senhor (pág. 129)\nO Deus de infinita bondade, que, pela encarnação do seu Filho, dissipou as trevas do mundo e, com seu glorioso nascimento, inundou de luz esta noite santíssima, expulse dos vossos corações as trevas dos vícios e vos ilumine com a luz das virtudes."],
@@ -203,7 +203,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "1820736cc4e5ec15"
+    "pdfHash": "a5e733e2915768b9"
   },
   "roteiro_15_natal_dia": {
     "tipo": "roteiro",
@@ -211,7 +211,6 @@ window.roteirosData = {
     "botao": "📖 Roteiro — Natal – Missa do Dia",
     "fonte": "semanas/2026-12-21/NATAL DO SENHOR - MISSA DO DIA - 25 DEZEMBRO 2026.docx",
     "pdf": "semanas/2026-12-21/pdf/NATAL DO SENHOR - MISSA DO DIA - 25 DEZEMBRO 2026.pdf",
-    "pdfHash": "3a68b795804ef5f7",
     "cabecalho": "● NATAL DO SENHOR – MISSA DO DIA – 25 DE DEZEMBRO DE 2026 – SOLENIDADE – COR BRANCA",
     "secoes": [
       {
@@ -256,7 +255,7 @@ window.roteirosData = {
           ["Cantores e Todos", "“Glória a Deus nas alturas” (sempre nas solenidades) ."],
           ["Sacerdote", "Oremos."],
           ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta."],
           ["Sacerdote", "Oração da Coleta (pág. 132)"],
           ["Todos", "Amém."]
         ]
@@ -274,7 +273,7 @@ window.roteirosData = {
           ["Todos", "Graças a Deus."],
           ["Cantores e Todos", "Aclamação ao Evangelho ."],
           ["Orientação", "Missa solene: incensação do Evangeliário (IGMR 134)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."],
           ["Diácono / Sacerdote", "O Senhor esteja convosco."],
           ["Todos", "Ele está no meio de nós."],
           ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo João."],
@@ -303,7 +302,7 @@ window.roteirosData = {
           ["Orientação", "Missa solene: incensação das oferendas, da cruz e do altar; depois, do sacerdote e do povo (IGMR 75)."],
           ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
           ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."],
           ["Sacerdote", "Oração sobre as Oferendas (pág. 132)"],
           ["Todos", "Amém."],
           ["Sacerdote", "O Senhor esteja convosco."],
@@ -312,7 +311,6 @@ window.roteirosData = {
           ["Todos", "O nosso coração está em Deus."],
           ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
           ["Todos", "É nosso dever e nossa salvação."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."],
           ["Sacerdote", "Prefácio do Natal do Senhor I – Cristo, luz (pág. 455)"],
           ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso.\nNo mistério da encarnação de vosso Filho, nova luz da vossa glória brilhou para nós. E, reconhecendo a Jesus como Deus visível a nossos olhos, aprendemos a amar nele a divindade que não vemos.\nPor isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes, entoamos o hino da vossa glória, cantando a uma só voz:"],
           ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
@@ -361,7 +359,7 @@ window.roteirosData = {
           ["Cantores", "Canto da Comunhão ."],
           ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
           ["Sacerdote", "Oremos."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."],
           ["Sacerdote", "Oração depois da Comunhão (pág. 132)"],
           ["Todos", "Amém."]
         ]
@@ -375,6 +373,7 @@ window.roteirosData = {
           ["Todos", "Rogai por nós."],
           ["Sacerdote", "O Senhor esteja convosco!"],
           ["Todos", "Ele está no meio de nós."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Bênção Solene."],
           ["Orientação", "Bênção Solene:"],
           ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
           ["Sacerdote", "Bênção Solene – Natal do Senhor (pág. 133)\nO Deus de infinita bondade, que, pela encarnação do seu Filho, dissipou as trevas do mundo e, com seu glorioso nascimento, inundou de luz este dia santíssimo, expulse dos vossos corações as trevas dos vícios e vos ilumine com a luz das virtudes."],
@@ -390,7 +389,8 @@ window.roteirosData = {
           ["Cantores", "Canto Final."]
         ]
       }
-    ]
+    ],
+    "pdfHash": "f855270d47be83cc"
   },
   "preces_15_natal_noite": {
     "tipo": "preces",
@@ -892,7 +892,6 @@ window.roteirosData = {
     "botao": "📖 Roteiro — Santa Maria, Mãe de Deus",
     "fonte": "semanas/2026-12-28/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.docx",
     "pdf": "semanas/2026-12-28/pdf/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.pdf",
-    "pdfHash": "886d58f9583705c0",
     "cabecalho": "● SANTA MARIA, MÃE DE DEUS – SOLENIDADE – 1º DE JANEIRO DE 2027 – OITAVA DO NATAL – COR BRANCA",
     "secoes": [
       {
@@ -937,7 +936,7 @@ window.roteirosData = {
           ["Cantores e Todos", "“Glória a Deus nas alturas” (sempre nas solenidades) ."],
           ["Sacerdote", "Oremos."],
           ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta."],
           ["Sacerdote", "Oração da Coleta (pág. 138)"],
           ["Todos", "Amém."]
         ]
@@ -955,7 +954,7 @@ window.roteirosData = {
           ["Todos", "Graças a Deus."],
           ["Cantores e Todos", "Aclamação ao Evangelho ."],
           ["Orientação", "Missa solene: incensação do Evangeliário (IGMR 134)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."],
           ["Diácono / Sacerdote", "O Senhor esteja convosco."],
           ["Todos", "Ele está no meio de nós."],
           ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Lucas."],
@@ -983,7 +982,7 @@ window.roteirosData = {
           ["Orientação", "Missa solene: incensação das oferendas, da cruz e do altar; depois, do sacerdote e do povo (IGMR 75)."],
           ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
           ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."],
           ["Sacerdote", "Oração sobre as Oferendas (pág. 138)"],
           ["Todos", "Amém."],
           ["Sacerdote", "O Senhor esteja convosco."],
@@ -992,7 +991,6 @@ window.roteirosData = {
           ["Todos", "O nosso coração está em Deus."],
           ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
           ["Todos", "É nosso dever e nossa salvação."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."],
           ["Sacerdote", "Prefácio da Bem-aventurada Virgem Maria I – A maternidade da Bem-aventurada Virgem Maria (pág. 493), dizendo «na maternidade»"],
           ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso e, na maternidade de Maria, sempre Virgem, louvar, bendizer e proclamar a vossa glória.\nPor obra do Espírito Santo ela concebeu o vosso Filho Unigênito e, sem perder a glória de sua virgindade, deu ao mundo a luz eterna, Jesus Cristo, Senhor nosso.\nPor ele, vos louvam os Anjos, vos adoram as Dominações, tremem as Potestades; os céus e as Forças celestes com os Serafins, unidos, vos celebram exultantes. Concedei também a nós associar-nos a seus louvores, cantando a uma só voz:"],
           ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
@@ -1041,7 +1039,7 @@ window.roteirosData = {
           ["Cantores", "Canto da Comunhão ."],
           ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
           ["Sacerdote", "Oremos."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."],
           ["Sacerdote", "Oração depois da Comunhão (pág. 139)"],
           ["Todos", "Amém."]
         ]
@@ -1055,6 +1053,7 @@ window.roteirosData = {
           ["Todos", "Rogai por nós."],
           ["Sacerdote", "O Senhor esteja convosco!"],
           ["Todos", "Ele está no meio de nós."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Bênção Solene."],
           ["Orientação", "Bênção Solene:"],
           ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
           ["Sacerdote", "Bênção Solene – Santa Maria, Mãe de Deus – início do ano (pág. 139)\nDeus, fonte e origem de toda bênção, vos conceda a sua graça, vos abençoe abundantemente e vos guarde sãos e salvos todos os dias deste ano."],
@@ -1070,7 +1069,8 @@ window.roteirosData = {
           ["Cantores", "Canto Final."]
         ]
       }
-    ]
+    ],
+    "pdfHash": "58662d78f206be61"
   },
   "preces_16_deum": {
     "tipo": "preces",
@@ -1457,7 +1457,7 @@ window.roteirosData = {
           ["Cantores e Todos", "“Glória a Deus nas alturas” (sempre nas solenidades) ."],
           ["Sacerdote", "Oremos."],
           ["Orientação", "Todos rezam em silêncio por alguns instantes (IGMR 54)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração da Coleta."],
           ["Sacerdote", "Oração da Coleta (pág. 144)"],
           ["Todos", "Amém."]
         ]
@@ -1475,7 +1475,7 @@ window.roteirosData = {
           ["Todos", "Graças a Deus."],
           ["Cantores e Todos", "Aclamação ao Evangelho ."],
           ["Orientação", "Incensação do Evangeliário (IGMR 134)."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."],
           ["Diácono / Sacerdote", "O Senhor esteja convosco."],
           ["Todos", "Ele está no meio de nós."],
           ["Diácono / Sacerdote", "Proclamação do Evangelho de Jesus Cristo segundo Mateus."],
@@ -1506,7 +1506,7 @@ window.roteirosData = {
           ["Orientação", "Incensação das oferendas, da cruz e do altar; depois, do sacerdote e do povo (IGMR 75)."],
           ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
           ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."],
           ["Sacerdote", "Oração sobre as Oferendas (pág. 144)"],
           ["Todos", "Amém."],
           ["Sacerdote", "O Senhor esteja convosco."],
@@ -1515,7 +1515,6 @@ window.roteirosData = {
           ["Todos", "O nosso coração está em Deus."],
           ["Sacerdote", "Demos graças ao Senhor, nosso Deus."],
           ["Todos", "É nosso dever e nossa salvação."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."],
           ["Sacerdote", "Prefácio da Epifania do Senhor – Cristo, luz dos povos (pág. 458)"],
           ["Sacerdote", "Na verdade, é digno e justo, é nosso dever e salvação dar-vos graças, sempre e em todo lugar, Senhor, Pai santo, Deus eterno e todo-poderoso.\nPois, em Cristo, para iluminar todos os povos, revelastes hoje o mistério da nossa salvação; quando ele se manifestou em nossa carne mortal, vós nos recriastes no novo esplendor da sua imortalidade.\nPor isso, com os Anjos e Arcanjos, os Tronos e as Dominações e todos os coros celestes, entoamos o hino da vossa glória, cantando a uma só voz:"],
           ["Todos", "Santo, Santo, Santo, Senhor Deus do universo. O céu e a terra proclamam a vossa glória. Hosana nas alturas! Bendito o que vem em nome do Senhor! Hosana nas alturas!"],
@@ -1560,7 +1559,7 @@ window.roteirosData = {
           ["Cantores", "Canto da Comunhão ."],
           ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
           ["Sacerdote", "Oremos."],
-          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."],
           ["Sacerdote", "Oração depois da Comunhão (pág. 144)"],
           ["Todos", "Amém."]
         ]
@@ -1574,6 +1573,7 @@ window.roteirosData = {
           ["Todos", "Rogai por nós."],
           ["Sacerdote", "O Senhor esteja convosco!"],
           ["Todos", "Ele está no meio de nós."],
+          ["Orientação", "Missa solene: fundo musical ao teclado durante a Bênção Solene."],
           ["Orientação", "Bênção Solene:"],
           ["Diácono / Sacerdote", "Inclinai-vos para receber a bênção."],
           ["Sacerdote", "Bênção Solene – Epifania do Senhor (pág. 145)\nDeus, que vos chamou das trevas à sua luz admirável, derrame benigno sobre vós as suas bênçãos e confirme os vossos corações na fé, na esperança e na caridade."],
@@ -1590,6 +1590,6 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "48409494db795d6f"
+    "pdfHash": "8516244e6028f517"
   }
 };

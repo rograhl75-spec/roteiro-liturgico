@@ -895,7 +895,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração da Coleta."
       ],
       [
        "Sacerdote",
@@ -960,7 +960,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."
       ],
       [
        "Diácono / Sacerdote",
@@ -1097,7 +1097,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."
       ],
       [
        "Sacerdote",
@@ -1130,10 +1130,6 @@
       [
        "Todos",
        "É nosso dever e nossa salvação."
-      ],
-      [
-       "Orientação",
-       "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."
       ],
       [
        "Sacerdote",
@@ -1314,7 +1310,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."
       ],
       [
        "Sacerdote",
@@ -1360,6 +1356,10 @@
       [
        "Orientação",
        "RITO DA NOITE FELIZ – acendem-se as velas e canta-se «Noite Feliz»; apagam-se as luzes da igreja, exceto as do presépio. Entrega-se uma vela a cada família (lembrança da paróquia) e a oração para a Ceia de Natal."
+      ],
+      [
+       "Orientação",
+       "Missa solene: fundo musical ao teclado durante a Bênção Solene."
       ],
       [
        "Orientação",
@@ -1416,7 +1416,7 @@
      ]
     }
    ],
-   "pdfHash": "1820736cc4e5ec15"
+   "pdfHash": "a5e733e2915768b9"
   },
   "roteiro_15_natal_dia": {
    "tipo": "roteiro",
@@ -1424,7 +1424,6 @@
    "botao": "📖 Roteiro — Natal – Missa do Dia",
    "fonte": "semanas/2026-12-21/NATAL DO SENHOR - MISSA DO DIA - 25 DEZEMBRO 2026.docx",
    "pdf": "semanas/2026-12-21/pdf/NATAL DO SENHOR - MISSA DO DIA - 25 DEZEMBRO 2026.pdf",
-   "pdfHash": "3a68b795804ef5f7",
    "cabecalho": "● NATAL DO SENHOR – MISSA DO DIA – 25 DE DEZEMBRO DE 2026 – SOLENIDADE – COR BRANCA",
    "secoes": [
     {
@@ -1573,7 +1572,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração da Coleta – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração da Coleta."
       ],
       [
        "Sacerdote",
@@ -1630,7 +1629,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante o início do Evangelho («O Senhor esteja convosco») – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado no início do Evangelho («O Senhor esteja convosco») e no final («Palavra da Salvação»)."
       ],
       [
        "Diácono / Sacerdote",
@@ -1731,7 +1730,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração sobre as Oferendas."
       ],
       [
        "Sacerdote",
@@ -1764,10 +1763,6 @@
       [
        "Todos",
        "É nosso dever e nossa salvação."
-      ],
-      [
-       "Orientação",
-       "Missa solene: fundo musical ao teclado durante o Prefácio – o Ministério de Música deve confirmar antes com o padre."
       ],
       [
        "Sacerdote",
@@ -1948,7 +1943,7 @@
       ],
       [
        "Orientação",
-       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão – o Ministério de Música deve confirmar antes com o padre."
+       "Missa solene: fundo musical ao teclado durante a Oração depois da Comunhão."
       ],
       [
        "Sacerdote",
@@ -1986,6 +1981,10 @@
       [
        "Todos",
        "Ele está no meio de nós."
+      ],
+      [
+       "Orientação",
+       "Missa solene: fundo musical ao teclado durante a Bênção Solene."
       ],
       [
        "Orientação",
@@ -2041,7 +2040,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "pdfHash": "f855270d47be83cc"
   },
   "preces_15_natal_noite": {
    "tipo": "preces",
