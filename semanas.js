@@ -440,6 +440,7 @@ window.semanasData = [
    "deum",
    "mae_deus",
    "rito",
+   "exposicao",
    "solene",
    "palavra"
   ],
@@ -665,9 +666,14 @@ window.semanasData = [
       "tipo": "roteiro",
       "chave": "rito",
       "rotulo": "🕯️ Te Deum"
+     },
+     {
+      "tipo": "roteiro",
+      "chave": "exposicao",
+      "rotulo": "🕯️ Exposição e Bênção do Santíssimo"
      }
     ],
-    "nota": "Te Deum em ação de graças pelo ano que termina, depois dos avisos e antes da bênção final (costume da paróquia)."
+    "nota": "Depois da Comunhão, Exposição do Santíssimo sobre o altar; diante do Santíssimo, Te Deum em ação de graças pelo ano que termina (costume da paróquia); Bênção do Santíssimo opcional (quando houver, sem bênção final nem despedida da Missa)."
    },
    {
     "data": "2027-01-01",
@@ -860,7 +866,8 @@ window.semanasData = [
    "semanas/2026-12-28/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.docx",
    "semanas/2026-12-28/PRECES - 7º DIA NA OITAVA DO NATAL - 31 DEZEMBRO 2026.docx",
    "semanas/2026-12-28/PRECES - SANTA MARIA MÃE DE DEUS - 1 JANEIRO 2027.docx",
-   "semanas/2026-12-28/RITO - TE DEUM - 31 DEZEMBRO 2026.docx"
+   "semanas/2026-12-28/RITO - TE DEUM - 31 DEZEMBRO 2026.docx",
+   "semanas/2026-12-28/RITO - EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.docx"
   ]
  },
  {

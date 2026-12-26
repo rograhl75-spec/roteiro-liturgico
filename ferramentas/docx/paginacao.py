@@ -1,7 +1,8 @@
 """Paginação: sem páginas em branco e sem orações quebradas entre páginas."""
 import sys, docx, copy, re
 from docx.oxml.ns import qn
-from docx.oxml import OxmlElement
+from docx.oxml import OxmlElement, parse_xml
+from docx.oxml.ns import nsdecls
 W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
 def pPr(p):
     x = p.find(qn('w:pPr'))
@@ -94,7 +95,30 @@ def processar(arq):
             for r in t.rows:
                 for c in r.cells:
                     for p in c.paragraphs: p.paragraph_format.line_spacing = 1.15
+    numerar(arq, d)
     d.save(arq)
+def numerar(arq, d=None):
+    """Garante o rodapé «Paróquia Nossa Senhora Auxiliadora — página N» (campo PAGE) em todas as seções."""
+    salvar = d is None
+    if d is None: d = docx.Document(arq)
+    mudou = False
+    for sec in d.sections:
+        fts = [sec.footer] + ([sec.first_page_footer] if sec.different_first_page_header_footer else [])
+        for ft in fts:
+            el = ft._element
+            if any('PAGE' in (f.get(qn('w:instr')) or '').split() for f in el.iter(qn('w:fldSimple'))) or \
+               any((i.text or '').strip().startswith('PAGE') for i in el.iter(qn('w:instrText'))):
+                continue
+            ft.is_linked_to_previous = False; el = ft._element
+            for x in list(el): el.remove(x)
+            el.append(parse_xml(RODAPE))
+            mudou = True
+    if mudou and salvar: d.save(arq)
+    return mudou
+RODAPE = ('<w:p %s><w:pPr><w:pStyle w:val="Footer"/><w:jc w:val="center"/></w:pPr>'
+          '<w:r><w:rPr><w:rFonts w:ascii="Garamond" w:hAnsi="Garamond" w:cs="Garamond" w:eastAsia="Garamond"/><w:color w:val="64748B"/><w:sz w:val="18"/></w:rPr>'
+          '<w:t xml:space="preserve">Paróquia Nossa Senhora Auxiliadora — página </w:t></w:r>'
+          '<w:fldSimple w:instr="PAGE"><w:r><w:rPr><w:rFonts w:ascii="Garamond" w:hAnsi="Garamond" w:cs="Garamond" w:eastAsia="Garamond"/><w:color w:val="64748B"/><w:sz w:val="18"/></w:rPr><w:t>1</w:t></w:r></w:fldSimple></w:p>') % nsdecls('w')
 def cartao(arq):
     """Cartões de ritos (A5): rubrica fica com o que segue; a oração fica inteira com o seu ℟;
     nenhum parágrafo se parte entre páginas."""
@@ -115,6 +139,7 @@ def cartao(arq):
         t, prox = tipo(p), tipo(ps[i + 1])
         manter = t == 'rubrica' or p.text.strip().endswith('Oremos.') or prox in ('cont', 'resp')
         flag(p._p, 'w:keepNext', manter)
+    numerar(arq, d)
     d.save(arq)
 def rodape(arq):
     """Só corrige o rodapé («página N», sem «de» sobrando)."""
@@ -132,4 +157,4 @@ def rodape(arq):
 if __name__ == '__main__':
     modo = sys.argv[1]
     for a in sys.argv[2:]:
-        {'cartao': cartao, 'rodape': rodape}.get(modo, processar)(a); print('ok', a.split('/')[-1])
+        {'cartao': cartao, 'rodape': rodape, 'numerar': numerar}.get(modo, processar)(a); print('ok', a.split('/')[-1])
