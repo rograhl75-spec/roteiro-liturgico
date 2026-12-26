@@ -448,7 +448,7 @@ window.semanasData = [
    "deum",
    "mae_deus"
   ],
-  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Escala conforme a planilha da paróquia. 31/12: Te Deum diante do Santíssimo exposto (Bênção do Santíssimo opcional). 2/1, sábado 19h00, Capela São Domingos Sávio: Celebração da Palavra.",
+  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Escala conforme a planilha da paróquia. 31/12: Te Deum como canto de exposição do Santíssimo (Bênção do Santíssimo opcional). 2/1, sábado 19h00, Capela São Domingos Sávio: Celebração da Palavra.",
   "dias": [
    {
     "data": "2026-12-28",

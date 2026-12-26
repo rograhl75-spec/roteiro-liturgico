@@ -19,7 +19,7 @@
   "deum",
   "mae_deus"
  ],
- "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Escala conforme a planilha da paróquia. 31/12: Te Deum diante do Santíssimo exposto (Bênção do Santíssimo opcional). 2/1, sábado 19h00, Capela São Domingos Sávio: Celebração da Palavra.",
+ "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Escala conforme a planilha da paróquia. 31/12: Te Deum como canto de exposição do Santíssimo (Bênção do Santíssimo opcional). 2/1, sábado 19h00, Capela São Domingos Sávio: Celebração da Palavra.",
  "dias": [
   {
    "data": "2026-12-28",
@@ -776,7 +776,7 @@
      "linhas": [
       [
        "Orientação",
-       "7º dia na Oitava do Natal (quinta-feira, 31/12, 19h00 – Igreja Matriz): Glória; não se diz o Creio. Oração Eucarística II. Prefácio do Natal (págs. 455-457). Depois da Comunhão, Exposição do Santíssimo Sacramento sobre o altar; diante do Santíssimo, canta-se o Te Deum em ação de graças pelo ano que termina; segue-se, se for oportuno, a Bênção do Santíssimo (opcional; quando houver, omitem-se a bênção final e a despedida da Missa). Missa sem transmissão (regra 15)."
+       "7º dia na Oitava do Natal (quinta-feira, 31/12, 19h00 – Igreja Matriz): Glória; não se diz o Creio. Oração Eucarística II. Prefácio do Natal (págs. 455-457). Depois da Comunhão, Exposição do Santíssimo Sacramento sobre o altar; canta-se o Te Deum como canto de exposição, em ação de graças pelo ano que termina; segue-se, se for oportuno, a Bênção do Santíssimo (opcional; quando houver, omitem-se a bênção final e a despedida da Missa). Missa sem transmissão (regra 15)."
       ],
       [
        "Orientação",
@@ -796,7 +796,7 @@
       ],
       [
        "Orientação",
-       "Exposição do Santíssimo (antes do Te Deum): preparar na credência o ostensório e o véu umeral; uma hóstia grande, que será consagrada nesta Missa; corporal; turíbulo com brasas e naveta (o coroinha turiferário acende o carvão durante a Comunhão); quatro ou seis velas acesas no altar; sacerdote com pluvial branco, se for usado. Preparar também o canto de exposição, o «Tão sublime Sacramento» (se houver a Bênção do Santíssimo, que é opcional) e o canto de reposição. O rito completo está no cartão «RITO - EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO», para a pasta do padre."
+       "Exposição do Santíssimo (antes do Te Deum): preparar na credência o ostensório e o véu umeral; uma hóstia grande, que será consagrada nesta Missa; corporal; turíbulo com brasas e naveta (o coroinha turiferário acende o carvão durante a Comunhão); quatro ou seis velas acesas no altar; sacerdote com pluvial branco, se for usado. O Te Deum é o canto de exposição. Preparar também o «Tão sublime Sacramento» (se houver a Bênção do Santíssimo, que é opcional) e o canto de reposição. O rito completo está no cartão «RITO - EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO», para a pasta do padre."
       ]
      ]
     },
@@ -1245,15 +1245,11 @@
      "linhas": [
       [
        "Orientação",
-       "EXPOSIÇÃO DO SANTÍSSIMO – depois da Oração depois da Comunhão, enquanto se canta um canto eucarístico de exposição, os coroinhas apresentam o turíbulo e a naveta; o sacerdote, de joelhos diante do altar, coloca incenso no turíbulo, sem o abençoar, e incensa o Santíssimo Sacramento com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 93). Toda a comunidade de joelhos."
-      ],
-      [
-       "Cantores",
-       "Canto de exposição (termina quando o sacerdote se ajoelha, depois da incensação)."
+       "EXPOSIÇÃO – depois da Oração depois da Comunhão, começa-se a cantar o Te Deum, que é o canto de exposição. Enquanto isso, os coroinhas apresentam o turíbulo e a naveta; o sacerdote, de joelhos diante do altar, coloca incenso no turíbulo, sem o abençoar, e incensa o Santíssimo Sacramento com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 93). Toda a comunidade de joelhos durante a incensação."
       ],
       [
        "Orientação",
-       "Último dia do ano: diante do Santíssimo exposto, canta-se o Te Deum (versão de Pe. Zezinho, scj) em ação de graças pelo ano que termina (costume da paróquia)."
+       "Último dia do ano: o Te Deum (versão de Pe. Zezinho, scj), em ação de graças pelo ano que termina (costume da paróquia), é cantado como canto de exposição, diante do Santíssimo."
       ],
       [
        "Cantores e Todos",
@@ -1309,10 +1305,6 @@
       ],
       [
        "Sacerdote",
-       "Bênção dos pães (quando houver)."
-      ],
-      [
-       "Sacerdote",
        "Nossa Senhora Auxiliadora!"
       ],
       [
@@ -1354,7 +1346,7 @@
      ]
     }
    ],
-   "pdfHash": "8fd14775fa2ea2e9"
+   "pdfHash": "f06ef13d33cfa35a"
   },
   "roteiro_16_mae_deus": {
    "tipo": "roteiro",
@@ -1914,10 +1906,6 @@
       ],
       [
        "Sacerdote",
-       "Bênção dos pães (quando houver)."
-      ],
-      [
-       "Sacerdote",
        "Nossa Senhora Auxiliadora!"
       ],
       [
@@ -1991,7 +1979,7 @@
      ]
     }
    ],
-   "pdfHash": "5859c9d03c4dfab4"
+   "pdfHash": "c7b736b53d4a5d10"
   },
   "preces_16_deum": {
    "tipo": "preces",
@@ -2874,7 +2862,7 @@
    "cartao": true,
    "botao": "🕯️ Te Deum",
    "pdf": "semanas/2026-12-28/pdf/RITO - TE DEUM - 31 DEZEMBRO 2026.pdf",
-   "pdfHash": "055cc000e8b336f1",
+   "pdfHash": "1f2cc3d1816da81d",
    "secoes": [
     {
      "titulo": "TE DEUM – AÇÃO DE GRAÇAS PELO ANO",
@@ -2885,11 +2873,11 @@
       ],
       [
        "Orientação",
-       "Momento: Diante do Santíssimo exposto: depois da Oração depois da Comunhão e da incensação do Santíssimo; antes da Bênção do Santíssimo (opcional) ou da reposição."
+       "Momento: Exposição do Santíssimo: depois da Oração depois da Comunhão, o Te Deum é o canto de exposição (enquanto o sacerdote incensa o Santíssimo); depois, Bênção do Santíssimo (opcional) ou reposição."
       ],
       [
        "Orientação",
-       "Último dia do ano: diante do Santíssimo exposto, canta-se o Te Deum (versão de Pe. Zezinho, scj) em ação de graças pelo ano que termina (costume da paróquia). O rito da Exposição e da Bênção do Santíssimo está no cartão próprio."
+       "Último dia do ano: o Te Deum (versão de Pe. Zezinho, scj), em ação de graças pelo ano que termina (costume da paróquia), é cantado como canto de exposição, diante do Santíssimo. O rito da Exposição e da Bênção do Santíssimo está no cartão próprio."
       ],
       [
        "Cantores e Todos",
@@ -2916,7 +2904,7 @@
       ],
       [
        "Orientação",
-       "Momento: Depois da Comunhão: Exposição, Te Deum, Bênção do Santíssimo (opcional) e reposição."
+       "Momento: Depois da Comunhão: Exposição com o Te Deum (canto de exposição), Bênção do Santíssimo (opcional) e reposição."
       ],
       [
        "Orientação",
@@ -2928,15 +2916,11 @@
       ],
       [
        "Orientação",
-       "EXPOSIÇÃO – enquanto se canta o canto de exposição, os coroinhas apresentam o turíbulo e a naveta; o sacerdote, de joelhos diante do altar, coloca incenso, sem o abençoar, e incensa o Santíssimo Sacramento com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual, n. 93). Toda a comunidade de joelhos."
-      ],
-      [
-       "Cantores",
-       "Canto de exposição."
+       "EXPOSIÇÃO – depois da Oração depois da Comunhão, começa-se a cantar o Te Deum, que é o canto de exposição. Enquanto isso, os coroinhas apresentam o turíbulo e a naveta; o sacerdote, de joelhos diante do altar, coloca incenso no turíbulo, sem o abençoar, e incensa o Santíssimo Sacramento com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual, n. 93). Toda a comunidade de joelhos durante a incensação."
       ],
       [
        "Orientação",
-       "TE DEUM – diante do Santíssimo exposto, canta-se o Te Deum (versão de Pe. Zezinho, scj), em ação de graças pelo ano que termina (cartão «RITO - TE DEUM»)."
+       "TE DEUM – é o canto de exposição: cantado diante do Santíssimo, em ação de graças pelo ano que termina (versão de Pe. Zezinho, scj; letra no cartão «RITO - TE DEUM»)."
       ],
       [
        "Orientação",
@@ -2993,7 +2977,7 @@
      ]
     }
    ],
-   "pdfHash": "12182f8b01033b59"
+   "pdfHash": "aec9eaeeaf7683dc"
   },
   "roteiro_16_solene": {
    "tipo": "roteiro",
