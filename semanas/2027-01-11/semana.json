@@ -9,6 +9,22 @@
  "precesLabel": "🙏 Preces — 2º Domingo do Tempo Comum",
  "roteiroExtras": [],
  "precesExtras": [],
+ "celebracoes": [
+  {
+   "data": "2027-01-16",
+   "titulo": "2º Domingo do Tempo Comum — Missas",
+   "quando": "sáb 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · dom 9h00, 11h00 e 18h30 (Igreja Matriz)",
+   "tipo": "missa",
+   "docs": [
+    {
+     "tipo": "roteiro"
+    },
+    {
+     "tipo": "preces"
+    }
+   ]
+  }
+ ],
  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Dias de semana: féria da 1ª Semana do Tempo Comum, Ano Ímpar (I), com a OE V (memória facultativa de Santo Hilário, 13/1, não celebrada — regra da paróquia).",
  "dias": [
   {
@@ -1145,7 +1161,7 @@
     }
    ],
    "pdf": "semanas/2027-01-11/pdf/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.pdf",
-   "pdfHash": "e36fef1dc83a58d8"
+   "pdfHash": "a8e9a00d6324de30"
   },
   "preces_18": {
    "tipo": "preces",

@@ -18,6 +18,61 @@ window.semanasData = [
    "natal_noite",
    "natal_dia"
   ],
+  "celebracoes": [
+   {
+    "data": "2026-12-24",
+    "titulo": "Natal do Senhor — Missa da Noite",
+    "quando": "19h00 · Igreja Matriz e Capela São Domingos Sávio",
+    "tipo": "solene",
+    "docs": [
+     {
+      "tipo": "roteiro",
+      "chave": "natal_noite"
+     },
+     {
+      "tipo": "roteiro",
+      "chave": "rito",
+      "rito": true,
+      "rotulo": "Rito: Bênção do presépio e ritos da Noite",
+      "nota": "na Palavra, nas preces e antes da bênção final"
+     },
+     {
+      "tipo": "preces",
+      "chave": "natal_noite"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-25",
+    "titulo": "Natal do Senhor — Missa do Dia",
+    "quando": "19h00 · Igreja Matriz",
+    "tipo": "solene",
+    "docs": [
+     {
+      "tipo": "roteiro",
+      "chave": "natal_dia"
+     },
+     {
+      "tipo": "preces",
+      "chave": "natal_dia"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "titulo": "Sagrada Família de Jesus, Maria e José — Missas",
+    "quando": "sáb 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · dom 9h00, 11h00 e 18h30 (Igreja Matriz)",
+    "tipo": "missa",
+    "docs": [
+     {
+      "tipo": "roteiro"
+     },
+     {
+      "tipo": "preces"
+     }
+    ]
+   }
+  ],
   "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Escala conforme a planilha da paróquia.",
   "dias": [
    {
@@ -447,6 +502,91 @@ window.semanasData = [
    "deum",
    "mae_deus"
   ],
+  "celebracoes": [
+   {
+    "data": "2026-12-31",
+    "titulo": "7º dia na Oitava do Natal — Te Deum",
+    "quando": "19h00 · Igreja Matriz",
+    "tipo": "missa",
+    "docs": [
+     {
+      "tipo": "roteiro",
+      "chave": "deum"
+     },
+     {
+      "tipo": "preces",
+      "chave": "deum"
+     },
+     {
+      "tipo": "roteiro",
+      "chave": "rito",
+      "rito": true,
+      "rotulo": "Rito: Te Deum, Exposição e Bênção do Santíssimo",
+      "nota": "depois da Comunhão"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-01",
+    "titulo": "Santa Maria, Mãe de Deus — Solenidade",
+    "quando": "19h00 · Igreja Matriz e Capela São Domingos Sávio",
+    "tipo": "solene",
+    "docs": [
+     {
+      "tipo": "roteiro",
+      "chave": "mae_deus"
+     },
+     {
+      "tipo": "preces",
+      "chave": "mae_deus"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-02",
+    "titulo": "Epifania do Senhor — Missas",
+    "quando": "sáb 18h30 · dom 9h00 e 11h00 · Igreja Matriz",
+    "tipo": "missa",
+    "docs": [
+     {
+      "tipo": "roteiro"
+     },
+     {
+      "tipo": "preces"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-02",
+    "titulo": "Epifania do Senhor — Celebração da Palavra",
+    "quando": "sáb 19h00 · Capela São Domingos Sávio",
+    "tipo": "palavra",
+    "docs": [
+     {
+      "tipo": "roteiro",
+      "chave": "palavra"
+     },
+     {
+      "tipo": "preces"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-03",
+    "titulo": "Epifania do Senhor — Missa solene",
+    "quando": "dom 18h30 · Igreja Matriz",
+    "tipo": "solene",
+    "docs": [
+     {
+      "tipo": "roteiro",
+      "chave": "solene"
+     },
+     {
+      "tipo": "preces"
+     }
+    ]
+   }
+  ],
   "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Escala conforme a planilha da paróquia. 31/12: Te Deum como canto de exposição do Santíssimo (Bênção do Santíssimo opcional). 2/1, sábado 19h00, Capela São Domingos Sávio: Celebração da Palavra.",
   "dias": [
    {
@@ -873,6 +1013,22 @@ window.semanasData = [
   "precesLabel": "🙏 Preces — Batismo do Senhor",
   "roteiroExtras": [],
   "precesExtras": [],
+  "celebracoes": [
+   {
+    "data": "2027-01-09",
+    "titulo": "Batismo do Senhor — Missas",
+    "quando": "sáb 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · dom 9h00, 11h00 e 18h30 (Igreja Matriz)",
+    "tipo": "missa",
+    "docs": [
+     {
+      "tipo": "roteiro"
+     },
+     {
+      "tipo": "preces"
+     }
+    ]
+   }
+  ],
   "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Dias de semana: féria do Tempo do Natal depois da Epifania (memória facultativa de São Raimundo, 7/1, não celebrada — regra da paróquia).",
   "dias": [
    {
@@ -1227,6 +1383,22 @@ window.semanasData = [
   "precesLabel": "🙏 Preces — 2º Domingo do Tempo Comum",
   "roteiroExtras": [],
   "precesExtras": [],
+  "celebracoes": [
+   {
+    "data": "2027-01-16",
+    "titulo": "2º Domingo do Tempo Comum — Missas",
+    "quando": "sáb 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · dom 9h00, 11h00 e 18h30 (Igreja Matriz)",
+    "tipo": "missa",
+    "docs": [
+     {
+      "tipo": "roteiro"
+     },
+     {
+      "tipo": "preces"
+     }
+    ]
+   }
+  ],
   "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Dias de semana: féria da 1ª Semana do Tempo Comum, Ano Ímpar (I), com a OE V (memória facultativa de Santo Hilário, 13/1, não celebrada — regra da paróquia).",
   "dias": [
    {

@@ -627,7 +627,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "2327d391ef9bdc48"
+    "pdfHash": "14a6cdd0d59c1eba"
   },
   "preces_15": {
     "tipo": "preces",
@@ -907,7 +907,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "4749ea000468eb6c"
+    "pdfHash": "2cbf3bad273a7d96"
   },
   "roteiro_16_mae_deus": {
     "tipo": "roteiro",
@@ -1096,7 +1096,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "c7b736b53d4a5d10"
+    "pdfHash": "919ac36c53459a19"
   },
   "preces_16_deum": {
     "tipo": "preces",
@@ -1342,7 +1342,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "3ee121b1adf335d6"
+    "pdfHash": "ca06dc7147f7bc91"
   },
   "preces_16": {
     "tipo": "preces",
@@ -1436,7 +1436,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "a4596ce630073946"
+    "pdfHash": "02ee446b6f15d9dc"
   },
   "roteiro_16_solene": {
     "tipo": "roteiro",
@@ -1631,7 +1631,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "f9b68e8ab900da3b"
+    "pdfHash": "906eccb9fa3da502"
   },
   "roteiro_16_palavra": {
     "tipo": "roteiro",
@@ -1778,7 +1778,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "a95f253639f9eede"
+    "pdfHash": "a246b037f724edd8"
   },
   "roteiro_17": {
     "tipo": "roteiro",
@@ -1959,7 +1959,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "ec6e411a16b8799a"
+    "pdfHash": "0b08823bd5c919f5"
   },
   "preces_17": {
     "tipo": "preces",
@@ -2182,7 +2182,7 @@ window.roteirosData = {
       }
     ],
     "pdf": "semanas/2027-01-11/pdf/2º DOMINGO TEMPO COMUM - 16 E 17 JANEIRO 2027 - ANO B.pdf",
-    "pdfHash": "e36fef1dc83a58d8"
+    "pdfHash": "a8e9a00d6324de30"
   },
   "preces_18": {
     "tipo": "preces",

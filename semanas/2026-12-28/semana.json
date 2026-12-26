@@ -18,6 +18,91 @@
   "deum",
   "mae_deus"
  ],
+ "celebracoes": [
+  {
+   "data": "2026-12-31",
+   "titulo": "7º dia na Oitava do Natal — Te Deum",
+   "quando": "19h00 · Igreja Matriz",
+   "tipo": "missa",
+   "docs": [
+    {
+     "tipo": "roteiro",
+     "chave": "deum"
+    },
+    {
+     "tipo": "preces",
+     "chave": "deum"
+    },
+    {
+     "tipo": "roteiro",
+     "chave": "rito",
+     "rito": true,
+     "rotulo": "Rito: Te Deum, Exposição e Bênção do Santíssimo",
+     "nota": "depois da Comunhão"
+    }
+   ]
+  },
+  {
+   "data": "2027-01-01",
+   "titulo": "Santa Maria, Mãe de Deus — Solenidade",
+   "quando": "19h00 · Igreja Matriz e Capela São Domingos Sávio",
+   "tipo": "solene",
+   "docs": [
+    {
+     "tipo": "roteiro",
+     "chave": "mae_deus"
+    },
+    {
+     "tipo": "preces",
+     "chave": "mae_deus"
+    }
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "titulo": "Epifania do Senhor — Missas",
+   "quando": "sáb 18h30 · dom 9h00 e 11h00 · Igreja Matriz",
+   "tipo": "missa",
+   "docs": [
+    {
+     "tipo": "roteiro"
+    },
+    {
+     "tipo": "preces"
+    }
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "titulo": "Epifania do Senhor — Celebração da Palavra",
+   "quando": "sáb 19h00 · Capela São Domingos Sávio",
+   "tipo": "palavra",
+   "docs": [
+    {
+     "tipo": "roteiro",
+     "chave": "palavra"
+    },
+    {
+     "tipo": "preces"
+    }
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "titulo": "Epifania do Senhor — Missa solene",
+   "quando": "dom 18h30 · Igreja Matriz",
+   "tipo": "solene",
+   "docs": [
+    {
+     "tipo": "roteiro",
+     "chave": "solene"
+    },
+    {
+     "tipo": "preces"
+    }
+   ]
+  }
+ ],
  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Escala conforme a planilha da paróquia. 31/12: Te Deum como canto de exposição do Santíssimo (Bênção do Santíssimo opcional). 2/1, sábado 19h00, Capela São Domingos Sávio: Celebração da Palavra.",
  "dias": [
   {
@@ -1339,7 +1424,7 @@
      ]
     }
    ],
-   "pdfHash": "4749ea000468eb6c"
+   "pdfHash": "2cbf3bad273a7d96"
   },
   "roteiro_16_mae_deus": {
    "tipo": "roteiro",
@@ -1972,7 +2057,7 @@
      ]
     }
    ],
-   "pdfHash": "c7b736b53d4a5d10"
+   "pdfHash": "919ac36c53459a19"
   },
   "preces_16_deum": {
    "tipo": "preces",
@@ -2689,7 +2774,7 @@
      ]
     }
    ],
-   "pdfHash": "3ee121b1adf335d6"
+   "pdfHash": "ca06dc7147f7bc91"
   },
   "preces_16": {
    "tipo": "preces",
@@ -2942,7 +3027,7 @@
      ]
     }
    ],
-   "pdfHash": "a4596ce630073946"
+   "pdfHash": "02ee446b6f15d9dc"
   },
   "roteiro_16_solene": {
    "tipo": "roteiro",
@@ -3578,7 +3663,7 @@
      ]
     }
    ],
-   "pdfHash": "f9b68e8ab900da3b"
+   "pdfHash": "906eccb9fa3da502"
   },
   "roteiro_16_palavra": {
    "tipo": "roteiro",
@@ -4022,7 +4107,7 @@
      ]
     }
    ],
-   "pdfHash": "a95f253639f9eede"
+   "pdfHash": "a246b037f724edd8"
   }
  }
 }
