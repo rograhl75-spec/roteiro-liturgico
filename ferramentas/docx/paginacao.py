@@ -35,8 +35,42 @@ def processar(arq):
     d = docx.Document(arq)
     body = d.element.body
     # 1. linhas das tabelas não se partem entre páginas; rubricas ficam com a linha seguinte
+    texto = lambda el: ''.join(t.text or '' for t in el.iter(qn('w:t'))).strip()
+    # 0. canto longo numa linha só (ex.: Te Deum, papel | letra): uma linha por estrofe, cada estrofe inteira na página
+    for tbl in list(body.iter(qn('w:tbl'))):
+        for tr in list(tbl.findall(qn('w:tr'))):
+            tcs = tr.findall(qn('w:tc'))
+            if len(tcs) != 2: continue
+            ps_ = tcs[1].findall(qn('w:p'))
+            if len(ps_) <= 25 or not any(vazio(p) for p in ps_): continue
+            blocos, atual = [], []
+            for p in ps_:
+                if vazio(p):
+                    if atual: blocos.append(atual); atual = []
+                else: atual.append(p)
+            if atual: blocos.append(atual)
+            if len(blocos) < 2: continue
+            ultimo = tr
+            for bloco in blocos[1:]:
+                novo = copy.deepcopy(tr)
+                ntc = novo.findall(qn('w:tc'))
+                for x in ntc[0].findall(qn('w:p'))[1:]: ntc[0].remove(x)
+                for r in ntc[0].findall(qn('w:p'))[0].findall(qn('w:r')): r.getparent().remove(r)
+                for x in ntc[1].findall(qn('w:p')): ntc[1].remove(x)
+                for k, p in enumerate(bloco):
+                    q = copy.deepcopy(p)
+                    if k == 0:   # espaço antes da estrofe, no lugar da linha vazia
+                        pp = pPr(q); sp = pp.find(qn('w:spacing'))
+                        if sp is None: sp = OxmlElement('w:spacing'); pp.append(sp)
+                        sp.set(qn('w:before'), '120')
+                    ntc[1].append(q)
+                ultimo.addnext(novo); ultimo = novo
+            for p in ps_:
+                if p not in blocos[0]: tcs[1].remove(p)
     for tbl in body.iter(qn('w:tbl')):
         trs = tbl.findall(qn('w:tr'))
+        # bênção final: de «Inclinai-vos para receber a bênção» até o fim (despedida e canto final) fica numa página só
+        ini_bencao = next((k for k, tr in enumerate(trs) if 'Inclinai-vos para receber a bênção' in texto(tr)), None)
         for i, tr in enumerate(trs):
             trPr = tr.find(qn('w:trPr'))
             if trPr is None: trPr = OxmlElement('w:trPr'); tr.insert(0 if tr.find(qn('w:tblPrEx')) is None else 1, trPr)
@@ -46,13 +80,21 @@ def processar(arq):
             if longa:
                 for cs in trPr.findall(qn('w:cantSplit')): trPr.remove(cs)
                 for p in tr.iter(qn('w:p')): flag(p, 'w:keepLines')
+                # estrofe/bloco (parágrafos seguidos, sem linha vazia) fica inteira na mesma página
+                for tc in tr.findall(qn('w:tc')):
+                    ps_ = tc.findall(qn('w:p'))
+                    for j, p in enumerate(ps_):
+                        flag(p, 'w:keepNext', j + 1 < len(ps_) and not vazio(p) and not vazio(ps_[j + 1]))
             elif trPr.find(qn('w:cantSplit')) is None: trPr.append(OxmlElement('w:cantSplit'))
             tcs = tr.findall(qn('w:tc'))
             unica = len(tcs) == 1
             # orientação (linha única) ou papel «Sacerdote | Oremos.» → manter com a próxima
             txt = ''.join(tr.itertext()).strip()
             titulo = txt.split('\n')[0] if False else txt
-            if (unica or txt.endswith(':') or txt.endswith('Oremos.') or (txt.startswith(('Sacerdote', 'Diácono')) and re.search(r'(Prefácio|Oração da Coleta|Bênção Solene)[^\n]*\(pág\. \d+\)$', txt))) and i + 1 < len(trs):
+            # a fala fica com a resposta do povo que vem logo depois («Todos: Amém», «Todos: Enviai…», «Todos: Rogai por nós»)
+            prox_papel = ''.join(t.text or '' for t in trs[i + 1].findall(qn('w:tc'))[0].iter(qn('w:t'))).strip() if i + 1 < len(trs) and trs[i + 1].findall(qn('w:tc')) else ''
+            resposta = (prox_papel == 'Todos' and not unica and not longa) or (ini_bencao is not None and i >= ini_bencao)
+            if (unica or resposta or txt.endswith(':') or txt.endswith('Oremos.') or (txt.startswith(('Sacerdote', 'Diácono')) and re.search(r'(Prefácio|Oração da Coleta|Bênção Solene)[^\n]*\(pág\. \d+\)', txt))) and i + 1 < len(trs):
                 for p in tr.iter(qn('w:p')): flag(p, 'w:keepNext')
     # 2. quebras de página entre tabelas (preces): um parágrafo mínimo com «quebra antes»
     filhos = list(body)
@@ -141,6 +183,39 @@ def cartao(arq):
         flag(p._p, 'w:keepNext', manter)
     numerar(arq, d)
     d.save(arq)
+def leituras(arq):
+    """Leituras da semana: títulos, número do versículo e saudação inicial ficam com o texto que segue;
+    o último versículo fica com «Palavra do Senhor/da Salvação»; nenhum parágrafo se parte entre páginas."""
+    d = docx.Document(arq)
+    ps = [p for p in d.paragraphs if p.text.strip()]
+    TITULOS = ('PRIMEIRA LEITURA', 'SEGUNDA LEITURA', 'EVANGELHO', 'Salmo responsorial', 'Aclamação ao Evangelho', 'Leituras:', 'SEQUÊNCIA', 'Sequência')
+    dia = re.compile(r'^(Segunda|Terça|Quarta|Quinta|Sexta)-feira|^(Sábado|Domingo)\b')
+    def titulo(t):
+        return (t.startswith(TITULOS) or dia.match(t) or re.match(r'^(Leitura|Início|Proclamação|Final|Fim) d', t)
+                or re.match(r'^\d+[a-z]?$|^[a-z]$', t) or t.startswith(('R.', 'V.')) or (len(t) <= 40 and t.endswith((':', ','))))
+    em_lista = False   # referências logo abaixo de «Leituras:» e a antífona abaixo de «EVANGELHO»
+    for i, p in enumerate(ps):
+        t = p.text.strip()
+        flag(p._p, 'w:keepLines')
+        prox = ps[i + 1].text.strip() if i + 1 < len(ps) else ''
+        # do cabeçalho do dia (ou da parte: «PRIMEIRA LEITURA», «EVANGELHO»…) até o título da leitura, tudo junto
+        if t.startswith(('Leituras:', 'PRIMEIRA LEITURA', 'SEGUNDA LEITURA', 'EVANGELHO')) or dia.match(t): em_lista = True
+        elif re.match(r'^(Leitura|Início|Proclamação|Final|Fim) d', t): em_lista = False
+        manter = (titulo(t) or em_lista or prox.startswith(('Palavra do Senhor', 'Palavra da Salvação'))) \
+            and not t.startswith(('Palavra do Senhor', 'Palavra da Salvação')) and i + 1 < len(ps)
+        flag(p._p, 'w:keepNext', bool(manter))
+    # parágrafo vazio no meio de um bloco não quebra a corrente: segue o parágrafo de antes
+    ant = None
+    for p in d.paragraphs:
+        if p.text.strip(): ant = p; continue
+        if ant is not None: flag(p._p, 'w:keepNext', ant._p.find('.//' + qn('w:keepNext')) is not None)
+    # parágrafos vazios no fim do documento: mínimos (não criam página em branco)
+    for el in reversed(list(d.element.body)):
+        if el.tag == qn('w:sectPr'): continue
+        if el.tag == qn('w:p') and vazio(el): minusculo(el); continue
+        break
+    numerar(arq, d)
+    d.save(arq)
 def rodape(arq):
     """Só corrige o rodapé («página N», sem «de» sobrando)."""
     d = docx.Document(arq); mudou = False
@@ -157,4 +232,4 @@ def rodape(arq):
 if __name__ == '__main__':
     modo = sys.argv[1]
     for a in sys.argv[2:]:
-        {'cartao': cartao, 'rodape': rodape, 'numerar': numerar}.get(modo, processar)(a); print('ok', a.split('/')[-1])
+        {'cartao': cartao, 'rodape': rodape, 'numerar': numerar, 'leituras': leituras}.get(modo, processar)(a); print('ok', a.split('/')[-1])
