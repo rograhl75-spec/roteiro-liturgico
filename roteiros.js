@@ -745,11 +745,12 @@ window.roteirosData = {
       {
         "titulo": "Orientações",
         "linhas": [
-          ["Orientação", "7º dia na Oitava do Natal (quinta-feira, 31/12, 19h00 – Igreja Matriz): Glória; não se diz o Creio. Oração Eucarística II. Prefácio do Natal (págs. 455-457). Antes da bênção final, canta-se o Te Deum em ação de graças pelo ano que termina. Missa sem transmissão (regra 15)."],
+          ["Orientação", "7º dia na Oitava do Natal (quinta-feira, 31/12, 19h00 – Igreja Matriz): Glória; não se diz o Creio. Oração Eucarística II. Prefácio do Natal (págs. 455-457). Depois da Comunhão, Exposição do Santíssimo Sacramento sobre o altar; diante do Santíssimo, canta-se o Te Deum em ação de graças pelo ano que termina; segue-se, se for oportuno, a Bênção do Santíssimo (opcional; quando houver, omitem-se a bênção final e a despedida da Missa). Missa sem transmissão (regra 15)."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "Manter aberta a Igreja Velha para acolher a comunidade e prever os demais recursos (acolhida, liturgia, MESC)."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
-          ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
+          ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."],
+          ["Orientação", "Exposição do Santíssimo (antes do Te Deum): preparar na credência o ostensório e o véu umeral; uma hóstia grande, que será consagrada nesta Missa; corporal; turíbulo com brasas e naveta (o coroinha turiferário acende o carvão durante a Comunhão); quatro ou seis velas acesas no altar; sacerdote com pluvial branco, se for usado. Preparar também o canto de exposição, o «Tão sublime Sacramento» (se houver a Bênção do Santíssimo, que é opcional) e o canto de reposição. O rito completo está no cartão «RITO - EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO», para a pasta do padre."]
         ]
       },
       {
@@ -819,6 +820,7 @@ window.roteirosData = {
           ["Comentarista", "Você pode fazer a sua oferta através do QR Code que está fixado no banco à sua frente ou se dirigindo às cestas de coleta nos corredores."],
           ["Cantores", "Canto das Oferendas"],
           ["Sacerdote", "Preparação das oferendas."],
+          ["Orientação", "Último dia do ano: na patena, com as demais hóstias, coloca-se a hóstia grande que será exposta depois da Comunhão; ela deve ser consagrada nesta Missa (Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 94)."],
           ["Sacerdote", "Orai, irmãos e irmãs, para que o meu e vosso sacrifício seja aceito por Deus Pai todo-poderoso."],
           ["Todos", "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."],
           ["Sacerdote", "Oração sobre as Oferendas (pág. 137)"],
@@ -869,6 +871,7 @@ window.roteirosData = {
           ["Orientação", "Comunhão do sacerdote (em silêncio)."],
           ["Comentarista", "Irmãos, por reverência ao Corpo do Senhor, pedimos que, ao receberem a Sagrada Eucaristia nas mãos, comunguem imediatamente diante do ministro, antes de retornar ao lugar. Zelar pela Eucaristia é um ato de fé e amor."],
           ["Cantores", "Canto da Comunhão ."],
+          ["Orientação", "Exposição do Santíssimo: terminada a distribuição da Comunhão, o sacerdote (ou o diácono) coloca no ostensório a hóstia grande consagrada nesta Missa e o põe sobre o corporal, no altar; as demais hóstias são guardadas no sacrário. Segue-se a Oração depois da Comunhão; se houver a Bênção do Santíssimo, omitem-se a bênção final e a despedida da Missa (Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 94)."],
           ["Orientação", "Terminada a distribuição da Comunhão, guarda-se um tempo de silêncio sagrado (IGMR 88)."],
           ["Sacerdote", "Oremos."],
           ["Sacerdote", "Oração depois da Comunhão (pág. 137)"],
@@ -878,12 +881,26 @@ window.roteirosData = {
       {
         "titulo": "RITOS DE ENCERRAMENTO",
         "linhas": [
-          ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
-          ["Orientação", "Último dia do ano: depois dos avisos e antes da bênção final, canta-se o Te Deum (versão de Pe. Zezinho, scj) em ação de graças pelo ano que termina (costume da paróquia)."],
+          ["Orientação", "EXPOSIÇÃO DO SANTÍSSIMO – depois da Oração depois da Comunhão, enquanto se canta um canto eucarístico de exposição, os coroinhas apresentam o turíbulo e a naveta; o sacerdote, de joelhos diante do altar, coloca incenso no turíbulo, sem o abençoar, e incensa o Santíssimo Sacramento com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 93). Toda a comunidade de joelhos."],
+          ["Cantores", "Canto de exposição (termina quando o sacerdote se ajoelha, depois da incensação)."],
+          ["Orientação", "Último dia do ano: diante do Santíssimo exposto, canta-se o Te Deum (versão de Pe. Zezinho, scj) em ação de graças pelo ano que termina (costume da paróquia)."],
           ["Cantores e Todos", "Te Deum\nTe Deum – Pe. Zezinho, scj. Ouvir: https://youtu.be/D6JF7-36qdI\nTe Deum laudamus,\nTe Dominum confitemur.\n\nDeus infinito, nós Te louvamos\ne nos submetemos ao teu poder.\nAs criaturas no seu mistério mostram\na grandeza de quem lhes deu o ser.\nTodos os povos sonham e vivem\nnesta esperança de encontrar a paz.\nSuas histórias todas apontam\npara o mesmo rumo: onde Tu estás.\n\nSanto, santo, santo,\nsanto, santo, santo,\ntodo-poderoso é o nosso Deus!\n\nSenhor Jesus Cristo, nós Te louvamos\ne Te agradecemos Teu imenso amor.\nTeu nascimento, Teu sofrimento\ntrouxe vida nova onde existe a dor.\nNós Te adoramos e acreditamos\nque és o Filho santo do nosso Criador,\ne professamos Tua verdade,\nque na humanidade plantou tamanho amor.\n\nSanto, santo, santo,\nsanto, santo, santo,\ntodo-poderoso é o nosso Deus!\n\nDeus infinito, Teu Santo Espírito\nrenova o mundo sem jamais cessar.\nNossa esperança, nossos projetos\nsó se realizam quando Ele falar.\nTodo-poderoso, somos o Teu povo,\nque na esperança vive a caminhar.\nDá que sejamos Teu povo santo,\nque fará do mundo Teu trono e Teu altar.\n\nSanto, santo, santo,\nsanto, santo, santo,\ntodo-poderoso é o nosso Deus!"],
+          ["Orientação", "BÊNÇÃO DO SANTÍSSIMO (OPCIONAL – como na Adoração Eucarística Solene) – terminado o Te Deum, toda a comunidade de joelhos; canta-se o «Tão sublime Sacramento». Durante o canto, os coroinhas apresentam o turíbulo fumegante; o sacerdote, ajoelhado, coloca incenso, sem o abençoar, e incensa o Santíssimo com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 97)."],
+          ["Cantores e Todos", "Tão sublime Sacramento\nadoremos neste altar,\npois o Antigo Testamento\ndeu ao Novo o seu lugar.\nVenha a fé por suplemento\nos sentidos completar.\n\nAo eterno Pai cantemos\ne a Jesus, o Redentor,\nao Espírito exaltemos,\nna Trindade eterno amor.\nAo Deus uno e trino demos\na alegria do louvor. Amém!"],
+          ["Sacerdote", "Do céu lhes destes o pão."],
+          ["Todos", "Que contém todo o sabor."],
+          ["Sacerdote", "Oremos.\nSenhor, que, neste admirável sacramento, nos deixastes o memorial de vossa paixão, concedei-nos a graça de venerar de tal modo os sagrados mistérios de vosso corpo e sangue, que possamos experimentar sempre em nós o fruto de vossa redenção. Vós que viveis e reinais com o Pai e o Espírito Santo."],
+          ["Todos", "Amém."],
+          ["Orientação", "Os coroinhas colocam o véu umeral no sacerdote. Segue-se a bênção do Santíssimo: o sacerdote faz genuflexão, pega o ostensório e, levantando-o com ambas as mãos envoltas no véu, volta-se para o povo e traça sobre ele o sinal da cruz, sem dizer nada (Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 99). Toca-se o sino três vezes; o diácono, ajoelhado, incensa o Santíssimo, com o canto calado."],
+          ["Sacerdote e Todos", "Ato de Louvor (o sacerdote diz cada invocação e todos repetem):\nBendito seja Deus. Bendito seja o seu santo nome.\nBendito seja Jesus Cristo, verdadeiro Deus e verdadeiro homem.\nBendito seja o nome de Jesus.\nBendito seja o seu sacratíssimo Coração.\nBendito seja o seu preciosíssimo Sangue.\nBendito seja Jesus Cristo no Santíssimo Sacramento do altar.\nBendito seja o Espírito Santo Paráclito.\nBendita seja a grande Mãe de Deus, Maria Santíssima.\nBendita seja a sua gloriosa Assunção.\nBendita seja a sua santa e Imaculada Conceição.\nBendito seja o nome de Maria, Virgem e Mãe.\nBendito seja São José, seu castíssimo esposo.\nBendito seja Deus nos seus anjos e nos seus santos."],
+          ["Orientação", "REPOSIÇÃO – enquanto se canta o canto de reposição, o diácono faz o translado do ostensório em torno do presbitério, acompanhado do coroinha com o incenso; leva-o até a credência, retira a hóstia consagrada e a repõe no sacrário (Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 100)."],
+          ["Cantores", "Canto de reposição do Santíssimo."],
+          ["Orientação", "Se não houver a Bênção do Santíssimo: terminado o Te Deum, o sacerdote (ou o diácono) repõe o Santíssimo no sacrário, enquanto se canta o canto de reposição; seguem-se os avisos, a bênção final e a despedida da Missa, abaixo."],
+          ["Pároco / Diácono / Comentarista", "Depois da reposição do Santíssimo (nunca diante do Santíssimo exposto): avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
           ["Sacerdote", "Bênção dos pães (quando houver)."],
           ["Sacerdote", "Nossa Senhora Auxiliadora!"],
           ["Todos", "Rogai por nós."],
+          ["Orientação", "Somente se não houve a Bênção do Santíssimo: saudação, bênção final e despedida. Se houve, omite-se tudo isso e segue-se o Canto Final."],
           ["Sacerdote", "O Senhor esteja convosco!"],
           ["Todos", "Ele está no meio de nós."],
           ["Sacerdote", "Abençoe-vos Deus todo-poderoso, Pai e Filho ✠ e Espírito Santo."],
@@ -894,7 +911,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "aad4cba8e1f3d323"
+    "pdfHash": "8fd14775fa2ea2e9"
   },
   "roteiro_16_mae_deus": {
     "tipo": "roteiro",
@@ -1397,18 +1414,54 @@ window.roteirosData = {
     "cartao": true,
     "botao": "🕯️ Te Deum",
     "pdf": "semanas/2026-12-28/pdf/RITO - TE DEUM - 31 DEZEMBRO 2026.pdf",
-    "pdfHash": "c7a983ab5535ff15",
+    "pdfHash": "055cc000e8b336f1",
     "secoes": [
       {
-        "titulo": "TE DEUM",
+        "titulo": "TE DEUM – AÇÃO DE GRAÇAS PELO ANO",
         "linhas": [
           ["Orientação", "7º dia na Oitava do Natal – quinta-feira, 31 de dezembro de 2026, 19h00"],
-          ["Orientação", "Momento: Ritos finais: depois dos avisos e antes da bênção final."],
-          ["Orientação", "Último dia do ano: depois dos avisos e antes da bênção final, canta-se o Te Deum (versão de Pe. Zezinho, scj) em ação de graças pelo ano que termina (costume da paróquia)."],
+          ["Orientação", "Momento: Diante do Santíssimo exposto: depois da Oração depois da Comunhão e da incensação do Santíssimo; antes da Bênção do Santíssimo (opcional) ou da reposição."],
+          ["Orientação", "Último dia do ano: diante do Santíssimo exposto, canta-se o Te Deum (versão de Pe. Zezinho, scj) em ação de graças pelo ano que termina (costume da paróquia). O rito da Exposição e da Bênção do Santíssimo está no cartão próprio."],
           ["Cantores e Todos", "Te Deum – Pe. Zezinho, scj. Ouvir: https://youtu.be/D6JF7-36qdI\nTe Deum laudamus,\nTe Dominum confitemur.\nDeus infinito, nós Te louvamos\ne nos submetemos ao teu poder.\nAs criaturas no seu mistério mostram\na grandeza de quem lhes deu o ser.\nTodos os povos sonham e vivem\nnesta esperança de encontrar a paz.\nSuas histórias todas apontam\npara o mesmo rumo: onde Tu estás.\nSanto, santo, santo,\nsanto, santo, santo,\ntodo-poderoso é o nosso Deus!\nSenhor Jesus Cristo, nós Te louvamos\ne Te agradecemos Teu imenso amor.\nTeu nascimento, Teu sofrimento\ntrouxe vida nova onde existe a dor.\nNós Te adoramos e acreditamos\nque és o Filho santo do nosso Criador,\ne professamos Tua verdade,\nque na humanidade plantou tamanho amor.\nSanto, santo, santo,\nsanto, santo, santo,\ntodo-poderoso é o nosso Deus!\nDeus infinito, Teu Santo Espírito\nrenova o mundo sem jamais cessar.\nNossa esperança, nossos projetos\nsó se realizam quando Ele falar.\nTodo-poderoso, somos o Teu povo,\nque na esperança vive a caminhar.\nDá que sejamos Teu povo santo,\nque fará do mundo Teu trono e Teu altar.\nSanto, santo, santo,\nsanto, santo, santo,\ntodo-poderoso é o nosso Deus!"]
         ]
       }
     ]
+  },
+  "roteiro_16_exposicao": {
+    "tipo": "roteiro",
+    "titulo": "Exposição e Bênção do Santíssimo",
+    "fonte": "semanas/2026-12-28/RITO - EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.docx",
+    "cartao": true,
+    "botao": "🕯️ Exposição e Bênção do Santíssimo",
+    "pdf": "semanas/2026-12-28/pdf/RITO - EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.pdf",
+    "secoes": [
+      {
+        "titulo": "EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO SACRAMENTO",
+        "linhas": [
+          ["Orientação", "7º dia na Oitava do Natal – quinta-feira, 31 de dezembro de 2026, 19h00 – com o Te Deum"],
+          ["Orientação", "Momento: Depois da Comunhão: Exposição, Te Deum, Bênção do Santíssimo (opcional) e reposição."],
+          ["Orientação", "Preparar: na credência, o ostensório e o véu umeral; uma hóstia grande, consagrada nesta Missa (colocada na patena na preparação das oferendas); corporal; turíbulo e naveta; quatro ou seis velas acesas no altar; pluvial branco, se for usado."],
+          ["Orientação", "Terminada a distribuição da Comunhão, o sacerdote (ou o diácono) coloca no ostensório a hóstia grande consagrada nesta Missa e o põe sobre o corporal, no altar; as demais hóstias são guardadas no sacrário. Segue-se a Oração depois da Comunhão (Ritual da Sagrada Comunhão e do Culto do Mistério Eucarístico fora da Missa, n. 94)."],
+          ["Orientação", "EXPOSIÇÃO – enquanto se canta o canto de exposição, os coroinhas apresentam o turíbulo e a naveta; o sacerdote, de joelhos diante do altar, coloca incenso, sem o abençoar, e incensa o Santíssimo Sacramento com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual, n. 93). Toda a comunidade de joelhos."],
+          ["Cantores", "Canto de exposição."],
+          ["Orientação", "TE DEUM – diante do Santíssimo exposto, canta-se o Te Deum (versão de Pe. Zezinho, scj), em ação de graças pelo ano que termina (cartão «RITO - TE DEUM»)."],
+          ["Orientação", "BÊNÇÃO DO SANTÍSSIMO (OPCIONAL – como na Adoração Eucarística Solene) – terminado o Te Deum, toda a comunidade de joelhos; canta-se o «Tão sublime Sacramento». Durante o canto, os coroinhas apresentam o turíbulo fumegante; o sacerdote, ajoelhado, coloca incenso, sem o abençoar, e incensa o Santíssimo com três ductos, com inclinação profunda antes e depois (IGMR 277; Ritual, n. 97)."],
+          ["Cantores e Todos", "Tão sublime Sacramento\nadoremos neste altar,\npois o Antigo Testamento\ndeu ao Novo o seu lugar.\nVenha a fé por suplemento\nos sentidos completar.\nAo eterno Pai cantemos\ne a Jesus, o Redentor,\nao Espírito exaltemos,\nna Trindade eterno amor.\nAo Deus uno e trino demos\na alegria do louvor. Amém!"],
+          ["Sacerdote", "Do céu lhes destes o pão."],
+          ["Todos", "Que contém todo o sabor."],
+          ["Sacerdote", "Oremos.\nSenhor, que, neste admirável sacramento, nos deixastes o memorial de vossa paixão, concedei-nos a graça de venerar de tal modo os sagrados mistérios de vosso corpo e sangue, que possamos experimentar sempre em nós o fruto de vossa redenção. Vós que viveis e reinais com o Pai e o Espírito Santo."],
+          ["Todos", "Amém."],
+          ["Orientação", "Os coroinhas colocam o véu umeral no sacerdote. Segue-se a bênção do Santíssimo: o sacerdote faz genuflexão, pega o ostensório e, levantando-o com ambas as mãos envoltas no véu, volta-se para o povo e traça sobre ele o sinal da cruz, sem dizer nada (Ritual, n. 99). Toca-se o sino três vezes; o diácono, ajoelhado, incensa o Santíssimo, com o canto calado."],
+          ["Orientação", "Ato de Louvor – o sacerdote diz cada invocação e todos repetem:"],
+          ["Sacerdote", "Bendito seja Deus. Bendito seja o seu santo nome.\nBendito seja Jesus Cristo, verdadeiro Deus e verdadeiro homem.\nBendito seja o nome de Jesus.\nBendito seja o seu sacratíssimo Coração.\nBendito seja o seu preciosíssimo Sangue.\nBendito seja Jesus Cristo no Santíssimo Sacramento do altar.\nBendito seja o Espírito Santo Paráclito.\nBendita seja a grande Mãe de Deus, Maria Santíssima.\nBendita seja a sua gloriosa Assunção.\nBendita seja a sua santa e Imaculada Conceição.\nBendito seja o nome de Maria, Virgem e Mãe.\nBendito seja São José, seu castíssimo esposo.\nBendito seja Deus nos seus anjos e nos seus santos."],
+          ["Orientação", "REPOSIÇÃO – enquanto se canta o canto de reposição, o diácono faz o translado do ostensório em torno do presbitério, acompanhado do coroinha com o incenso; leva-o até a credência, retira a hóstia consagrada e a repõe no sacrário (Ritual, n. 100). Havendo a Bênção do Santíssimo, omitem-se a bênção final e a despedida da Missa; depois dos avisos, segue-se o Canto Final."],
+          ["Cantores", "Canto de reposição do Santíssimo."],
+          ["Orientação", "Se não houver a Bênção do Santíssimo: terminado o Te Deum, o sacerdote (ou o diácono) repõe o Santíssimo no sacrário, enquanto se canta o canto de reposição; seguem-se os avisos, a bênção final e a despedida da Missa."],
+          ["Orientação", "Os avisos paroquiais são feitos depois da reposição, nunca diante do Santíssimo exposto."]
+        ]
+      }
+    ],
+    "pdfHash": "12182f8b01033b59"
   },
   "roteiro_16_solene": {
     "tipo": "roteiro",
