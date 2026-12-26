@@ -732,7 +732,7 @@ window.roteirosData = {
     "cartao": true,
     "botao": "🕯️ Bênção do presépio e ritos da Noite",
     "pdf": "semanas/2026-12-21/pdf/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.pdf",
-    "pdfHash": "89d7d99b100487d3"
+    "pdfHash": "88ceb1ec3cf6b7ed"
   },
   "roteiro_16_deum": {
     "tipo": "roteiro",
@@ -1397,7 +1397,7 @@ window.roteirosData = {
     "cartao": true,
     "botao": "🕯️ Te Deum",
     "pdf": "semanas/2026-12-28/pdf/RITO - TE DEUM - 31 DEZEMBRO 2026.pdf",
-    "pdfHash": "be0af665fc833c70",
+    "pdfHash": "c7a983ab5535ff15",
     "secoes": [
       {
         "titulo": "TE DEUM",
