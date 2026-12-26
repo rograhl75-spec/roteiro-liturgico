@@ -1348,10 +1348,6 @@
       ],
       [
        "Sacerdote",
-       "Bênção dos pães (quando houver)."
-      ],
-      [
-       "Sacerdote",
        "Nossa Senhora Auxiliadora!"
       ],
       [
@@ -1433,7 +1429,7 @@
      ]
     }
    ],
-   "pdfHash": "94ee6bfc22d0054e"
+   "pdfHash": "560ad0036863c6ca"
   },
   "roteiro_15_natal_dia": {
    "tipo": "roteiro",
@@ -1997,10 +1993,6 @@
       ],
       [
        "Sacerdote",
-       "Bênção dos pães (quando houver)."
-      ],
-      [
-       "Sacerdote",
        "Nossa Senhora Auxiliadora!"
       ],
       [
@@ -2074,7 +2066,7 @@
      ]
     }
    ],
-   "pdfHash": "d23a759ee8ef6d72"
+   "pdfHash": "03404b55766b422e"
   },
   "preces_15_natal_noite": {
    "tipo": "preces",

@@ -183,7 +183,6 @@ window.roteirosData = {
         "titulo": "RITOS DE ENCERRAMENTO",
         "linhas": [
           ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
-          ["Sacerdote", "Bênção dos pães (quando houver)."],
           ["Sacerdote", "Nossa Senhora Auxiliadora!"],
           ["Todos", "Rogai por nós."],
           ["Sacerdote", "O Senhor esteja convosco!"],
@@ -207,7 +206,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "94ee6bfc22d0054e"
+    "pdfHash": "560ad0036863c6ca"
   },
   "roteiro_15_natal_dia": {
     "tipo": "roteiro",
@@ -376,7 +375,6 @@ window.roteirosData = {
         "titulo": "RITOS DE ENCERRAMENTO",
         "linhas": [
           ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
-          ["Sacerdote", "Bênção dos pães (quando houver)."],
           ["Sacerdote", "Nossa Senhora Auxiliadora!"],
           ["Todos", "Rogai por nós."],
           ["Sacerdote", "O Senhor esteja convosco!"],
@@ -398,7 +396,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "d23a759ee8ef6d72"
+    "pdfHash": "03404b55766b422e"
   },
   "preces_15_natal_noite": {
     "tipo": "preces",
@@ -897,7 +895,6 @@ window.roteirosData = {
           ["Cantores", "Canto de reposição do Santíssimo."],
           ["Orientação", "Se não houver a Bênção do Santíssimo: terminado o Te Deum, o sacerdote (ou o diácono) repõe o Santíssimo no sacrário, enquanto se canta o canto de reposição; seguem-se os avisos, a bênção final e a despedida da Missa, abaixo."],
           ["Pároco / Diácono / Comentarista", "Depois da reposição do Santíssimo (nunca diante do Santíssimo exposto): avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
-          ["Sacerdote", "Bênção dos pães (quando houver)."],
           ["Sacerdote", "Nossa Senhora Auxiliadora!"],
           ["Todos", "Rogai por nós."],
           ["Orientação", "Somente se não houve a Bênção do Santíssimo: saudação, bênção final e despedida. Se houve, omite-se tudo isso e segue-se o Canto Final."],
@@ -911,7 +908,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "8fd14775fa2ea2e9"
+    "pdfHash": "50e7bd034f8cb509"
   },
   "roteiro_16_mae_deus": {
     "tipo": "roteiro",
@@ -1079,7 +1076,6 @@ window.roteirosData = {
         "titulo": "RITOS DE ENCERRAMENTO",
         "linhas": [
           ["Pároco / Diácono / Comentarista", "Avisos paroquiais e aniversariantes (breves comunicações – IGMR 90a). Quando o pároco preside, ele mesmo faz os avisos; nas demais Missas, o diácono ou o comentarista."],
-          ["Sacerdote", "Bênção dos pães (quando houver)."],
           ["Sacerdote", "Nossa Senhora Auxiliadora!"],
           ["Todos", "Rogai por nós."],
           ["Sacerdote", "O Senhor esteja convosco!"],
@@ -1101,7 +1097,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "5859c9d03c4dfab4"
+    "pdfHash": "c7b736b53d4a5d10"
   },
   "preces_16_deum": {
     "tipo": "preces",

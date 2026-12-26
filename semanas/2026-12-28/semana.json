@@ -1309,10 +1309,6 @@
       ],
       [
        "Sacerdote",
-       "Bênção dos pães (quando houver)."
-      ],
-      [
-       "Sacerdote",
        "Nossa Senhora Auxiliadora!"
       ],
       [
@@ -1354,7 +1350,7 @@
      ]
     }
    ],
-   "pdfHash": "8fd14775fa2ea2e9"
+   "pdfHash": "50e7bd034f8cb509"
   },
   "roteiro_16_mae_deus": {
    "tipo": "roteiro",
@@ -1914,10 +1910,6 @@
       ],
       [
        "Sacerdote",
-       "Bênção dos pães (quando houver)."
-      ],
-      [
-       "Sacerdote",
        "Nossa Senhora Auxiliadora!"
       ],
       [
@@ -1991,7 +1983,7 @@
      ]
     }
    ],
-   "pdfHash": "5859c9d03c4dfab4"
+   "pdfHash": "c7b736b53d4a5d10"
   },
   "preces_16_deum": {
    "tipo": "preces",
