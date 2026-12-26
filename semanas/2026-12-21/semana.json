@@ -16,6 +16,61 @@
   "natal_noite",
   "natal_dia"
  ],
+ "celebracoes": [
+  {
+   "data": "2026-12-24",
+   "titulo": "Natal do Senhor — Missa da Noite",
+   "quando": "19h00 · Igreja Matriz e Capela São Domingos Sávio",
+   "tipo": "solene",
+   "docs": [
+    {
+     "tipo": "roteiro",
+     "chave": "natal_noite"
+    },
+    {
+     "tipo": "roteiro",
+     "chave": "rito",
+     "rito": true,
+     "rotulo": "Rito: Bênção do presépio e ritos da Noite",
+     "nota": "na Palavra, nas preces e antes da bênção final"
+    },
+    {
+     "tipo": "preces",
+     "chave": "natal_noite"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-25",
+   "titulo": "Natal do Senhor — Missa do Dia",
+   "quando": "19h00 · Igreja Matriz",
+   "tipo": "solene",
+   "docs": [
+    {
+     "tipo": "roteiro",
+     "chave": "natal_dia"
+    },
+    {
+     "tipo": "preces",
+     "chave": "natal_dia"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-26",
+   "titulo": "Sagrada Família de Jesus, Maria e José — Missas",
+   "quando": "sáb 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · dom 9h00, 11h00 e 18h30 (Igreja Matriz)",
+   "tipo": "missa",
+   "docs": [
+    {
+     "tipo": "roteiro"
+    },
+    {
+     "tipo": "preces"
+    }
+   ]
+  }
+ ],
  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Escala conforme a planilha da paróquia.",
  "dias": [
   {

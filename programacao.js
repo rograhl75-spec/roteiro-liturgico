@@ -272,6 +272,7 @@
       precesLabel: semana.precesLabel,
       roteiroExtras: semana.roteiroExtras || [],
       precesExtras: semana.precesExtras || [],
+      celebracoes: Array.isArray(semana.celebracoes) ? semana.celebracoes : [],
       selecaoLeituras,
       programacaoHtml: navegacao +
         (semana.nota ? `<p class="source-note">${semana.nota}</p>` : '') +

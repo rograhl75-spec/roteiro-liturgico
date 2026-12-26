@@ -451,6 +451,8 @@ function updateRoteiroButtons(week) {
     reflexoesButton.hidden = !documents[`reflexoes_${week.legacyWeek}`];
   }
 
+  renderCelebracoes(week);
+
   [['roteiro', getRoteiroExtras(week)], ['preces', Array.isArray(week.precesExtras) ? week.precesExtras : []]]
     .forEach(([type, extras]) => {
       const container = document.getElementById(`toolbar-${type}-extras`);
@@ -470,6 +472,71 @@ function updateRoteiroButtons(week) {
         container.appendChild(button);
       });
     });
+}
+
+/* Celebrações da semana (semana.json → "celebracoes"): um quadro por celebração, em ordem de data e horário,
+   com os documentos na ordem em que entram na celebração (roteiro, rito, preces…). Sem "celebracoes", vale a barra antiga. */
+const DIAS_CELEBRACAO = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'];
+
+function renderCelebracoes(week) {
+  const container = document.getElementById('celebracoes-semana');
+  if (!container) return;
+  const documents = getRoteirosData();
+  const celebracoes = (week && Array.isArray(week.celebracoes) ? week.celebracoes : [])
+    .map((c) => ({ ...c, docs: (c.docs || []).filter((d) => documents[`${d.tipo}_${week.legacyWeek}${d.chave ? `_${d.chave}` : ''}`]) }))
+    .filter((c) => c.docs.length);
+  container.textContent = '';
+  container.hidden = !celebracoes.length;
+  document.body.classList.toggle('com-celebracoes', celebracoes.length > 0);
+  if (!celebracoes.length) return;
+
+  const el = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  };
+  container.appendChild(el('h2', 'celebracoes-titulo', 'Celebrações da semana — em ordem, com os documentos na ordem da celebração'));
+  const tipos = { missa: 'Missa', solene: 'Missa solene', palavra: 'Celebração da Palavra' };
+  const usados = new Set();
+  celebracoes.forEach((c) => {
+    const tipo = tipos[c.tipo] ? c.tipo : 'missa';
+    usados.add(tipo);
+    const card = el('article', `celebracao ${tipo}`);
+    const [ano, mes, dia] = String(c.data || '').split('-').map(Number);
+    const data = el('div', 'celebracao-data');
+    if (ano) {
+      data.appendChild(el('span', 'dia', DIAS_CELEBRACAO[new Date(ano, mes - 1, dia).getDay()]));
+      data.appendChild(el('span', 'num', `${String(dia).padStart(2, '0')}/${String(mes).padStart(2, '0')}`));
+    }
+    card.appendChild(data);
+    const titulo = el('h3', 'celebracao-titulo', c.titulo || '');
+    if (c.quando) titulo.appendChild(el('small', '', c.quando));
+    card.appendChild(titulo);
+    const botoes = el('div', 'celebracao-botoes');
+    c.docs.forEach((d, i) => {
+      if (i) botoes.appendChild(el('span', 'seta', '›'));
+      const button = el('button', `action-btn${d.rito ? ' rito' : (d.tipo === 'preces' ? ' preces' : '')}`);
+      button.type = 'button';
+      button.dataset.action = `open-active-${d.tipo}`;
+      button.dataset[`${d.tipo}Key`] = d.chave || '';
+      const icone = d.rito ? '🕯️' : (d.tipo === 'preces' ? '🙏' : '📖');
+      button.textContent = `${icone} ${d.rotulo || (d.tipo === 'preces' ? 'Preces' : 'Roteiro')}`;
+      botoes.appendChild(button);
+      if (d.nota) botoes.appendChild(el('span', 'nota', d.nota));
+    });
+    card.appendChild(botoes);
+    container.appendChild(card);
+  });
+  const legenda = el('div', 'celebracoes-legenda');
+  [['missa', '#8b6914'], ['solene', '#b91c1c'], ['palavra', '#0f766e']].filter(([t]) => usados.has(t)).forEach(([t, cor]) => {
+    const item = el('span', '', tipos[t]);
+    const quadrado = el('i');
+    quadrado.style.background = cor;
+    item.prepend(quadrado);
+    legenda.appendChild(item);
+  });
+  container.appendChild(legenda);
 }
 
 function prefersReducedMotion() {

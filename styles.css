@@ -168,6 +168,27 @@
         .document-list { margin: 0; padding-left: 1.2rem; line-height: 1.9; }
         .document-list a { color: #1d4ed8; overflow-wrap: anywhere; }
         .toolbar-extras { display: contents; }
+        .celebracoes { margin-bottom: 1.4rem; }
+        .celebracoes-titulo { margin: 0 0 0.6rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.6px; color: #64748b; font-weight: 700; }
+        .celebracao { background: var(--card-bg); border-radius: 8px; border-left: 5px solid var(--secondary); box-shadow: 0 2px 8px rgba(0,0,0,0.05); padding: 0.75rem 1rem; margin-bottom: 0.7rem; display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.3rem 1rem; align-items: center; }
+        .celebracao.solene { border-left-color: #b91c1c; }
+        .celebracao.palavra { border-left-color: #0f766e; }
+        .celebracao-data { grid-row: span 2; text-align: center; border-right: 1px solid var(--border); padding-right: 0.8rem; }
+        .celebracao-data .dia { display: block; font-size: 0.72rem; text-transform: uppercase; color: #64748b; font-weight: 700; letter-spacing: 0.5px; }
+        .celebracao-data .num { display: block; font-size: 1.55rem; font-weight: 800; color: var(--primary); line-height: 1.1; }
+        .celebracao-titulo { margin: 0; font-weight: 700; color: var(--primary); font-size: 1rem; }
+        .celebracao-titulo small { font-weight: 500; color: #64748b; font-size: 0.85rem; margin-left: 0.4rem; }
+        .celebracao-botoes { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+        .celebracao-botoes .seta { color: #94a3b8; }
+        .celebracao-botoes .nota { font-size: 0.78rem; color: #64748b; font-style: italic; }
+        .action-btn.preces { background: #334155; }
+        .action-btn.preces:hover { background: #1e293b; }
+        .action-btn.rito { background: #6b21a8; }
+        .action-btn.rito:hover { background: #581c87; }
+        .celebracoes-legenda { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.75rem; color: #475569; }
+        .celebracoes-legenda i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 3px; margin-right: 0.35rem; vertical-align: -1px; }
+        body.com-celebracoes #btn-roteiro-principal, body.com-celebracoes #btn-preces-principal, body.com-celebracoes .toolbar-extras { display: none; }
+        body.aba-extra .celebracoes { display: none; }
         .modal-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
         .modal-wide { max-width: 1200px; }
         .modal-body-muted { background: #f8fafc; padding: 15px; border-radius: 8px; }
@@ -186,6 +207,9 @@
 
         @media (max-width: 600px) {
             .toolbar { flex-direction: column; align-items: stretch; padding: 1rem; gap: 10px; }
+            .celebracao { grid-template-columns: 1fr; }
+            .celebracao-data { grid-row: auto; border-right: none; border-bottom: 1px solid var(--border); padding: 0 0 0.3rem; display: flex; gap: 0.5rem; align-items: baseline; justify-content: flex-start; }
+            .celebracao-botoes .seta { display: none; }
             .action-btn { width: 100%; padding: 14px; font-size: 1rem; }
             .week-selector-bar { flex-direction: column; padding: 1rem; }
             .week-tab-btn { padding: 14px; font-size: 1rem; max-width: 100%; }

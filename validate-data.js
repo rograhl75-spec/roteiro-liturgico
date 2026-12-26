@@ -107,6 +107,19 @@ for (const week of weeks) {
       else if (!doc.botao) fail(`${label}: ${type}_${week.legacyWeek}_${extra} precisa do rótulo "botao"`);
     }
   }
+  // Celebrações (ordem cronológica): cada documento citado precisa existir, e as datas precisam estar em ordem.
+  let dataAnterior = '';
+  for (const celebracao of week.celebracoes || []) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(celebracao.data || '')) fail(`${label}: celebração sem data válida (${celebracao.titulo})`);
+    if (celebracao.data < dataAnterior) fail(`${label}: celebrações fora da ordem cronológica (${celebracao.titulo})`);
+    dataAnterior = celebracao.data || dataAnterior;
+    if (!['missa', 'solene', 'palavra'].includes(celebracao.tipo)) fail(`${label}: tipo de celebração inválido: ${celebracao.tipo}`);
+    if (!(celebracao.docs || []).length) fail(`${label}: celebração sem documentos (${celebracao.titulo})`);
+    for (const doc of celebracao.docs || []) {
+      const chave = `${doc.tipo}_${week.legacyWeek}${doc.chave ? `_${doc.chave}` : ''}`;
+      if (!['roteiro', 'preces'].includes(doc.tipo) || !roteirosData[chave]) fail(`${label}: celebração «${celebracao.titulo}» cita documento ausente: ${chave}`);
+    }
+  }
   for (const [, type, key] of html.matchAll(/data-(roteiro|preces)-key="([^"]+)"/g)) {
     if (!(week[`${type}Extras`] || []).includes(key)) fail(`${label}: botão de ${type} sem extra declarado: ${key}`);
   }

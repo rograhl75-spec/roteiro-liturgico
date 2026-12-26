@@ -9,6 +9,22 @@
  "precesLabel": "🙏 Preces — Batismo do Senhor",
  "roteiroExtras": [],
  "precesExtras": [],
+ "celebracoes": [
+  {
+   "data": "2027-01-09",
+   "titulo": "Batismo do Senhor — Missas",
+   "quando": "sáb 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · dom 9h00, 11h00 e 18h30 (Igreja Matriz)",
+   "tipo": "missa",
+   "docs": [
+    {
+     "tipo": "roteiro"
+    },
+    {
+     "tipo": "preces"
+    }
+   ]
+  }
+ ],
  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia (Ano B). Dias de semana: féria do Tempo do Natal depois da Epifania (memória facultativa de São Raimundo, 7/1, não celebrada — regra da paróquia).",
  "dias": [
   {

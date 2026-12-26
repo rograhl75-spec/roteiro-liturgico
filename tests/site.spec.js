@@ -68,7 +68,7 @@ for (const viewport of [{ width: 1280, height: 900 }, { width: 390, height: 844 
     await page.setViewportSize(viewport);
     const weeks = await page.evaluate(() => window.programacaoData.weeks.map((week) => ({
       id: week.id, legacy: week.legacyWeek,
-      roteiroExtras: week.roteiroExtras, precesExtras: week.precesExtras
+      roteiroExtras: week.roteiroExtras, precesExtras: week.precesExtras, celebracoes: week.celebracoes || []
     })));
     for (const week of weeks) {
       await page.locator(`#btn-tab-${week.id}`).click();
@@ -95,10 +95,10 @@ for (const viewport of [{ width: 1280, height: 900 }, { width: 390, height: 844 
         .concat(week.roteiroExtras.map((key) => ['roteiro', key]))
         .concat(week.precesExtras.map((key) => ['preces', key]));
       for (const [type, key] of documents) {
-        const selector = key
-          ? `.toolbar [data-action="open-active-${type}"][data-${type}-key="${key}"]`
-          : `#btn-${type}-principal`;
-        await page.locator(selector).click();
+        const selector = week.celebracoes.length
+          ? `#celebracoes-semana [data-action="open-active-${type}"][data-${type}-key="${key || ''}"]`
+          : (key ? `.toolbar [data-action="open-active-${type}"][data-${type}-key="${key}"]` : `#btn-${type}-principal`);
+        await page.locator(selector).first().click();
         const suffix = key ? `${week.legacy}_${key}` : `${week.legacy}`;
         const modal = page.locator(`#modal_${type}_${suffix}`);
         await expect(modal).toBeVisible();
@@ -128,7 +128,7 @@ test('seleção de leituras e impressão do roteiro geram PDF', async ({ page })
   await expect(page.locator('#content_leituras_view')).not.toContainText('Leitura não encontrada');
   await page.keyboard.press('Escape');
 
-  await page.locator('#btn-roteiro-principal').click();
+  await page.locator('#btn-roteiro-principal:visible, #celebracoes-semana [data-action="open-active-roteiro"][data-roteiro-key=""]').first().click();
   const modal = page.locator(`#modal_roteiro_${week.legacyWeek}`);
   await modal.locator('[data-action="text-size"][data-step="1"]').click();
   await expect(modal.locator('.script-text').first()).toHaveCSS('font-size', '18px');
