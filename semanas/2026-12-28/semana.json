@@ -120,6 +120,10 @@
      "Pe. Laurindo"
     ]
    ],
+   "equipe": {
+    "comentarista": "Caroline",
+    "leitor": "Renata Milan Bolognesi Soares"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -172,6 +176,10 @@
      "Pe. Lairton"
     ]
    ],
+   "equipe": {
+    "comentarista": "Vilma",
+    "leitor": "Regina Helena Moraes Laffranchi"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -222,6 +230,10 @@
      "Pe. Heriberto"
     ]
    ],
+   "equipe": {
+    "comentarista": "Tiago",
+    "leitor": "Gislaine Semcovici Nozi"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -272,6 +284,11 @@
      "Pe. Heriberto"
     ]
    ],
+   "equipe": {
+    "comentarista": "Ana Paula",
+    "leitor": "Mariana Reis Chaves",
+    "preces": "Selma"
+   },
    "leituras": [
     [
      "1ª Leitura",
@@ -344,6 +361,16 @@
      "Capela São Domingos Sávio",
      "Pe. Djhon"
     ]
+   ],
+   "equipes": [
+    {
+     "hora": "19h00",
+     "local": "Igreja Matriz",
+     "comentarista": "Selma",
+     "leitor": "Hugo Ribeiro Bellato",
+     "leitor2": "Jorge Luis Tomedi",
+     "preces": "Alexandre"
+    }
    ],
    "leituras": [
     [

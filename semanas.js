@@ -2,488 +2,6 @@
    Para publicar uma semana, envie a pasta semanas/<segunda-feira>/ montada pela ferramenta. */
 window.semanasData = [
  {
-  "legacyWeek": 15,
-  "id": "2026-12-21",
-  "periodo": "21 a 27 de dezembro",
-  "shortTitle": "21 a 27 de dezembro — Natal do Senhor e Sagrada Família",
-  "fullTitle": "Semana de 21 a 27 de dezembro de 2026 — Natal do Senhor e Sagrada Família de Jesus, Maria e José",
-  "roteiroLabel": "📖 Roteiro — Sagrada Família de Jesus, Maria e José",
-  "precesLabel": "🙏 Preces — Sagrada Família de Jesus, Maria e José",
-  "roteiroExtras": [
-   "natal_noite",
-   "natal_dia",
-   "rito"
-  ],
-  "precesExtras": [
-   "natal_noite",
-   "natal_dia"
-  ],
-  "celebracoes": [
-   {
-    "data": "2026-12-24",
-    "titulo": "Natal do Senhor — Missa da Noite",
-    "quando": "19h00 · Igreja Matriz e Capela São Domingos Sávio",
-    "tipo": "solene",
-    "docs": [
-     {
-      "tipo": "roteiro",
-      "chave": "natal_noite"
-     },
-     {
-      "tipo": "roteiro",
-      "chave": "rito",
-      "rito": true,
-      "rotulo": "Rito: Bênção do presépio e ritos da Noite",
-      "nota": "na Palavra, nas preces e antes da bênção final"
-     },
-     {
-      "tipo": "preces",
-      "chave": "natal_noite"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-25",
-    "titulo": "Natal do Senhor — Missa do Dia",
-    "quando": "19h00 · Igreja Matriz",
-    "tipo": "solene",
-    "docs": [
-     {
-      "tipo": "roteiro",
-      "chave": "natal_dia"
-     },
-     {
-      "tipo": "preces",
-      "chave": "natal_dia"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-26",
-    "titulo": "Sagrada Família de Jesus, Maria e José — Missas",
-    "quando": "sáb 18h30 (Igreja Matriz) e 19h00 (Capela São Domingos Sávio) · dom 9h00, 11h00 e 18h30 (Igreja Matriz)",
-    "tipo": "missa",
-    "docs": [
-     {
-      "tipo": "roteiro"
-     },
-     {
-      "tipo": "preces"
-     }
-    ]
-   }
-  ],
-  "nota": "Leituras conforme o Liturgia Diária (CNBB); páginas do lecionário conforme as programações anteriores da paróquia. Escala conforme a planilha da paróquia.",
-  "dias": [
-   {
-    "data": "2026-12-21",
-    "titulo": "Segunda-feira, 21 de Dezembro de 2026",
-    "dia": "Segunda",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "4ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Segunda-feira — 21/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Laurindo"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Ct 2,8-14",
-      "s16_seg_l1",
-      "II / 99"
-     ],
-     [
-      "Salmo",
-      "Sl 32(33),2-3.11-12.20-21 (R. 1a e 3a)",
-      "s16_seg_sal",
-      "II / 101"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s16_seg_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Lc 1,39-45",
-      "s16_seg_ev",
-      "II / 101"
-     ]
-    ],
-    "missal": {
-     "coleta": "121",
-     "oferendas": "121",
-     "comunhao": "121",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "453 (Advento II)"
-    }
-   },
-   {
-    "data": "2026-12-22",
-    "titulo": "Terça-feira, 22 de Dezembro de 2026",
-    "dia": "Terça",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "4ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Terça-feira — 22/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Manuel José"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "1Sm 1,24-28",
-      "s16_ter_l1",
-      "II / 102"
-     ],
-     [
-      "Salmo",
-      "1Sm 2,1.4-5.6-7.8abcd (R. 1a)",
-      "s16_ter_sal",
-      "II / 103"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s16_ter_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Lc 1,46-56",
-      "s16_ter_ev",
-      "II / 103"
-     ]
-    ],
-    "missal": {
-     "coleta": "122",
-     "oferendas": "122",
-     "comunhao": "122",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "453 (Advento II)"
-    }
-   },
-   {
-    "data": "2026-12-23",
-    "titulo": "Quarta-feira, 23 de Dezembro de 2026",
-    "dia": "Quarta",
-    "cor": "roxo",
-    "grau": "Féria",
-    "celebracao": "4ª Semana do Advento — Féria do Advento",
-    "selecaoTitulo": "Quarta-feira — 23/12",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Ml 3,1-4.23-24",
-      "s16_qua_l1",
-      "II / 104"
-     ],
-     [
-      "Salmo",
-      "Sl 24(25),4-5ab.8-9.10 e 14 (R. Lc 21,28)",
-      "s16_qua_sal",
-      "II / 105"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s16_qua_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Lc 1,57-66",
-      "s16_qua_ev",
-      "II / 106"
-     ]
-    ],
-    "missal": {
-     "coleta": "123",
-     "oferendas": "123",
-     "comunhao": "123",
-     "eucaristica": "537 (OE II)",
-     "prefacio": "453 (Advento II)"
-    }
-   },
-   {
-    "data": "2026-12-24",
-    "titulo": "Quinta-feira, 24 de Dezembro de 2026",
-    "dia": "Quinta",
-    "cor": "branco",
-    "grau": "Solenidade",
-    "celebracao": "Natal do Senhor — Missa da Noite (Solenidade)",
-    "selecaoTitulo": "Quinta-feira — 24/12 — Natal do Senhor",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ],
-     [
-      "19h00",
-      "Capela São Domingos Sávio",
-      "Pe. Laurindo"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 9,1-6",
-      "s16_qui_l1",
-      "I / 390"
-     ],
-     [
-      "Salmo",
-      "Sl 95(96),1-2a.2b-3.11-12.13 (R. Lc 2,11)",
-      "s16_qui_sal",
-      "I / 390"
-     ],
-     [
-      "2ª Leitura",
-      "Tt 2,11-14",
-      "s16_qui_l2",
-      "I / 391"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "Lc 2,10-11",
-      "s16_qui_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Lc 2,1-14",
-      "s16_qui_ev",
-      "I / 392"
-     ]
-    ],
-    "missal": {
-     "coleta": "128",
-     "oferendas": "128",
-     "comunhao": "129",
-     "gloria": "Cantado (pág. 442)",
-     "creio": "Rezado – todos se ajoelham ao «E se encarnou»",
-     "eucaristica": "523 (OE I – Cânon Romano, com o «Em comunhão» do Natal)",
-     "prefacio": "455 (Natal I; ou II, 456, ou III, 457)",
-     "bencao": "129 (Natal do Senhor)"
-    },
-    "antifonas": "antifonas_16_qui",
-    "botoes": [
-     {
-      "tipo": "roteiro",
-      "chave": "natal_noite",
-      "rotulo": "Roteiro — Natal – Missa da Noite"
-     },
-     {
-      "tipo": "preces",
-      "chave": "natal_noite",
-      "rotulo": "Preces — Natal – Missa da Noite"
-     },
-     {
-      "tipo": "roteiro",
-      "chave": "rito",
-      "rotulo": "🕯️ Bênção do presépio e ritos da Noite"
-     }
-    ],
-    "nota": "Missa solene: incenso, «Por Cristo» e Amém cantados. Bênção do presépio logo após a incensação do presépio (Rito da Luz)."
-   },
-   {
-    "data": "2026-12-25",
-    "titulo": "Sexta-feira, 25 de Dezembro de 2026",
-    "dia": "Sexta",
-    "cor": "branco",
-    "grau": "Solenidade",
-    "celebracao": "Natal do Senhor — Missa do Dia (Solenidade)",
-    "selecaoTitulo": "Sexta-feira — 25/12 — Natal de Nosso Senhor Jesus Cristo",
-    "escala": [
-     [
-      "19h00",
-      "Igreja Matriz",
-      "Pe. Heriberto"
-     ]
-    ],
-    "leituras": [
-     [
-      "1ª Leitura",
-      "Is 52,7-10",
-      "s16_sex_l1",
-      "I / 396"
-     ],
-     [
-      "Salmo",
-      "Sl 97(98),1.2-3ab.3cd-4.5-6 (R. 3cd)",
-      "s16_sex_sal",
-      "I / 396"
-     ],
-     [
-      "2ª Leitura",
-      "Hb 1,1-6",
-      "s16_sex_l2",
-      "I / 397"
-     ],
-     [
-      "Aclamação ao Evangelho",
-      "",
-      "s16_sex_acl",
-      ""
-     ],
-     [
-      "Evangelho",
-      "Jo 1,1-18",
-      "s16_sex_ev",
-      "I / 398"
-     ]
-    ],
-    "missal": {
-     "coleta": "132",
-     "oferendas": "132",
-     "comunhao": "132",
-     "gloria": "Cantado (pág. 442)",
-     "creio": "Rezado – todos se ajoelham ao «E se encarnou»",
-     "eucaristica": "523 (OE I – Cânon Romano, com o «Em comunhão» do Natal)",
-     "prefacio": "455 (Natal I; ou II, 456, ou III, 457)",
-     "bencao": "133 (Natal do Senhor)"
-    },
-    "botoes": [
-     {
-      "tipo": "roteiro",
-      "chave": "natal_dia",
-      "rotulo": "Roteiro — Natal – Missa do Dia"
-     },
-     {
-      "tipo": "preces",
-      "chave": "natal_dia",
-      "rotulo": "Preces — Natal – Missa do Dia"
-     }
-    ],
-    "nota": "Missa solene: incenso, «Por Cristo» e Amém cantados."
-   }
-  ],
-  "fimDeSemana": {
-   "titulo": "Fim de semana: 26 e 27 de Dezembro de 2026",
-   "dia": "Sábado",
-   "cor": "branco",
-   "grau": "Festa",
-   "celebracao": "Sagrada Família de Jesus, Maria e José (Festa) — sábado vespertino e domingo",
-   "selecaoTitulo": "Fim de semana — 26 e 27/12 — Sagrada Família de Jesus, Maria e José",
-   "dias": [
-    {
-     "data": "2026-12-26",
-     "dia": "Sábado",
-     "escala": [
-      [
-       "18h30",
-       "Igreja Matriz",
-       "Pe. Laurindo"
-      ],
-      [
-       "19h00",
-       "Capela São Domingos Sávio",
-       "Pe. Heriberto"
-      ]
-     ]
-    },
-    {
-     "data": "2026-12-27",
-     "dia": "Domingo",
-     "escala": [
-      [
-       "09h00",
-       "Igreja Matriz",
-       "Pe. Laurindo"
-      ],
-      [
-       "11h00",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ],
-      [
-       "18h30",
-       "Igreja Matriz",
-       "Pe. Heriberto"
-      ]
-     ]
-    }
-   ],
-   "leituras": [
-    [
-     "1ª Leitura",
-     "Eclo 3,3-7.14-17a",
-     "s16_dom_l1",
-     "I / 400"
-    ],
-    [
-     "Salmo",
-     "Sl 127(128),1-2.3.4-5 (R. cf.1)",
-     "s16_dom_sal",
-     "I / 400"
-    ],
-    [
-     "2ª Leitura",
-     "Cl 3,12-21",
-     "s16_dom_l2",
-     "I / 401"
-    ],
-    [
-     "Aclamação ao Evangelho",
-     "Cl 3,15a.16a",
-     "s16_dom_acl",
-     ""
-    ],
-    [
-     "Evangelho",
-     "Lc 2,22-40",
-     "s16_dom_ev",
-     "I / 402"
-    ],
-    [
-     "Evangelho (mais breve)",
-     "Lc 2,22.39-40",
-     "s16_dom_ev_breve",
-     "I / 404"
-    ]
-   ],
-   "missal": {
-    "coleta": "134",
-    "oferendas": "134",
-    "comunhao": "134",
-    "gloria": "Cantado (pág. 442)",
-    "creio": "Rezado (página omitida)",
-    "eucaristica": "537 (OE II)",
-    "prefacio": "455 (Natal I)",
-    "bencao": "579 (Natal do Senhor, opcional)"
-   },
-   "antifonas": "antifonas_16"
-  },
-  "documentos": [
-   "semanas/2026-12-21/Leituras 21 a 27 dezembro 2026.docx",
-   "semanas/2026-12-21/SAGRADA FAMÍLIA - 26 E 27 DEZEMBRO 2026 - ANO B.docx",
-   "semanas/2026-12-21/PRECES - SAGRADA FAMÍLIA - 26 E 27 DEZEMBRO 2026.docx",
-   "semanas/2026-12-21/NATAL DO SENHOR - MISSA DA NOITE - 24 DEZEMBRO 2026.docx",
-   "semanas/2026-12-21/NATAL DO SENHOR - MISSA DO DIA - 25 DEZEMBRO 2026.docx",
-   "semanas/2026-12-21/PRECES - NATAL DO SENHOR MISSA DA NOITE - 24 DEZEMBRO 2026.docx",
-   "semanas/2026-12-21/PRECES - NATAL DO SENHOR MISSA DO DIA - 25 DEZEMBRO 2026.docx",
-   "semanas/2026-12-21/RITO - BÊNÇÃO DO PRESÉPIO E RITOS DA NOITE DE NATAL - 24 DEZEMBRO 2026.docx"
-  ]
- },
- {
   "legacyWeek": 16,
   "id": "2026-12-28",
   "periodo": "28 de dezembro a 3 de janeiro",
@@ -604,6 +122,10 @@ window.semanasData = [
       "Pe. Laurindo"
      ]
     ],
+    "equipe": {
+     "comentarista": "Caroline",
+     "leitor": "Renata Milan Bolognesi Soares"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -656,6 +178,10 @@ window.semanasData = [
       "Pe. Lairton"
      ]
     ],
+    "equipe": {
+     "comentarista": "Vilma",
+     "leitor": "Regina Helena Moraes Laffranchi"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -706,6 +232,10 @@ window.semanasData = [
       "Pe. Heriberto"
      ]
     ],
+    "equipe": {
+     "comentarista": "Tiago",
+     "leitor": "Gislaine Semcovici Nozi"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -756,6 +286,11 @@ window.semanasData = [
       "Pe. Heriberto"
      ]
     ],
+    "equipe": {
+     "comentarista": "Ana Paula",
+     "leitor": "Mariana Reis Chaves",
+     "preces": "Selma"
+    },
     "leituras": [
      [
       "1ª Leitura",
@@ -828,6 +363,16 @@ window.semanasData = [
       "Capela São Domingos Sávio",
       "Pe. Djhon"
      ]
+    ],
+    "equipes": [
+     {
+      "hora": "19h00",
+      "local": "Igreja Matriz",
+      "comentarista": "Selma",
+      "leitor": "Hugo Ribeiro Bellato",
+      "leitor2": "Jorge Luis Tomedi",
+      "preces": "Alexandre"
+     }
     ],
     "leituras": [
      [
