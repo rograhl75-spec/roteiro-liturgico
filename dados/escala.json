@@ -1,78 +1,9 @@
 {
  "formato": 1,
  "fonte": "app Escala e Espórtulas",
- "inicio": "2026-12-21",
- "fim": "2027-03-21",
+ "inicio": "2026-12-28",
+ "fim": "2027-03-28",
  "porDia": {
-  "2026-12-21": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Pe. Laurindo"
-   ]
-  ],
-  "2026-12-22": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Pe. Manuel José"
-   ]
-  ],
-  "2026-12-23": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Pe. Heriberto"
-   ]
-  ],
-  "2026-12-24": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Pe. Heriberto"
-   ],
-   [
-    "19h00",
-    "Capela São Domingos Sávio",
-    "Pe. Laurindo"
-   ]
-  ],
-  "2026-12-25": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Pe. Heriberto"
-   ]
-  ],
-  "2026-12-26": [
-   [
-    "18h30",
-    "Igreja Matriz",
-    "Pe. Laurindo"
-   ],
-   [
-    "19h00",
-    "Capela São Domingos Sávio",
-    "Pe. Djhon"
-   ]
-  ],
-  "2026-12-27": [
-   [
-    "09h00",
-    "Igreja Matriz",
-    "Pe. Laurindo"
-   ],
-   [
-    "11h00",
-    "Igreja Matriz",
-    "Pe. Manuel José"
-   ],
-   [
-    "18h30",
-    "Igreja Matriz",
-    "Pe. Heriberto"
-   ]
-  ],
   "2026-12-28": [
    [
     "19h00",
@@ -519,75 +450,6 @@
   ]
  },
  "celebracoes": {
-  "2026-12-21": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Féria do Advento (21 de dezembro)"
-   ]
-  ],
-  "2026-12-22": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Féria do Advento (22 de dezembro)"
-   ]
-  ],
-  "2026-12-23": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Féria do Advento (23 de dezembro)"
-   ]
-  ],
-  "2026-12-24": [
-   [
-    "19h00",
-    "Capela São Domingos Sávio",
-    "Natal do Senhor — Missa da Noite"
-   ],
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Natal do Senhor — Missa da Noite"
-   ]
-  ],
-  "2026-12-25": [
-   [
-    "19h00",
-    "Igreja Matriz",
-    "Natal do Senhor (Solenidade) — Missa do Dia"
-   ]
-  ],
-  "2026-12-26": [
-   [
-    "18h30",
-    "Igreja Matriz",
-    "Sagrada Família de Jesus, Maria e José (Festa)"
-   ],
-   [
-    "19h00",
-    "Capela São Domingos Sávio",
-    "Sagrada Família de Jesus, Maria e José (Festa)"
-   ]
-  ],
-  "2026-12-27": [
-   [
-    "09h00",
-    "Igreja Matriz",
-    "Sagrada Família de Jesus, Maria e José (Festa)"
-   ],
-   [
-    "11h00",
-    "Igreja Matriz",
-    "Sagrada Família de Jesus, Maria e José (Festa)"
-   ],
-   [
-    "18h30",
-    "Igreja Matriz",
-    "Sagrada Família de Jesus, Maria e José (Festa)"
-   ]
-  ],
   "2026-12-28": [
    [
     "19h00",
