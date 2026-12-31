@@ -14,6 +14,7 @@ window.semanasData = [
    "mae_deus",
    "rito",
    "anuncio",
+   "ecc",
    "solene",
    "palavra"
   ],
@@ -63,12 +64,13 @@ window.semanasData = [
    },
    {
     "data": "2027-01-02",
-    "titulo": "Epifania do Senhor — Missas",
-    "quando": "sáb 18h30 · dom 9h00 e 11h00 · Igreja Matriz",
+    "titulo": "Epifania do Senhor — Missa em ação de graças pelo ECC",
+    "quando": "sáb 18h30 · Igreja Matriz",
     "tipo": "missa",
     "docs": [
      {
-      "tipo": "roteiro"
+      "tipo": "roteiro",
+      "chave": "ecc"
      },
      {
       "tipo": "roteiro",
@@ -92,6 +94,28 @@ window.semanasData = [
      {
       "tipo": "roteiro",
       "chave": "palavra"
+     },
+     {
+      "tipo": "roteiro",
+      "chave": "anuncio",
+      "rito": true,
+      "icone": "📣",
+      "rotulo": "Anúncio da Páscoa e das Festas Móveis",
+      "nota": "depois do Evangelho"
+     },
+     {
+      "tipo": "preces"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-03",
+    "titulo": "Epifania do Senhor — Missas",
+    "quando": "dom 9h00 e 11h00 · Igreja Matriz",
+    "tipo": "missa",
+    "docs": [
+     {
+      "tipo": "roteiro"
      },
      {
       "tipo": "roteiro",
@@ -550,6 +574,11 @@ window.semanasData = [
    "botoes": [
     {
      "tipo": "roteiro",
+     "chave": "ecc",
+     "rotulo": "Roteiro — Epifania do Senhor · Sábado 18h30 · ECC"
+    },
+    {
+     "tipo": "roteiro",
      "chave": "palavra",
      "rotulo": "Roteiro — Epifania do Senhor · Sábado 19h00 (Capela) · Celebração da Palavra"
     },
@@ -576,7 +605,8 @@ window.semanasData = [
    "semanas/2026-12-28/PRECES - 7º DIA NA OITAVA DO NATAL - 31 DEZEMBRO 2026.docx",
    "semanas/2026-12-28/PRECES - SANTA MARIA MÃE DE DEUS - 1 JANEIRO 2027.docx",
    "semanas/2026-12-28/RITO - TE DEUM, EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.docx",
-   "semanas/2026-12-28/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.docx"
+   "semanas/2026-12-28/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.docx",
+   "semanas/2026-12-28/EPIFANIA DO SENHOR - SÁBADO 18H30 - 2 JANEIRO 2027.docx"
   ]
  },
  {
