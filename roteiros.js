@@ -733,12 +733,12 @@ window.roteirosData = {
       }
     ],
     "pdf": "semanas/2026-12-28/pdf/EPIFANIA DO SENHOR - SÁBADO 18H30 - 2 JANEIRO 2027.pdf",
-    "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – SÁBADO, 2 DE JANEIRO DE 2027 – 18h30 – IGREJA MATRIZ – COR BRANCA Roteiro próprio desta Missa: Missa em ação de graças pelo ECC e pelos empreendedores da paróquia",
+    "cabecalho": "● EPIFANIA DO SENHOR – SOLENIDADE – SÁBADO, 2 DE JANEIRO DE 2027 – 18h30 – IGREJA MATRIZ – COR BRANCA Roteiro próprio desta Missa: Missa em ação de graças pelo ECC",
     "secoes": [
       {
         "titulo": "Orientações",
         "linhas": [
-          ["Orientação", "Epifania do Senhor (Solenidade) – Missa em ação de graças pelo ECC e pelos empreendedores da paróquia (sábado, 18h30 – Igreja Matriz; com transmissão): Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio da Epifania do Senhor (pág. 458). Procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
+          ["Orientação", "Epifania do Senhor (Solenidade) – Missa em ação de graças pelo ECC (sábado, 18h30 – Igreja Matriz; com transmissão): Glória e Creio. Oração Eucarística II (regra da paróquia nos fins de semana). Prefácio da Epifania do Senhor (pág. 458). Procissão de entrada com cruz, velas, diácono com o Evangeliário, ministros leitores, MESC e sacerdote. Depois do Evangelho, o Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223)."],
           ["Orientação", "O comentarista, 10 minutos antes de iniciar a Missa, deverá convidar a comunidade a rezar um ou dois mistérios do Terço Mariano. Iniciando a oração dos mistérios, o datashow deverá colocar a seguinte orientação nos dois telões: “SILÊNCIO”."],
           ["Orientação", "O Ministério de Música, como de costume deverá iniciar o canto de meditação 5 minutos antes de iniciar a Missa."],
           ["Orientação", "O canto de comunhão deverá ser prolongado até o término da distribuição da comunhão."]
@@ -753,8 +753,8 @@ window.roteirosData = {
           ["Orientação", "O comentarista apresenta as intenções da Missa."],
           ["Orientação", "Missa com transmissão:"],
           ["Comentarista", "As intenções desta Santa Missa são: (ler as intenções); por todas as intenções deixadas nos comentários das redes sociais e as que trazemos em nossos corações, as quais serão apresentadas no altar do Senhor."],
-          ["Orientação", "Acolhida aos casais do ECC e aos empreendedores da paróquia:"],
-          ["Comentarista", "Acolhemos com alegria os casais do Encontro de Casais com Cristo – ECC e os empreendedores de nossa paróquia, que participam desta Santa Missa em ação de graças. Unidos a eles, agradeçamos a Deus pelo dom do Matrimônio e da família, pelo trabalho e por todos os frutos que dele nascem, e peçamos que o Senhor abençoe os nossos lares e os nossos trabalhos."],
+          ["Orientação", "Acolhida aos casais do ECC:"],
+          ["Comentarista", "Acolhemos com alegria os casais do Encontro de Casais com Cristo – ECC, que participam desta Santa Missa em ação de graças. Unidos a eles, agradeçamos a Deus pelo dom do Matrimônio e da família, e peçamos que o Senhor abençoe os nossos lares."],
           ["Orientação", "Monição inicial:"],
           ["Comentarista", "Irmãos e irmãs, sejam todos muito bem-vindos à nossa celebração! É uma alegria acolher cada um de vocês, as famílias e os visitantes. Com alegria, acompanhemos a procissão de entrada, cantando."],
           ["Cantores", "Canto de Entrada"],
@@ -902,7 +902,7 @@ window.roteirosData = {
       }
     ],
     "botao": "📖 Roteiro — Sábado 18h30 · ECC",
-    "pdfHash": "6d7d8c4f08aa3be4"
+    "pdfHash": "0052ed60d5ad491f"
   },
   "roteiro_16_solene": {
     "tipo": "roteiro",
