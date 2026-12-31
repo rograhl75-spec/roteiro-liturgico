@@ -520,7 +520,7 @@ function renderCelebracoes(week) {
       button.type = 'button';
       button.dataset.action = `open-active-${d.tipo}`;
       button.dataset[`${d.tipo}Key`] = d.chave || '';
-      const icone = d.rito ? '🕯️' : (d.tipo === 'preces' ? '🙏' : '📖');
+      const icone = d.icone || (d.rito ? '🕯️' : (d.tipo === 'preces' ? '🙏' : '📖'));
       button.textContent = `${icone} ${d.rotulo || (d.tipo === 'preces' ? 'Preces' : 'Roteiro')}`;
       botoes.appendChild(button);
       if (d.nota) botoes.appendChild(el('span', 'nota', d.nota));

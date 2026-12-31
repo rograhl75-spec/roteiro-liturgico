@@ -13,6 +13,7 @@ window.semanasData = [
    "deum",
    "mae_deus",
    "rito",
+   "anuncio",
    "solene",
    "palavra"
   ],
@@ -70,6 +71,14 @@ window.semanasData = [
       "tipo": "roteiro"
      },
      {
+      "tipo": "roteiro",
+      "chave": "anuncio",
+      "rito": true,
+      "icone": "📣",
+      "rotulo": "Anúncio da Páscoa e das Festas Móveis",
+      "nota": "depois do Evangelho"
+     },
+     {
       "tipo": "preces"
      }
     ]
@@ -85,6 +94,14 @@ window.semanasData = [
       "chave": "palavra"
      },
      {
+      "tipo": "roteiro",
+      "chave": "anuncio",
+      "rito": true,
+      "icone": "📣",
+      "rotulo": "Anúncio da Páscoa e das Festas Móveis",
+      "nota": "depois do Evangelho"
+     },
+     {
       "tipo": "preces"
      }
     ]
@@ -98,6 +115,14 @@ window.semanasData = [
      {
       "tipo": "roteiro",
       "chave": "solene"
+     },
+     {
+      "tipo": "roteiro",
+      "chave": "anuncio",
+      "rito": true,
+      "icone": "📣",
+      "rotulo": "Anúncio da Páscoa e das Festas Móveis",
+      "nota": "depois do Evangelho"
      },
      {
       "tipo": "preces"
@@ -532,6 +557,11 @@ window.semanasData = [
      "tipo": "roteiro",
      "chave": "solene",
      "rotulo": "Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene"
+    },
+    {
+     "tipo": "roteiro",
+     "chave": "anuncio",
+     "rotulo": "📣 Anúncio da Páscoa e das Festas Móveis"
     }
    ]
   },
@@ -545,7 +575,8 @@ window.semanasData = [
    "semanas/2026-12-28/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.docx",
    "semanas/2026-12-28/PRECES - 7º DIA NA OITAVA DO NATAL - 31 DEZEMBRO 2026.docx",
    "semanas/2026-12-28/PRECES - SANTA MARIA MÃE DE DEUS - 1 JANEIRO 2027.docx",
-   "semanas/2026-12-28/RITO - TE DEUM, EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.docx"
+   "semanas/2026-12-28/RITO - TE DEUM, EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.docx",
+   "semanas/2026-12-28/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.docx"
   ]
  },
  {

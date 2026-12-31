@@ -707,6 +707,27 @@ window.roteirosData = {
     ],
     "pdfHash": "02ee446b6f15d9dc"
   },
+  "roteiro_16_anuncio": {
+    "tipo": "roteiro",
+    "titulo": "Anúncio da Páscoa e das Festas Móveis de 2027",
+    "fonte": "semanas/2026-12-28/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.docx",
+    "cartao": true,
+    "botao": "📣 Anúncio da Páscoa e das Festas Móveis",
+    "secoes": [
+      {
+        "titulo": "ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS DE 2027",
+        "linhas": [
+          ["Orientação", "Epifania do Senhor – 2 e 3 de janeiro de 2027 – todas as Missas e a Celebração da Palavra"],
+          ["Orientação", "Momento: depois do Evangelho e antes da homilia, do ambão (Missal Romano, págs. 1219-1223)."],
+          ["Sacerdote", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma\ncom a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio,\na festa de Pentecostes.\nNo dia vinte e sete de maio,\na festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento\nde Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
+          ["Todos", "Amém."],
+          ["Orientação", "Segue-se a homilia."]
+        ]
+      }
+    ],
+    "pdf": "semanas/2026-12-28/pdf/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.pdf",
+    "pdfHash": "445b41c0f7395264"
+  },
   "roteiro_16_solene": {
     "tipo": "roteiro",
     "titulo": "Roteiro — Epifania do Senhor — Domingo 18h30 (Missa solene) — 03/01/2027",
