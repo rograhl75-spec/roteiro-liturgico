@@ -11,6 +11,7 @@
   "deum",
   "mae_deus",
   "rito",
+  "anuncio",
   "solene",
   "palavra"
  ],
@@ -68,6 +69,14 @@
      "tipo": "roteiro"
     },
     {
+     "tipo": "roteiro",
+     "chave": "anuncio",
+     "rito": true,
+     "icone": "📣",
+     "rotulo": "Anúncio da Páscoa e das Festas Móveis",
+     "nota": "depois do Evangelho"
+    },
+    {
      "tipo": "preces"
     }
    ]
@@ -83,6 +92,14 @@
      "chave": "palavra"
     },
     {
+     "tipo": "roteiro",
+     "chave": "anuncio",
+     "rito": true,
+     "icone": "📣",
+     "rotulo": "Anúncio da Páscoa e das Festas Móveis",
+     "nota": "depois do Evangelho"
+    },
+    {
      "tipo": "preces"
     }
    ]
@@ -96,6 +113,14 @@
     {
      "tipo": "roteiro",
      "chave": "solene"
+    },
+    {
+     "tipo": "roteiro",
+     "chave": "anuncio",
+     "rito": true,
+     "icone": "📣",
+     "rotulo": "Anúncio da Páscoa e das Festas Móveis",
+     "nota": "depois do Evangelho"
     },
     {
      "tipo": "preces"
@@ -530,6 +555,11 @@
     "tipo": "roteiro",
     "chave": "solene",
     "rotulo": "Roteiro — Epifania do Senhor · Domingo 18h30 · Missa solene"
+   },
+   {
+    "tipo": "roteiro",
+    "chave": "anuncio",
+    "rotulo": "📣 Anúncio da Páscoa e das Festas Móveis"
    }
   ]
  },
@@ -543,7 +573,8 @@
   "semanas/2026-12-28/SANTA MARIA MÃE DE DEUS - SOLENIDADE - 1 JANEIRO 2027.docx",
   "semanas/2026-12-28/PRECES - 7º DIA NA OITAVA DO NATAL - 31 DEZEMBRO 2026.docx",
   "semanas/2026-12-28/PRECES - SANTA MARIA MÃE DE DEUS - 1 JANEIRO 2027.docx",
-  "semanas/2026-12-28/RITO - TE DEUM, EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.docx"
+  "semanas/2026-12-28/RITO - TE DEUM, EXPOSIÇÃO E BÊNÇÃO DO SANTÍSSIMO - 31 DEZEMBRO 2026.docx",
+  "semanas/2026-12-28/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.docx"
  ],
  "leituras": {
   "s17_seg_l1": {
@@ -2449,10 +2480,10 @@
       ],
       [
        "Orientação",
-       "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o cantor o proclama do ambão, em todas as Missas do fim de semana."
+       "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o sacerdote o proclama do ambão (cartão em letra grande: «Anúncio da Páscoa e das Festas Móveis»), em todas as Missas do fim de semana."
       ],
       [
-       "Diácono / Cantor",
+       "Diácono / Sacerdote",
        "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."
       ],
       [
@@ -2801,7 +2832,7 @@
      ]
     }
    ],
-   "pdfHash": "ca06dc7147f7bc91"
+   "pdfHash": "ed523bf6ca0e9124"
   },
   "preces_16": {
    "tipo": "preces",
@@ -3055,6 +3086,42 @@
     }
    ],
    "pdfHash": "02ee446b6f15d9dc"
+  },
+  "roteiro_16_anuncio": {
+   "tipo": "roteiro",
+   "titulo": "Anúncio da Páscoa e das Festas Móveis de 2027",
+   "fonte": "semanas/2026-12-28/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.docx",
+   "cartao": true,
+   "botao": "📣 Anúncio da Páscoa e das Festas Móveis",
+   "secoes": [
+    {
+     "titulo": "ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS DE 2027",
+     "linhas": [
+      [
+       "Orientação",
+       "Epifania do Senhor – 2 e 3 de janeiro de 2027 – todas as Missas e a Celebração da Palavra"
+      ],
+      [
+       "Orientação",
+       "Momento: depois do Evangelho e antes da homilia, do ambão (Missal Romano, págs. 1219-1223)."
+      ],
+      [
+       "Diácono / Sacerdote",
+       "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma\ncom a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio,\na festa de Pentecostes.\nNo dia vinte e sete de maio,\na festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento\nde Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."
+      ],
+      [
+       "Todos",
+       "Amém."
+      ],
+      [
+       "Orientação",
+       "Segue-se a homilia."
+      ]
+     ]
+    }
+   ],
+   "pdf": "semanas/2026-12-28/pdf/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.pdf",
+   "pdfHash": "eedd9e54b03f3f32"
   },
   "roteiro_16_solene": {
    "tipo": "roteiro",
@@ -3314,10 +3381,10 @@
       ],
       [
        "Orientação",
-       "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o cantor o proclama do ambão, em todas as Missas do fim de semana."
+       "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o sacerdote o proclama do ambão (cartão em letra grande: «Anúncio da Páscoa e das Festas Móveis»), em todas as Missas do fim de semana."
       ],
       [
-       "Diácono / Cantor",
+       "Diácono / Sacerdote",
        "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."
       ],
       [
@@ -3690,7 +3757,7 @@
      ]
     }
    ],
-   "pdfHash": "906eccb9fa3da502"
+   "pdfHash": "ea001e7103c79667"
   },
   "roteiro_16_palavra": {
    "tipo": "roteiro",
@@ -3918,10 +3985,10 @@
       ],
       [
        "Orientação",
-       "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono (ou um cantor) o proclama do ambão, em todas as Missas do fim de semana."
+       "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o sacerdote o proclama do ambão (cartão em letra grande: «Anúncio da Páscoa e das Festas Móveis»), em todas as Missas do fim de semana."
       ],
       [
-       "Diácono / Cantor",
+       "Diácono / Sacerdote",
        "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."
       ],
       [
@@ -4134,7 +4201,7 @@
      ]
     }
    ],
-   "pdfHash": "a246b037f724edd8"
+   "pdfHash": "06495325e7411330"
   }
  }
 }
