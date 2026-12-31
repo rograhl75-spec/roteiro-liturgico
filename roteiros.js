@@ -509,8 +509,8 @@ window.roteirosData = {
           ["Diácono / Sacerdote", "Mt 2,1-12"],
           ["Diácono / Sacerdote", "Palavra da Salvação."],
           ["Todos", "Glória a vós, Senhor."],
-          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o cantor o proclama do ambão, em todas as Missas do fim de semana."],
-          ["Diácono / Cantor", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
+          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o sacerdote o proclama do ambão (cartão em letra grande: «Anúncio da Páscoa e das Festas Móveis»), em todas as Missas do fim de semana."],
+          ["Diácono / Sacerdote", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
           ["Todos", "Amém."],
           ["Sacerdote / Diácono", "Homilia."],
           ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
@@ -611,7 +611,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "ca06dc7147f7bc91"
+    "pdfHash": "ed523bf6ca0e9124"
   },
   "preces_16": {
     "tipo": "preces",
@@ -719,14 +719,14 @@ window.roteirosData = {
         "linhas": [
           ["Orientação", "Epifania do Senhor – 2 e 3 de janeiro de 2027 – todas as Missas e a Celebração da Palavra"],
           ["Orientação", "Momento: depois do Evangelho e antes da homilia, do ambão (Missal Romano, págs. 1219-1223)."],
-          ["Sacerdote", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma\ncom a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio,\na festa de Pentecostes.\nNo dia vinte e sete de maio,\na festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento\nde Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
+          ["Diácono / Sacerdote", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma\ncom a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio,\na festa de Pentecostes.\nNo dia vinte e sete de maio,\na festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento\nde Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
           ["Todos", "Amém."],
           ["Orientação", "Segue-se a homilia."]
         ]
       }
     ],
     "pdf": "semanas/2026-12-28/pdf/RITO - ANÚNCIO DA PÁSCOA E DAS FESTAS MÓVEIS 2027 - 2 E 3 JANEIRO 2027.pdf",
-    "pdfHash": "445b41c0f7395264"
+    "pdfHash": "eedd9e54b03f3f32"
   },
   "roteiro_16_solene": {
     "tipo": "roteiro",
@@ -813,8 +813,8 @@ window.roteirosData = {
           ["Diácono / Sacerdote", "Mt 2,1-12"],
           ["Diácono / Sacerdote", "Palavra da Salvação."],
           ["Todos", "Glória a vós, Senhor."],
-          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o cantor o proclama do ambão, em todas as Missas do fim de semana."],
-          ["Diácono / Cantor", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
+          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o sacerdote o proclama do ambão (cartão em letra grande: «Anúncio da Páscoa e das Festas Móveis»), em todas as Missas do fim de semana."],
+          ["Diácono / Sacerdote", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
           ["Todos", "Amém."],
           ["Sacerdote / Diácono", "Homilia."],
           ["Sacerdote / Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
@@ -921,7 +921,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "906eccb9fa3da502"
+    "pdfHash": "ea001e7103c79667"
   },
   "roteiro_16_palavra": {
     "tipo": "roteiro",
@@ -1000,8 +1000,8 @@ window.roteirosData = {
           ["Diácono", "Mt 2,1-12"],
           ["Diácono", "Palavra da Salvação."],
           ["Todos", "Glória a vós, Senhor."],
-          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono (ou um cantor) o proclama do ambão, em todas as Missas do fim de semana."],
-          ["Diácono / Cantor", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
+          ["Orientação", "Anúncio da Páscoa e das Festas Móveis de 2027 (Missal, págs. 1219-1223) – depois da proclamação do Evangelho, o diácono ou o sacerdote o proclama do ambão (cartão em letra grande: «Anúncio da Páscoa e das Festas Móveis»), em todas as Missas do fim de semana."],
+          ["Diácono / Sacerdote", "Irmãos caríssimos, sabei que,\npela misericórdia de Deus,\nassim como nos alegramos\npelo nascimento de nosso Senhor Jesus Cristo,\ntambém vos anunciamos a alegria da Ressurreição\ndo mesmo Jesus, nosso Salvador.\nNo dia dez de fevereiro,\niniciareis o jejum da sacratíssima Quaresma com a Quarta-feira de Cinzas.\nNo dia vinte e oito de março,\ncelebrareis com alegria\na santa Páscoa de Nosso Senhor Jesus Cristo.\nNo dia nove de maio,\nocorrerá a Ascensão de Nosso Senhor Jesus Cristo.\nNo dia dezesseis de maio, a festa de Pentecostes.\nNo dia vinte e sete de maio, a festa do Santíssimo Corpo e Sangue de Cristo.\nNo dia vinte e oito de novembro,\nserá o primeiro domingo do Advento de Nosso Senhor Jesus Cristo.\nA ele louvor e glória pelos séculos dos séculos."],
           ["Todos", "Amém."],
           ["Diácono", "Homilia."],
           ["Diácono", "(Opcional, costume local) Louvado seja o Nosso Senhor Jesus Cristo (terminada a homilia)."],
@@ -1068,7 +1068,7 @@ window.roteirosData = {
         ]
       }
     ],
-    "pdfHash": "a246b037f724edd8"
+    "pdfHash": "06495325e7411330"
   },
   "roteiro_17": {
     "tipo": "roteiro",

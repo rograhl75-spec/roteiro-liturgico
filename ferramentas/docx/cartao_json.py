@@ -8,7 +8,7 @@ import re, sys, json, zipfile
 PAPEIS = [(r'^S\.\s*', 'Sacerdote'), (r'^℟\.\s*', 'Todos'), (r'^℣\.\s*', 'Sacerdote'),
           (r'^D\./L\.\s*', 'Leitor'), (r'^D\.\s*', 'Diácono'), (r'^L\.\s*', 'Leitor'),
           (r'^Comentarista:\s*', 'Comentarista'), (r'^Cantores e Todos:\s*', 'Cantores e Todos'),
-          (r'^Cantores:\s*', 'Cantores'), (r'^Todos:\s*', 'Todos'), (r'^Sacerdote:\s*', 'Sacerdote')]
+          (r'^Cantores:\s*', 'Cantores'), (r'^Todos:\s*', 'Todos'), (r'^Diácono / Sacerdote:\s*', 'Diácono / Sacerdote'), (r'^Sacerdote:\s*', 'Sacerdote')]
 
 
 def paragrafos(arq):
